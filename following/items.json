@@ -16,6 +16,46 @@
  "items": [
   {
    "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-11-29",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-11-29",
+   "summary": "Justin Wolfers say no and gives some numbers here. Here he extends the basic argument to AI-driven growth, same logic. I do not agree with these arguments. The most thorough look at this question, by Dynan, Elmendorf, and Sheiner finds that “an additional half percentage point of annual productivity growth brings debt down to 136%…",
+   "title": "Can America grow its way out of debt?",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html"
+  },
+  {
+   "feed": "https://www.noahpinion.blog/feed",
+   "first_seen": "2026-11-29",
+   "kind": "post",
+   "person": "noah-smith",
+   "published": "2026-11-28",
+   "summary": "A guest post by Alec Stapp of the Institute for Progress",
+   "title": "It’s now or never for permitting reform in Congress",
+   "url": "https://www.noahpinion.blog/p/its-now-or-never-for-permitting-reform"
+  },
+  {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2026-11-29",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-11-28",
+   "summary": "In response to Anthropic’s pledge to have independent embedded evaluators with employee-level access, Sam Altman pledged that OpenAI would do the same. On November 16, OpenAI signed agreements with four independent assessors for the first phase of embedded evaluations. This …",
+   "title": "OpenAI Somewhat Embeds Good Evaluators",
+   "url": "https://thezvi.wordpress.com/2026/11/28/openai-somewhat-embeds-good-evaluators/"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-11-29",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-11-28",
+   "summary": "1. When the Great Stagnation ended. Me from 2020. 2. How history’s great minds architecht their days. 3. Is regulating robots the key? 4. “Not merely another scriptural portal—an original, end-to-end verse-by-verse translation and classical commentary synthesis of India’s greatest epics, authored by Google Gemini (via the Antigravity Harness). Rich in philological insight—comparing living…",
+   "title": "Saturday assorted links",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/saturday-assorted-links-588.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
    "first_seen": "2026-11-28",
    "kind": "post",
    "person": "tyler-cowen",
@@ -23,6 +63,16 @@
    "summary": "Here was my prompt: There are many discussions of “disempowerment” as a result of strong AI, and of whether humans “lose control” or agency. Do any of these discussions offer specific, detailed comparisons of how strong AI also may empower humans? Do they have any specific consideration, working through some examples and details, of the…",
    "title": "Disempowerment vs. net disempowerment",
    "url": "https://marginalrevolution.com/marginalrevolution/2026/11/disempowerment-vs-net-disempowerment.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-11-29",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-11-28",
+   "summary": "In most comparisons against economists’ prose, outside judges told them apart even with detailed rules and examples. On one rented GPU we fine-tuned an open model without explicit rules on 5,267 pairs of drafts and pre-2023 authors’ paragraphs, then trained it against a co-trained judge providing a length-adjusted authorship reward. This adversarial training improved performance…",
+   "title": "Can a Language Model Write Like an Economist?",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/can-a-language-model-write-like-an-economist.html"
   },
   {
    "feed": "https://www.noahpinion.blog/feed",
@@ -903,36 +953,6 @@
    "summary": "1. Luka has become a very good player. Defense is much better too. 2. No comment. 3. Did England bribe Scotland into political union? 4. Survey article on the economics of mental health, one of the most important and understudied areas. 5. Science isn’t just a series of lucky accidents. 6. Kalshi five-year productivity growth…",
    "title": "Tuesday assorted links",
    "url": "https://marginalrevolution.com/marginalrevolution/2026/11/tuesday-assorted-links-595.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-11-18",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-11-17",
-   "summary": "It is coming in at 2.2%, people. That is for over the next five years. tys…though even I think it will be a bit higher than that. Yes the liquidity is tiny, but that is endogenous to the reality that huge profits are not to be made there. You are free to trade yourself of…",
-   "title": "The Kalshi market on U.S. productivity growth",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/the-kalshi-market-on-u-s-productivity-growth.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-11-17",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-11-17",
-   "summary": "Most of my assessment is very positive, but I will excerpt this bit from my latest Free Press piece: Finally, the company was not built to withstand Huang’s departure. Too much authority and knowledge were concentrated in his hands, as evidenced by his practice of having about 60 different people reporting directly to him. Whatever…",
-   "title": "The economics of Jensen Huang",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/the-economics-of-jensen-huang.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-11-18",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-11-17",
-   "summary": "Alex is an economist from the University of Chicago, currently visiting at DeepMind. Erik Torenberg hosts, I thought it was an excellent episode. YouTube: HERE X: HERE Spotify: HERE Apple: HERE",
-   "title": "Alex Imas and I podcast on the economics of AI",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/alex-imas-and-i-podcast-on-the-economics-of-ai.html"
   },
   {
    "feed": "https://epoch.ai/atom.xml",
@@ -2895,16 +2915,6 @@
    "url": "https://www.quantamagazine.org/he-wants-ai-benchmarking-to-be-a-science-not-a-dark-art-20261016/"
   },
   {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-10-16",
-   "summary": "AI might not yet be eating the physical world. AI is still eating the world of news, and I am finding less and less opportunity to post about other things. My backlog of items grows across most of my secondary …",
-   "title": "Monthly Roundup #47: October 2026",
-   "url": "https://thezvi.wordpress.com/2026/10/16/monthly-roundup-47-october-2026/"
-  },
-  {
    "feed": "https://epoch.ai/atom.xml",
    "first_seen": "2026-10-24",
    "kind": "post",
@@ -3333,16 +3343,6 @@
    "summary": "Mathematicians are facing the sudden shift with grief, anger, and a desperate search for fresh ideas: “If we don’t adapt, there’s just no more math in 50 years.”",
    "title": "Is AI the End of Math As We Know It?",
    "url": "https://www.quantamagazine.org/is-ai-the-end-of-math-as-we-know-it-20261005/"
-  },
-  {
-   "feed": "https://www.noahpinion.blog/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "noah-smith",
-   "published": "2026-10-05",
-   "summary": "It’s not just “of, by and for oligarchs”.",
-   "title": "What the AI boom is doing for Americans",
-   "url": "https://www.noahpinion.blog/p/what-the-ai-boom-is-doing-for-americans"
   },
   {
    "feed": "https://www.alexnowrasteh.com/feed",
@@ -4263,26 +4263,6 @@
    "summary": "It works, every single time",
    "title": "The Far-Right Playbook in Action",
    "url": "https://anneapplebaum.substack.com/p/the-far-right-playbook-in-action"
-  },
-  {
-   "feed": "https://anchor.fm/s/1119ecd40/podcast/rss",
-   "first_seen": "2026-10-24",
-   "kind": "podcast",
-   "person": "matt-kaeberlein",
-   "published": "2026-07-31",
-   "summary": "What are the biggest developments in longevity medicine right now?In this Longevity Science Update, Dr. Marcus Ranney and I discuss the most important stories shaping the field—from changes to FDA policy on experimental peptides to the tragic death following an NAD infusion, the approval of the first oral PCSK9 inhibitor, the latest on GLP-1 drugs, and what the evidence actually says about…",
-   "title": "Longevity Science Update: The Biggest Stories in Longevity Medicine — July 2026",
-   "url": "https://podcasters.spotify.com/pod/show/matt-kaeberlein/episodes/Longevity-Science-Update-The-Biggest-Stories-in-Longevity-Medicine--July-2026-e3mo913"
-  },
-  {
-   "feed": "https://anneapplebaum.substack.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "podcast",
-   "person": "anne-applebaum",
-   "published": "2026-07-31",
-   "summary": "A recording from Anne Applebaum and Ruth Ben-Ghiat's live video",
-   "title": "Live with Ruth Ben-Ghiat",
-   "url": "https://anneapplebaum.substack.com/p/live-with-ruth-ben-ghiat-a37"
   }
  ]
 }
