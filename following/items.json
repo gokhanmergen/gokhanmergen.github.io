@@ -6,6 +6,9 @@
   "https://erictopol.substack.com/feed": {
    "since": "2026-11-25"
   },
+  "https://export.arxiv.org/api/query?search_query=au:Aaronson_Scott&sortBy=submittedDate&sortOrder=descending&max_results=10": {
+   "since": "2026-11-30"
+  },
   "https://phillipspobrien.substack.com/feed": {
    "since": "2026-11-25"
   },
@@ -14,6 +17,56 @@
   }
  },
  "items": [
+  {
+   "feed": "https://www.noahpinion.blog/feed",
+   "first_seen": "2026-11-30",
+   "kind": "post",
+   "person": "noah-smith",
+   "published": "2026-11-30",
+   "summary": "A repost.",
+   "title": "Why rabbits?",
+   "url": "https://www.noahpinion.blog/p/why-rabbits-0d2"
+  },
+  {
+   "feed": "https://www.alexnowrasteh.com/feed",
+   "first_seen": "2026-11-30",
+   "kind": "post",
+   "person": "alex-nowrasteh",
+   "published": "2026-11-30",
+   "summary": "Part 10 of What People Really Care About When They’re Mad About Immigration",
+   "title": "Immigrants Are Not Coming to Scare You",
+   "url": "https://www.alexnowrasteh.com/p/immigrants-are-not-coming-to-scare"
+  },
+  {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2026-11-30",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-11-30",
+   "summary": "OpenAI and Chief Scientist Jakub Pachocki propose a central measure of the intelligence of frontier models: Base model log-perplexity, essentially pretraining loss. I strongly agree that we need better tracking measures, and this is a good candidate for one such …",
+   "title": "OpenAI Shares Perplexity As Measure of Intelligence",
+   "url": "https://thezvi.wordpress.com/2026/11/30/openai-shares-perplexity-as-measure-of-intelligence/"
+  },
+  {
+   "feed": "https://jack-clark.net/feed/",
+   "first_seen": "2026-11-30",
+   "kind": "post",
+   "person": "jack-clark",
+   "published": "2026-11-30",
+   "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now WorldLeague says powerful AI systems are beginning to get good at general-purpose robotics:…Once AI systems are generally good at robots, the singularity will really get going…Researchers with the National University of Singapore have built…",
+   "title": "Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+   "url": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/"
+  },
+  {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2026-11-30",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-11-29",
+   "summary": "Yes, the world of non-AI things continues, for now, to exist. Thanks to my extensive triage and the shifted attention of most people I follow and talk to, there is less here than usual. In many ways I consider that …",
+   "title": "Monthly Roundup #48: November 2026",
+   "url": "https://thezvi.wordpress.com/2026/11/29/monthly-roundup-48-november-2026/"
+  },
   {
    "feed": "https://marginalrevolution.com/feed",
    "first_seen": "2026-11-29",
@@ -2825,16 +2878,6 @@
    "url": "https://www.alexnowrasteh.com/p/immigrants-arent-coming-to-shoot"
   },
   {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-10-19",
-   "summary": "Nick Cammarata of Goodfire makes a bold claim: Neural Networks are Already Clean. This was his follow up after various resulting online discussions. This is clearly good work that tells us new and important things. The question is, how big …",
-   "title": "I Can See Everything",
-   "url": "https://thezvi.wordpress.com/2026/10/19/i-can-see-everything/"
-  },
-  {
    "feed": "https://scottaaronson.blog/?feed=rss2",
    "first_seen": "2026-10-24",
    "kind": "post",
@@ -2883,16 +2926,6 @@
    "summary": "Ukraine Seems To Get It This Time; Ukraine Keeps Steadily Progressing In The Land War",
    "title": "Weekend Update #207: The US-Russia Alliance Is Signed--In Ukrainian Blood",
    "url": "https://phillipspobrien.substack.com/p/weekend-update-207-the-us-russia"
-  },
-  {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-10-17",
-   "summary": "There is a newly leaked bill that Anthropic is purportedly shopping around is (if you assume its bugs get fixed). It is similar to the FRONTIER Act, with stronger preemption of state laws, stronger transparency provisions and weaker enforcement provisions. …",
-   "title": "Leaked Anthropic Draft AI Regulatory Bill Is Unacceptable and Troubling",
-   "url": "https://thezvi.wordpress.com/2026/10/17/leaked-anthropic-draft-ai-regulatory-bill-is-unacceptable-and-troubling/"
   },
   {
    "feed": "https://phillipspobrien.substack.com/feed",
@@ -3233,16 +3266,6 @@
    "summary": "In the shadow of a rumored AI proof of one of the biggest problems in their field, three computer scientists rushed to publish their own milestone result.",
    "title": "As AI Closed In on ‘Unique Games’ Proof, Researchers Raced to Beat the Machines",
    "url": "https://www.quantamagazine.org/as-ai-closed-in-on-unique-games-proof-researchers-raced-to-beat-the-machines-20261007/"
-  },
-  {
-   "feed": "https://www.noahpinion.blog/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "noah-smith",
-   "published": "2026-10-07",
-   "summary": "The actual question is what kind of a nation America is going to be.",
-   "title": "There is no “Indian Question”",
-   "url": "https://www.noahpinion.blog/p/there-is-no-indian-question"
   },
   {
    "feed": "https://scottaaronson.blog/?feed=rss2",
