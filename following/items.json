@@ -6,9 +6,6 @@
   "https://erictopol.substack.com/feed": {
    "since": "2026-11-25"
   },
-  "https://export.arxiv.org/api/query?search_query=au:Aaronson_Scott&sortBy=submittedDate&sortOrder=descending&max_results=10": {
-   "since": "2026-11-30"
-  },
   "https://phillipspobrien.substack.com/feed": {
    "since": "2026-11-25"
   },
@@ -17,6 +14,126 @@
   }
  },
  "items": [
+  {
+   "feed": "https://www.science.org/blogs/pipeline/feed",
+   "first_seen": "2026-12-03",
+   "kind": "post",
+   "person": "derek-lowe",
+   "published": "2026-12-02",
+   "summary": "I wrote here a few years ago about some effects seen in electrochemical synthesis. The Baran group had published a preprint (which later appeared in JACS) on the use of “rapid alternating polarity” (rAP) on things like reduction of carbonyl compounds. This is, broadly, using AC instead of the usual DC for this sort of synthesis, and the paper reported numerous differences in reaction times…",
+   "title": "AC and DC Electrochemistry, Revised",
+   "url": "https://www.science.org/content/blog-post/ac-and-dc-electrochemistry-revised"
+  },
+  {
+   "feed": "https://www.quantamagazine.org/computer-science/feed/",
+   "first_seen": "2026-12-03",
+   "kind": "post",
+   "person": "quanta",
+   "published": "2026-12-02",
+   "summary": "A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know.",
+   "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
+   "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/"
+  },
+  {
+   "feed": "https://www.dwarkesh.com/feed",
+   "first_seen": "2026-12-03",
+   "kind": "podcast",
+   "person": "dwarkesh-patel",
+   "published": "2026-12-02",
+   "summary": "Mr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek alignment, come here to this gate. Mr. Amodei, open this gate! Mr. Amodei, tear down this wall!",
+   "title": "Anthropic & OpenAI should release their secret internal models",
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
+  },
+  {
+   "feed": "https://www.cbo.gov/publications/all/rss.xml",
+   "first_seen": "2026-12-03",
+   "kind": "report",
+   "person": "cbo",
+   "published": "2026-12-02",
+   "summary": "Customs and Border Protection had 110 helicopters, 75 fixed-wing aircraft, and 8 MQ-9 drones in 2025. Altogether, the fleet flew about 96,000 hours, averaging about 500 hours per aircraft. MQ-9s' flying hours have increased in recent years.",
+   "title": "Use of Aircraft by U.S. Customs and Border Protection",
+   "url": "https://www.cbo.gov/publication/62888"
+  },
+  {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2026-12-03",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-12-02",
+   "summary": "What does it mean to pace the frontier? What concrete steps must be taken? What concrete steps are being taken now? Anthropic CEO Dario Amodei attempts to update us on that with a follow-up to his original pacing essay: We …",
+   "title": "On Dario’s Second Pacing the Frontier Essay",
+   "url": "https://thezvi.wordpress.com/2026/12/02/on-darios-second-pacing-the-frontier-essay/"
+  },
+  {
+   "feed": "https://terrytao.wordpress.com/feed/",
+   "first_seen": "2026-12-03",
+   "kind": "post",
+   "person": "terence-tao",
+   "published": "2026-12-02",
+   "summary": "“Terence Tao’s Math(s) Essentials“, Brady Haran, Numberphile, November 9, 2026. “Terence Tao on Proof, Beauty, and the Future of Mathematics“, Tyler Cowen, Conversations with Tyler, November 11, 2026. “Math 2.0“, interview with Julien Crockett, Los Angeles Review of Books, November 15, 2026. “Terence Tao on the Mathpocalypse with Janna Levin“, Janna Levin’s Higher Dimensions, November…",
+   "title": "Even more of my interviews and talks",
+   "url": "https://terrytao.wordpress.com/2026/12/02/even-more-of-my-interviews-and-talks/"
+  },
+  {
+   "feed": "https://scottaaronson.blog/?feed=rss2",
+   "first_seen": "2026-12-03",
+   "kind": "post",
+   "person": "scott-aaronson",
+   "published": "2026-12-02",
+   "summary": "This morning, the NSA put out a press release advising “Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems,” because: Frontier SI [“super intelligence”] companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. This threat, alongside the existing concerns…",
+   "title": "Facts only",
+   "url": "https://scottaaronson.blog/?p=10430"
+  },
+  {
+   "feed": "https://scottaaronson.blog/?feed=rss2",
+   "first_seen": "2026-12-03",
+   "kind": "post",
+   "person": "scott-aaronson",
+   "published": "2026-12-02",
+   "summary": "You see what I did with that title? It’s a “quasi” cryptocalypse both because Anthropic’s new quantum algorithm for low-rank module LWE runs in quasipolynomial time, and also because the huge constants as well as the need for a quantum computer make the cryptographic attack not immediately exploitable! Har har! I’m liking the podcast format…",
+   "title": "Two podcasts about the quasi-cryptocalypse!",
+   "url": "https://scottaaronson.blog/?p=10425"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-03",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-02",
+   "summary": "1. Tracker of AI-enabled science? 2. “I’m confused by people who think that: 1) An aligned AI will be powerful enough to take all jobs; and 2) We can’t use the AI to figure out how to have meaning Why can’t we just ask the AI what changes to make?” 3. Tribute to Roger Noll.…",
+   "title": "Wednesday assorted links",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-582.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-03",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-02",
+   "summary": "In an important new paper, Andrés Irarrázaval, who is on the job market from LSE, shows that income inequality has fallen much more than we think when measured in a realistic manner: This paper reveals a global Great Levelling, hidden by standard top income shares. The average top 1% share of national income was 18%…",
+   "title": "The Great Levelling",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-great-levelling.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-03",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-02",
+   "summary": "I have a more “jagged” view of this situation. Rather than “AI is clearly able to beat a human being in a blinded test of writing ability” I would say that a particular sub-set of modern writing is being taken over by AI submissions, or, perhaps, a sub-set of the literati who do the judging.…",
+   "title": "Henry Oliver on AI and writing styles",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/henry-oliver-on-ai-and-writing-styles.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-03",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-02",
+   "summary": "We could say the utility of accessing information on an interface like Twitter outweighed the costs. However, the costs are going through the attention trenches and seeing productive debate warped or mutated by different incentive structures that are inherent to the attention economy. On net, it is still worth it, but the distraction and distortion…",
+   "title": "AI will help fix some of the problems with the internet",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-will-help-fix-some-of-the-problems-with-the-internet.html"
+  },
   {
    "feed": "https://www.science.org/blogs/pipeline/feed",
    "first_seen": "2026-12-01",
@@ -908,26 +1025,6 @@
    "url": "https://marginalrevolution.com/marginalrevolution/2026/11/will-baird-book-maven-from-my-email.html"
   },
   {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-11-20",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-11-19",
-   "summary": "1. How to turn AI-written maths into a video. 2. Honeypot markets in everything? 3. Traveling a lot without going on planes (WSJ). 4. American audiovisual exports have plunged in terms of global share (I think that is fine and arguably good, by the way). 5. “There’s been a 30 year debate between cyber revolutionaries and…",
-   "title": "Thursday assorted links",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/thursday-assorted-links-579.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-11-19",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-11-19",
-   "summary": "In general I am bullish on the commercial prospects of AI companies, including Anthropic (do note I am on the Advisory Board, though with zero governance role and zero access to internal information). But I view today’s IPO as a sign of bearishness on any kind of extreme superintelligence, no matter what involved parties might…",
-   "title": "The Anthropic IPO",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/the-anthropic-ipo.html"
-  },
-  {
    "feed": "https://www.science.org/blogs/pipeline/feed",
    "first_seen": "2026-11-19",
    "kind": "post",
@@ -1006,26 +1103,6 @@
    "summary": "The latest in our series with the Democratic majority",
    "title": "Now We Act: With Rep. Jamie Raskin on the Constitution vs. Corruption",
    "url": "https://snyder.substack.com/p/now-we-act-with-rep-jamie-raskin"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-11-19",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-11-18",
-   "summary": "1. Chinese AI companies way down in value. 2. Allison Schrager is starting a podcast with Ken Rogoff. 3. Extensive survey of students on AI. 4. Robert Lynch on lookism. 5. New version of Claude Blattman. 6. Seb Krier on the Christiano interview. The whole dialogue over this interview is a good example of why…",
-   "title": "Wednesday assorted links",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/wednesday-assorted-links-580.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-11-19",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-11-18",
-   "summary": "Output per hour worked increased by 2.5% in Quarter 3 (July to Sept) 2026 compared with the same quarter a year ago, reflecting a 2.0% increase in GVA and a 0.5% decrease in hours worked. Output per worker increased by 2.0% in Quarter 3 2026 compared with the same quarter a year ago. This was…",
-   "title": "UK productivity update",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/uk-productivity-update.html"
   },
   {
    "feed": "https://epoch.ai/atom.xml",
@@ -2758,16 +2835,6 @@
    "url": "https://thezvi.wordpress.com/2026/10/23/the-hackening/"
   },
   {
-   "feed": "https://terrytao.wordpress.com/feed/",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "terence-tao",
-   "published": "2026-10-23",
-   "summary": "The IAS has opened its application page for its membership program for the upcoming year. This by itself would be unremarkable — the program does this every year — but there is an additional statement included in the announcement: We realize that applying to positions in the current environment is stressful. To help alleviate this,…",
-   "title": "IAS applications for membership in the school of mathematics",
-   "url": "https://terrytao.wordpress.com/2026/10/23/ias-applications-for-membership-in-the-school-of-mathematics/"
-  },
-  {
    "feed": "https://phillipspobrien.substack.com/feed",
    "first_seen": "2026-10-24",
    "kind": "podcast",
@@ -2866,16 +2933,6 @@
    "summary": "A movie review, plus some thoughts on dishonesty, belief, and human communication.",
    "title": "“You Can See Everything” and the nature of liars",
    "url": "https://www.noahpinion.blog/p/you-can-see-everything-and-the-nature"
-  },
-  {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-10-21",
-   "summary": "A lot of AIs were misaligned this week. A fun little survey. This is not coverage of The Hackening, which appears to have arrived early, including a core vulnerability in PHP. That is a developing story. I will cover it …",
-   "title": "Misaligned!",
-   "url": "https://thezvi.wordpress.com/2026/10/21/misaligned/"
   },
   {
    "feed": "https://scottaaronson.blog/?feed=rss2",
@@ -3708,16 +3765,6 @@
    "url": "https://anneapplebaum.substack.com/p/canadas-counter-revolution"
   },
   {
-   "feed": "https://www.science.org/blogs/pipeline/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "derek-lowe",
-   "published": "2026-09-24",
-   "summary": "I haven’t been sure what to make of the report that this Science piece is referring to. Anthropic says that it has blocked efforts to use its Claude AI systems for a number of undesirable functions, including possible design of bioweapons. One the one hand, it is unfortunately plausible that sufficiently powerful systems could be used in this manner, and that’s really something that we would want…",
-   "title": "AI Help for Biological or Chemical Weapons",
-   "url": "https://www.science.org/content/blog-post/ai-help-biological-or-chemical-weapons"
-  },
-  {
    "feed": "https://epoch.ai/atom.xml",
    "first_seen": "2026-10-24",
    "kind": "post",
@@ -4306,46 +4353,6 @@
    "summary": "Daft DSA drafts delusional demands",
    "title": "Ten Democratic Socialists of America (DSA) Arguments for Socialism and Why They’re Wrong",
    "url": "https://www.alexnowrasteh.com/p/ten-democratic-socialists-of-america"
-  },
-  {
-   "feed": "https://www.alexnowrasteh.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "alex-nowrasteh",
-   "published": "2026-08-04",
-   "summary": "States could fix their local immigration problems before they become a national crisis.",
-   "title": "Senators Introduce Bipartisan Bill to Let States Sponsor Foreign Workers",
-   "url": "https://www.alexnowrasteh.com/p/bipartisan-bill-to-let-states-sponsor"
-  },
-  {
-   "feed": "https://erictopol.substack.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "podcast",
-   "person": "eric-topol",
-   "published": "2026-08-04",
-   "summary": "Watch now (54 mins) | Sarah Urbut MD, PhD Takes Us Through Her Landmark Nature Paper",
-   "title": "Sarah Urbut: Predicting Your Health Arc",
-   "url": "https://erictopol.substack.com/p/predicting-your-health-arc"
-  },
-  {
-   "feed": "https://www.dwarkesh.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "podcast",
-   "person": "dwarkesh-patel",
-   "published": "2026-08-03",
-   "summary": "The end of cheap compute?",
-   "title": "Why smarter AI models could drive up compute prices 10x",
-   "url": "https://www.dwarkesh.com/p/why-compute-might-get-10x-more-expensive-video"
-  },
-  {
-   "feed": "https://anneapplebaum.substack.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "anne-applebaum",
-   "published": "2026-08-03",
-   "summary": "It works, every single time",
-   "title": "The Far-Right Playbook in Action",
-   "url": "https://anneapplebaum.substack.com/p/the-far-right-playbook-in-action"
   }
  ]
 }
