@@ -15,6 +15,76 @@
  },
  "items": [
   {
+   "feed": "https://www.noahpinion.blog/feed",
+   "first_seen": "2026-12-04",
+   "kind": "post",
+   "person": "noah-smith",
+   "published": "2026-12-03",
+   "summary": "The Long 1970s are over, and the anti-development mindset has to go.",
+   "title": "Democrats must reject degrowth",
+   "url": "https://www.noahpinion.blog/p/democrats-must-reject-degrowth"
+  },
+  {
+   "feed": "https://www.cbo.gov/publications/all/rss.xml",
+   "first_seen": "2026-12-04",
+   "kind": "report",
+   "person": "cbo",
+   "published": "2026-12-03",
+   "summary": "Presentation about work by Aaron Krupkin, George McArdle, and Eric Schulman to the Congressional Data Task Force.",
+   "title": "Research Collaborations: Exploring AI for EEAA Reports",
+   "url": "https://www.cbo.gov/publication/62883"
+  },
+  {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2026-12-04",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-12-03",
+   "summary": "I had to go back to the full seven-day schedule this week now that I am back from vacation, and I am still behind. Too many big things are happening. There is something going on in crypto. It is kind …",
+   "title": "AI #197: Beware the Handover",
+   "url": "https://thezvi.wordpress.com/2026/12/03/ai-197-beware-the-handover/"
+  },
+  {
+   "feed": "https://terrytao.wordpress.com/feed/",
+   "first_seen": "2026-12-04",
+   "kind": "post",
+   "person": "terence-tao",
+   "published": "2026-12-03",
+   "summary": "[This is a guest post by Paul-Olivier Dehaye (PersonalData.IO, Data.Foundation and Hestia.ai). — T.] “If you don’t have an opinion on your own cognition, someone in Silicon Valley is going to come along and create one for you. And they’re going to say `Your cognition is the same as my embedding, and I can replace…",
+   "title": "Who owns the embedding of your mathematics?",
+   "url": "https://terrytao.wordpress.com/2026/12/03/who-owns-the-embedding-of-your-mathematics/"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-04",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-03",
+   "summary": "1. They no longer call it John Wayne Airport (NYT). 2. The divorce predictor app? 3. Trifonov discovers Latin American music (NYT). 4. Humanity was hitting a wall before AI came along. 5. Liechenstein has a funny kind of lump sum taxation for the wealthy? (FT). Here is a non-gated overview of the practice. 6.…",
+   "title": "Thursday assorted links",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-580.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-04",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-03",
+   "summary": "Naomi Couriel, Buenos Aires, to become leading Spanish-language explainer of AI on YouTube. Vartan Shadarevian, Princeton economics, AI agents. Guntur Iqbal, Jakarta, writings on government and progress in Indonesia. Zubin Jain, Singapore, new magazine about Singapore. Aarav Chouhan, 17, North Carolina, general career support. Victoria Ren, DC, Abundance and Progress. Viktoriia Portnaia, Kyiv…",
+   "title": "Emergent Ventures, 61st cohort",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/emergent-ventures-61st-cohort.html"
+  },
+  {
+   "feed": "https://epoch.ai/atom.xml",
+   "first_seen": "2026-12-04",
+   "kind": "post",
+   "person": "epoch-ai",
+   "published": "2026-12-03",
+   "summary": "US adults identify AI-generated images from early Midjourney models about 71% of the time, but only 54% of the time for models released since 2025.",
+   "title": "People spot AI-generated images from recent models 54% of the time, close to chance",
+   "url": "https://epoch.ai/data-insights/ai-image-detection-accuracy"
+  },
+  {
    "feed": "https://www.science.org/blogs/pipeline/feed",
    "first_seen": "2026-12-03",
    "kind": "post",
@@ -965,16 +1035,6 @@
    "url": "https://marginalrevolution.com/marginalrevolution/2026/11/friday-assorted-links-600.html"
   },
   {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-11-20",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-11-20",
-   "summary": "Is agentic research any good? Dr Yanagizawa-Drott and his colleague, Olaf Willner, used an AI verifier to check 1,000 APE papers. None was error-free; 842 contained at least one severe error, including ones invalidating headline results. To see roughly how Ape stacks up against human primates, The Economist teamed up with Refine, the research-verification firm…",
-   "title": "AIs vs. humans in economics papers",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/ais-vs-humans-in-economics-papers.html"
-  },
-  {
    "feed": "https://anneapplebaum.substack.com/feed",
    "first_seen": "2026-11-24",
    "kind": "post",
@@ -1013,16 +1073,6 @@
    "summary": "Happy Zvi finally takes a real vacation day. I was gone until Monday. I have posts queued up for the weekend and I will see you all on Tuesday. Oh, also I hear there is some sort of IPO today? …",
    "title": "AI #195: Opening Bell",
    "url": "https://thezvi.wordpress.com/2026/11/19/ai-195-opening-bell/"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-11-19",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-11-19",
-   "summary": "Tyler and Alex, I have built Marginalia Library: using AI and the archives you have helpfully posted, I found every time a book has been mentioned on Marginal Revolution and created a searchable, browsable catalog. The catalog currently covers 13,315 mentions of 7,968 books across 7,306 posts. Mentions come from the entire Marginal Revolution corpus,…",
-   "title": "Will Baird, book maven (from my email)",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/will-baird-book-maven-from-my-email.html"
   },
   {
    "feed": "https://www.science.org/blogs/pipeline/feed",
@@ -2785,16 +2835,6 @@
    "url": "https://phillipspobrien.substack.com/p/weekend-update-208-trump-reacts-to"
   },
   {
-   "feed": "https://terrytao.wordpress.com/feed/",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "terence-tao",
-   "published": "2026-10-24",
-   "summary": "[This is a guest post by Abhinav Nellore, Johannes Schmitt, Soledad Villar, and Rachel Ward – T.] OpenAI’s math write-ups at https://github.com/openai/math can be difficult to understand and can have incomplete citations. https://github.com/mathcommunity/oai-math-revised/ seeks to be an inclusive effort to improve these write-ups, and the broader math community–students, postdocs, professors, and…",
-   "title": "oai-math-revised: a community hub for revising OpenAI’s math write-ups",
-   "url": "https://terrytao.wordpress.com/2026/10/24/oai-math-revised-a-community-hub-for-revising-openais-math-write-ups/"
-  },
-  {
    "feed": "https://snyder.substack.com/feed",
    "first_seen": "2026-10-24",
    "kind": "podcast",
@@ -2883,16 +2923,6 @@
    "summary": "What I learned from touring Intel’s most advanced fab and talking to its leadership.",
    "title": "What will computer chips look like in 2045?",
    "url": "https://www.dwarkesh.com/p/intel-tour"
-  },
-  {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-10-22",
-   "summary": "It was the probably worst day in cybersecurity history. So far. Not only is there a critical flaw in PHP that due to a leak was announced a day before the fix would be available, sending most of the internet …",
-   "title": "AI #191: The Hackening Begins",
-   "url": "https://thezvi.wordpress.com/2026/10/22/ai-191-the-hackening-begins/"
   },
   {
    "feed": "https://phillipspobrien.substack.com/feed",
@@ -3303,16 +3333,6 @@
    "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now New benchmark shows how AI models lack intuitive visual reasoning:…Humanity’s Sixth Sense highlights some shortcomings of current AI systems…AI startups Elorian and Scale AI have built…",
    "title": "Import AI 476: Creativity and RSI; worse-than-China open weight models; AI goes to space",
    "url": "https://jack-clark.net/2026/10/12/import-ai-476-creativity-and-rsi-worse-than-china-open-weight-models-ai-goes-to-space/"
-  },
-  {
-   "feed": "https://www.noahpinion.blog/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "noah-smith",
-   "published": "2026-10-11",
-   "summary": "Re-upping my election post-mortem, so that we don’t forget.",
-   "title": "Why Donald Trump won in 2024",
-   "url": "https://www.noahpinion.blog/p/why-donald-trump-won-in-2024"
   },
   {
    "feed": "https://phillipspobrien.substack.com/feed",
@@ -3935,16 +3955,6 @@
    "url": "https://erictopol.substack.com/p/why-did-two-major-clinical-trials"
   },
   {
-   "feed": "https://epoch.ai/atom.xml",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "epoch-ai",
-   "published": "2026-09-14",
-   "summary": "The share of US adults using AI at least 6 days a week rose from 8% in March 2026 to 19% in August 2026, according to Epoch AI/Ipsos polling.",
-   "title": "Near-daily AI use among US adults has more than doubled in six months",
-   "url": "https://epoch.ai/data-insights/near-daily-ai-use-doubled"
-  },
-  {
    "feed": "https://www.alexnowrasteh.com/feed",
    "first_seen": "2026-10-24",
    "kind": "post",
@@ -4343,16 +4353,6 @@
    "summary": "We worked with The Texas Tribune to identify the agent who killed a man.",
    "title": "New Docs Show Another Border Patrol Agent Under Investigation for Killing",
    "url": "https://www.alexnowrasteh.com/p/new-docs-show-another-border-patrol"
-  },
-  {
-   "feed": "https://www.alexnowrasteh.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "alex-nowrasteh",
-   "published": "2026-08-05",
-   "summary": "Daft DSA drafts delusional demands",
-   "title": "Ten Democratic Socialists of America (DSA) Arguments for Socialism and Why They’re Wrong",
-   "url": "https://www.alexnowrasteh.com/p/ten-democratic-socialists-of-america"
   }
  ]
 }
