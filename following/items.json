@@ -15,6 +15,106 @@
  },
  "items": [
   {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2026-12-05",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-12-05",
+   "summary": "For a while there were rumors that AI companies are sitting on discoveries that could compromise encryption in various ways. Then it turned out these were more than rumors. Our systems are less secure than we expected, and will remain …",
+   "title": "AI Makes Breakthroughs in Cryptography",
+   "url": "https://thezvi.wordpress.com/2026/12/05/ai-makes-breakthroughs-in-cryptography/"
+  },
+  {
+   "feed": "https://www.noahpinion.blog/feed",
+   "first_seen": "2026-12-05",
+   "kind": "podcast",
+   "person": "noah-smith",
+   "published": "2026-12-04",
+   "summary": "More thoughts about the scariest thing on Earth.",
+   "title": "AI biosecurity: What can we do?",
+   "url": "https://www.noahpinion.blog/p/ai-biosecurity-what-can-we-do"
+  },
+  {
+   "feed": "https://www.cbo.gov/publications/all/rss.xml",
+   "first_seen": "2026-12-05",
+   "kind": "report",
+   "person": "cbo",
+   "published": "2026-12-04",
+   "summary": "Letter to the Honorable Ron Johnson",
+   "title": "Preliminary Estimate of the Budgetary Effects of Enacting S. 5765, the Stop Scaring Seniors Act",
+   "url": "https://www.cbo.gov/publication/62945"
+  },
+  {
+   "feed": "https://www.cbo.gov/publications/all/rss.xml",
+   "first_seen": "2026-12-05",
+   "kind": "report",
+   "person": "cbo",
+   "published": "2026-12-04",
+   "summary": "Presentation by Sam Papenfuss, Deputy Director of CBO's Budget Analysis Division, at the Council of State Governments 2026 National Conference.",
+   "title": "Federal Fiscal Policy",
+   "url": "https://www.cbo.gov/publication/62916"
+  },
+  {
+   "feed": "https://www.alexnowrasteh.com/feed",
+   "first_seen": "2026-12-05",
+   "kind": "post",
+   "person": "alex-nowrasteh",
+   "published": "2026-12-04",
+   "summary": "This week, Congress passed the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA), which streamlines and deregulates some elements of the onerous permitting process for energy and infrastructure in the United States.",
+   "title": "Legal Immigration Needs a BAAJA",
+   "url": "https://www.alexnowrasteh.com/p/legal-immigration-needs-a-baaja"
+  },
+  {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2026-12-05",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-12-04",
+   "summary": "To what extent is the Anthropic plan, or those of other AI labs, functionally similar to ‘our AIs take over the world, except, you know, for the right reasons, and it’s good’? This is again the question of ‘handoverism,’ of …",
+   "title": "Being Against Handoverism",
+   "url": "https://thezvi.wordpress.com/2026/12/04/being-against-handoverism/"
+  },
+  {
+   "feed": "https://terrytao.wordpress.com/feed/",
+   "first_seen": "2026-12-05",
+   "kind": "post",
+   "person": "terence-tao",
+   "published": "2026-12-04",
+   "summary": "As part of its competition series, the SAIR foundation is launching a new online mathematics challenge, opening for registration on December 10, and co-organized and funded by Susquehanna and supported by Hugging Face. (I serve as chair of the board at SAIR.) Season 1 of the challenge officially begins on January 10, and we hope…",
+   "title": "New SAIR competition: the Understanding challenge",
+   "url": "https://terrytao.wordpress.com/2026/12/04/new-sair-competition-the-understanding-challenge/"
+  },
+  {
+   "feed": "https://scottaaronson.blog/?feed=rss2",
+   "first_seen": "2026-12-05",
+   "kind": "post",
+   "person": "scott-aaronson",
+   "published": "2026-12-04",
+   "summary": "Now that things have calmed down for maybe a day or two on the AI cryptocalypse front (though I don’t want to jinx it), it’s time to return to your regularly scheduled programming, about the AI mathocalypse. Rocco Servedio, Ran Canetti, and Yuval Rabani have asked me to advertise a survey of the CS theory…",
+   "title": "Owning Mathematics When Proofs Are Cheap: Guest Post by Mark Braverman",
+   "url": "https://scottaaronson.blog/?p=10448"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-05",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-04",
+   "summary": "From Adam Ozimek and Jiaxin He: George Borjas is out with a new paper in which he claims, once again, to find a negative effect from high-skilled immigration. This time he alleges that temporary skilled workers like H-1B visa holders have caused native workers’ wages to fall. We have written before that skilled workers at…",
+   "title": "High-skilled immigration and wages",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/high-skilled-immigration-and-wages.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-05",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-04",
+   "summary": "1. Six-page version of the Riemann proof. 2. Fining Netflix for an AI reconstruction of Michelangelo’s David’s penis. 3. Things Done Well — Substack on British institutional successes. 4. Home Depot. 5. Health economist job opening at Coefficient Giving. 6. Econ department rankings by papers in the Top Five.",
+   "title": "Friday assorted links",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-602.html"
+  },
+  {
    "feed": "https://www.noahpinion.blog/feed",
    "first_seen": "2026-12-04",
    "kind": "post",
@@ -50,7 +150,7 @@
    "kind": "post",
    "person": "terence-tao",
    "published": "2026-12-03",
-   "summary": "[This is a guest post by Paul-Olivier Dehaye (PersonalData.IO, Data.Foundation and Hestia.ai). — T.] “If you don’t have an opinion on your own cognition, someone in Silicon Valley is going to come along and create one for you. And they’re going to say `Your cognition is the same as my embedding, and I can replace…",
+   "summary": "[This is a guest post by Paul-Olivier Dehaye (PersonalData.IO, Data.Foundation and Hestia.ai). This blog post was initially written in a different file format and converted using AI. Author AI disclosure: drafted with Claude (Anthropic) from my notes; revised and checked by me. The embeddings of that conversation now sit with Anthropic, and I will be…",
    "title": "Who owns the embedding of your mathematics?",
    "url": "https://terrytao.wordpress.com/2026/12/03/who-owns-the-embedding-of-your-mathematics/"
   },
@@ -700,7 +800,7 @@
    "kind": "report",
    "person": "metr",
    "published": "2026-11-24",
-   "summary": "OpenAI recently published the base-model log-perplexity of 13 models it has trained since GPT-3.5, measured on a fixed held-out dataset sourced from its own codebase. It shows an acceleration in pretraining loss: since early 2026, loss on this dataset has been falling several times faster than from 2022 through 2025 (roughly 4 to 10 times, depending on how the trend is fit). If the current pace…",
+   "summary": "Update (December 4, 2026): Anthropic has since published its own pretraining loss over time , along with some information about its training compute. Its loss also seems to have been falling faster in 2026 than in previous years, but this is less pronounced than in OpenAI’s data. Part of the difference may be that OpenAI’s loss was relatively flat before 2026 while Anthropic’s loss kept…",
    "title": "Interpreting a recent acceleration in pretraining loss",
    "url": "https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/"
   },
@@ -915,16 +1015,6 @@
    "url": "https://marginalrevolution.com/marginalrevolution/2026/11/saturday-assorted-links-587.html"
   },
   {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-11-21",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-11-21",
-   "summary": "Faris Allafi, Abu Dhabi, 13, train AI models. Eliel Selin, Helsinki, 18, AI agents. Robert Boswall, London area, energy information for the UK. Alex Yang, Harvard, genetics for better organ transplants. Stanislaw Tomaszewski, Warsaw area, AI agents and the organization of trucking. Jonas Dolezal, London, nuclear fusion. Shawnak Shivakumar, Stanford, longevity research. Ruzgar Albayrak, Izmir,…",
-   "title": "Emergent Ventures, 60th cohort",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/emergent-ventures-60th-cohort.html"
-  },
-  {
    "feed": "https://www.science.org/blogs/pipeline/feed",
    "first_seen": "2026-11-21",
    "kind": "post",
@@ -1023,16 +1113,6 @@
    "summary": "Contents Overview 1 Background 2 Methodology 3 Results 4 Robustness Checks 5 Discussion 6 Acknowledgments Appendices A Difficulty Estimation and Baselining B Time Horizon Diagnostics C MCI Modelling Methodology D Limitations of IRT E MCI Robustness Checks F Estimating Lifecycle Cost for Tasks G Data Integrity and Reward Hacking H Changes in Capability Growth Rates I Inference Scaling J Swarm…",
    "title": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
    "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-11-21",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-11-20",
-   "summary": "1. Markets drive moods, and not vice versa? 2. AI literary scandals and the future of the Latin American novel. 3. New Stripe Press website. 4. Does Claude’s constitution mean anything? 5. Did the Baby Boom help cause the later divorce boom? 6. “Social adversity in early life has minimal, predominantly positive long-term consequences for…",
-   "title": "Friday assorted links",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/friday-assorted-links-600.html"
   },
   {
    "feed": "https://anneapplebaum.substack.com/feed",
@@ -2745,16 +2825,6 @@
    "url": "https://www.alexnowrasteh.com/p/immigrants-arent-coming-to-blow-you"
   },
   {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-10-27",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-10-26",
-   "summary": "Gemini 4’s model card is a compact 14 pages. Its safety and security report has 217. This is The Way. It also means we have a lot of new reading material. I will quickly summarize the model card, then focus …",
-   "title": "Gemini 4 Argon: The Model and Safety Cards",
-   "url": "https://thezvi.wordpress.com/2026/10/26/gemini-4-argon-the-model-and-safety-cards/"
-  },
-  {
    "feed": "https://snyder.substack.com/feed",
    "first_seen": "2026-11-17",
    "kind": "podcast",
@@ -2793,16 +2863,6 @@
    "summary": "What will be next to break?",
    "title": "The internet breaks",
    "url": "https://www.noahpinion.blog/p/the-internet-breaks"
-  },
-  {
-   "feed": "https://terrytao.wordpress.com/feed/",
-   "first_seen": "2026-10-26",
-   "kind": "post",
-   "person": "terence-tao",
-   "published": "2026-10-25",
-   "summary": "[This is a guest post by the Advisory Group on Mathematics and Artificial Intelligence, crossposted from their site. This blog post was initially written in a different file format and converted using AI. — T.] In our September 29 recommendations, we outlined an approach to the release of AI-generated mathematical output by AI labs. Since…",
-   "title": "Disadvantages of Designating Mathematicians for AI Output Releases",
-   "url": "https://terrytao.wordpress.com/2026/10/25/disadvantages-of-designating-mathematicians-for-ai-output-releases/"
   },
   {
    "feed": "https://snyder.substack.com/feed",
@@ -2863,16 +2923,6 @@
    "summary": "This is one of those times - and there are many - when you should evaluate a biopharma news story based on the science and not on the stock market. I’m referring to the clinical trial data that Merck and Moderna released yesterday for their vaccine (intismeran autogene)/Keytruda combination in melanoma patients after surgery. That should probably read “released under duress”, because the data…",
    "title": "The Merck/Moderna Results",
    "url": "https://www.science.org/content/blog-post/merck-moderna-results"
-  },
-  {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-10-23",
-   "summary": "Last week at a small conference, there was talk about a future event referred to as The Hackening. As in, within 6-12 months, many predicted that due to advanced AIs and AI agents the internet would become a severely hostile …",
-   "title": "The Hackening",
-   "url": "https://thezvi.wordpress.com/2026/10/23/the-hackening/"
   },
   {
    "feed": "https://phillipspobrien.substack.com/feed",
@@ -3263,16 +3313,6 @@
    "summary": "This paper caught my eye, but it’s in one of those categories that tends to do so. There are a number of things about chemical reactions that most of us chemists tend to sort of slide past, but which are (in theory) subject to manipulation, and this sort of thing could turn out to be very useful. Electric fields and electric field gradients are one of those, and over the years there have been…",
    "title": "Accelerated Reactions in an Electric Field",
    "url": "https://www.science.org/content/blog-post/accelerated-reactions-electric-field"
-  },
-  {
-   "feed": "https://www.noahpinion.blog/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "noah-smith",
-   "published": "2026-10-13",
-   "summary": "It’s about time.",
-   "title": "A Nobel for New Keynesian macro, at last!",
-   "url": "https://www.noahpinion.blog/p/a-nobel-for-new-keynesian-macro-at"
   },
   {
    "feed": "https://scottaaronson.blog/?feed=rss2",
@@ -4343,16 +4383,6 @@
    "summary": "Locking in AI safety regulation now is a mistake.",
    "title": "8 Predictions for the Era of Continual Learning",
    "url": "https://www.dwarkesh.com/p/era-of-continual-learning"
-  },
-  {
-   "feed": "https://www.alexnowrasteh.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "alex-nowrasteh",
-   "published": "2026-08-06",
-   "summary": "We worked with The Texas Tribune to identify the agent who killed a man.",
-   "title": "New Docs Show Another Border Patrol Agent Under Investigation for Killing",
-   "url": "https://www.alexnowrasteh.com/p/new-docs-show-another-border-patrol"
   }
  ]
 }
