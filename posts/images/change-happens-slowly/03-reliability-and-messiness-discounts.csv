@@ -1,0 +1,4 @@
+stage,divisor_low,divisor_high,hours_low,hours_high
+Benchmark (50% success),1,1,40,40
+At 80% reliability,5,8,5,8
+On messy real work,2,2,2.5,4

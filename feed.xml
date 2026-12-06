@@ -14,6 +14,23 @@ Manual changes will be overwritten.
     <description>Essays by Gökhan Mergen on artificial intelligence, work, creativity, and the systems built around them.</description>
     <language>en</language>
     <item>
+      <title>Change Happens Slowly, Then All at Once: The Future of Work in 2027</title>
+      <link>https://www.gokhanmergen.com/blog-change-happens-slowly.html</link>
+      <guid isPermaLink="true">https://www.gokhanmergen.com/blog-change-happens-slowly.html</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Work / AI</category>
+      <description>2026 gave us faster hands. If the curve holds, 2027 will hand each of us a week of work every night, and a morning to make sense of it.</description>
+      <blog:readTime>8 min read</blog:readTime>
+      <content:encoded>&lt;p&gt;Human intuition was built for linear worlds. If you walk thirty paces, you end up thirty paces away. If you add one new signal to your ranking model each month, you can easily picture how many it will have five years from now.&lt;/p&gt;
+&lt;p&gt;Exponentials do not feel like that. They feel broken—right up until they feel overwhelming.&lt;/p&gt;
+&lt;p&gt;There is an &lt;a href=&quot;https://www.pbs.org/wgbh/nova/teachers/activities/3108_worldbal_01.html&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;old riddle&lt;/a&gt; about a lily pad in a pond that doubles in size every day. If it takes thirty days to cover the entire pond, when is the pond half full? Day twenty-nine. For the first three weeks, someone standing on the bank looking out at the water would barely notice anything happening at all. Even on day twenty-six, over 90 percent of the pond is still open water. Nothing looks urgent. The change looks incremental, manageable, almost boring. Then, in the final forty-eight hours, the entire landscape disappears beneath the surface.&lt;/p&gt;
+&lt;p&gt;Technological shifts follow this exact emotional arc. For years, progress accumulates quietly below the threshold of daily habit. You fold better tools into your existing routine, shave a few hours off your week, and assume the future is simply more of the same—just a little faster and a little cheaper.&lt;/p&gt;
+&lt;p&gt;Then the curve crosses a human-scale boundary, and the nature of the work changes state.&lt;/p&gt;
+&lt;h2&gt;2026: The Year of the Task Agent&lt;/h2&gt;
+&lt;p&gt;Look back at 2026, and it is obvious what this year delivered: &lt;strong&gt;agents that can actually do tasks.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;For the first time, AI stopped merely advising us from a chat sidebar and started touching the keyboard. Over the past twelve months, we moved well past tiny, one-shot prompts. Today, you can hand an agent a &lt;a href=&quot;https://metr.org/blog/2026-11-20-q4-2026-capability-update/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;substantial, scoped ticket&lt;/a&gt;—refactor a feature pipeline, prototype a new ranking signal from a design doc, reconcile two conflicting click-through dashboards, investigate a failing training run—and watch it run commands, read errors, iterate, and return a finished pull request or report.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>Futures for AI in 2027</title>
       <link>https://www.gokhanmergen.com/blog-futures-for-ai-in-2027.html</link>
       <guid isPermaLink="true">https://www.gokhanmergen.com/blog-futures-for-ai-in-2027.html</guid>

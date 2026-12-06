@@ -1,0 +1,6 @@
+period,months_ahead,hours_low,hours_high
+Late 2026 (today),0,2.5,4.0
++3 months,3,4.5,7.1
+Mid-2027,6,7.9,12.7
++9 months,9,14.1,22.6
+Late 2027,12,25.2,40.3
