@@ -15,6 +15,76 @@
  },
  "items": [
   {
+   "feed": "https://www.science.org/blogs/pipeline/feed",
+   "first_seen": "2026-12-07",
+   "kind": "post",
+   "person": "derek-lowe",
+   "published": "2026-12-07",
+   "summary": "Now that we have some independent data on the lead azide detonation in Iowa, let’s have a look at the topic again. You may have seen that the Environmental Protection Agency had already stated that they had not seen elevated lead levels in either air or water samples after the blast, and agnecy has concluded that the blast was not a “lead deposition event”, since soil samples were negative as…",
+   "title": "After the Lead Detonation in Iowa",
+   "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-07",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-07",
+   "summary": "The new Netflix thriller, Trinity, opens with three world powers converging on a region near the Antarctic in order to take control of a giant, newly-discovered, gas field. As an economist, my reaction was meh–just let the lowest cost producer control the field and the world’s consumers will be the ones to gain. Here’s the…",
+   "title": "The Economics of Trinity: Who Really Benefits from a Giant Gas Discovery?",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-trinity-who-really-benefits-from-a-giant-gas-discovery.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-07",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-07",
+   "summary": "We propose a method for estimating and simulating dynamic structural models in which the rational-expectations decision rule is replaced by the forward pass of a pre-trained large language model. We consider a calibrated two-asset life-cycle model of consumption and saving with unemployment risk. We hold the economic environment and estimation targets strictly fixed, while replacing…",
+   "title": "Structural Macroeconomics with AI Agents",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/structural-macroeconomics-with-ai-agents.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-07",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-07",
+   "summary": "1. Embarrassment. Uh oh. And from a lawyer. And more yet. And an AI investigation. And some biting comments from Ben Ansell. 2. How did octopus brains get so big? (NYT) 3. Our World in Data is hiring a writer. 4. NYT obituary for La Monte Young. 5. Ethan Mollick: “We will need to reconstruct…",
+   "title": "Monday assorted links",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-589.html"
+  },
+  {
+   "feed": "https://jack-clark.net/feed/",
+   "first_seen": "2026-12-07",
+   "kind": "post",
+   "person": "jack-clark",
+   "published": "2026-12-07",
+   "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. A shorter issue than usual this week because one of my kids has a fever so my weekend has been spent replenishing popsicles and having multiple ‘tea parties’ at a play kitchen. Subscribe now New benchmark…",
+   "title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
+   "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/"
+  },
+  {
+   "feed": "https://www.noahpinion.blog/feed",
+   "first_seen": "2026-12-07",
+   "kind": "post",
+   "person": "noah-smith",
+   "published": "2026-12-06",
+   "summary": "It’s been a wild, stupid ride.",
+   "title": "A requiem for Bitcoin",
+   "url": "https://www.noahpinion.blog/p/a-requiem-for-bitcoin"
+  },
+  {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2026-12-07",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-12-06",
+   "summary": "Jensen Huang was never going to have a good time testifying before Congress. It was always going to in part be a big tech humiliation ritual, but this was more than that. He played with fire for years. Jensen Huang …",
+   "title": "Congress Roasts Jensen Huang",
+   "url": "https://thezvi.wordpress.com/2026/12/06/congress-roasts-jensen-huang/"
+  },
+  {
    "feed": "https://marginalrevolution.com/feed",
    "first_seen": "2026-12-06",
    "kind": "post",
@@ -23,6 +93,26 @@
    "summary": "Clare Lombardelli, the Bank of England deputy governor for monetary policy, acknowledged at a conference last month that AI would “totally transform the profession” — hinting the BoE might employ fewer economists, albeit with “more interesting” jobs as their role might be to advise more than analyse. “In five or 10 years’ time, I imagine…",
    "title": "To what extent can AI replace economists?",
    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/to-what-extent-can-ai-replace-economists.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-07",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-06",
+   "summary": "New reporting from Reuters: – Google, OpenAI, and Anthropic have frozen all cryptography research at the request of the NSA. Anthropic stopped in October. Google stopped in November. – The NSA is considering new regulations requiring U.S. government-issued security clearances for cryptography work done by anyone working in the AI industry. – The NSA is…",
+   "title": "The show so far",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-show-so-far-2.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-07",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-06",
+   "summary": "1. You still can visit Cap-Haitien (Bloomberg). 2. Joan Didion favorite books? 3. Matt Huang on where cryptography is at right now. 4. The Nazi Party membership dataset. 5. Best Latin American albums of the year? And DNGDNGDNG – Vestigio, unpleasant music from Peru. 6. Do not forget Sister Wendy! 7. Jason Furman on AI…",
+   "title": "Sunday assorted links",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-593.html"
   },
   {
    "feed": "https://thezvi.wordpress.com/feed/",
@@ -915,26 +1005,6 @@
    "url": "https://phillipspobrien.substack.com/p/one-illusion-is-dying-but-there-is"
   },
   {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-11-24",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-11-23",
-   "summary": "That is a recent essay of mine, published in The Humanist Review of AI. Excerpt: One way to think of these matching gains is to say that AI helps consumers get hold of more customized products. The effective, available degree of product variety rises sharply due to AI. But again, that effect is not captured…",
-   "title": "The AI gains that gdp misses",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/the-ai-gains-that-gdp-misses.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-11-23",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-11-23",
-   "summary": "I wrote about the Tyranny of the Alphabet many years ago. In economics the standard then was to list authors alphabetically: Faculty members in top departments with surnames beginning with letters earlier in the alphabet are substantially more likely to be tenured, be fellows of the Econometric Society, and even win Nobel prizes (let’s see,…",
-   "title": "The Tyranny of the Alphabet 2",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/94257.html"
-  },
-  {
    "feed": "https://jack-clark.net/feed/",
    "first_seen": "2026-11-24",
    "kind": "post",
@@ -983,36 +1053,6 @@
    "summary": "The Kerch Bridge Goes Down--What Is The Bigger Picture?; Ukraine Continues To Show Greater Resilience And Adaptability In The Land War",
    "title": "Weekend Update #212: The Clock Is Ticking",
    "url": "https://phillipspobrien.substack.com/p/weekend-update-212-the-clock-is-ticking"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-11-22",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-11-22",
-   "summary": "Here is the abstract from a new NBER paper by Daniel Björkegren, David Lagakos & Mitchell VanVuren: This paper explores how economic growth driven by AI will impact the developing world. Our analysis is based on a growth model of a developed and developing economy where AI services are traded on the world market, and…",
-   "title": "Will AI Growth Reach the Developing World?",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/will-ai-growth-reach-the-developing-world.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-11-23",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-11-22",
-   "summary": "1. Jonathan Yardley, RIP (NYT). One of the great book reviewers. 2. Summary of the RH proof. 3. A site collecting my talks and links. 4. Humans were never in control. 5. The Buddhist AI cult? (New Yorker) 6. Teortaxes on user data vs. curated data.",
-   "title": "Sunday assorted links",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/sunday-assorted-links-591.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-11-23",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-11-22",
-   "summary": "From 2014 to 2024, the share of U.S. hourly workers paid below $15 in real terms fell by two-thirds, from 38 percent to 13 percent. Why? We first distinguish the entry and exit of employers—wherein high-paying employers have supplanted low-paying ones—from organizational changes among incumbent employers. Organizational changes can be imposed on employers by external…",
-   "title": "Increasing pay for lower wage workers",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/increasing-pay-for-lower-wage-workers.html"
   },
   {
    "feed": "https://thezvi.wordpress.com/feed/",
@@ -2735,16 +2775,6 @@
    "url": "https://www.noahpinion.blog/p/roundup-90-in-which-noah-joins-a"
   },
   {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-10-28",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-10-27",
-   "summary": "Anthropic is a frustrating company. Sometimes it will do things I greatly appreciate, including at substantial cost. They have taken bold stands, have a unique governance structure and have hired and worked to establish a relatively strong (but I think …",
-   "title": "Anthropic Versus Anthropic",
-   "url": "https://thezvi.wordpress.com/2026/10/27/anthropic-versus-anthropic/"
-  },
-  {
    "feed": "https://terrytao.wordpress.com/feed/",
    "first_seen": "2026-10-28",
    "kind": "post",
@@ -3203,16 +3233,6 @@
    "summary": "Z.ai’s GLM-5.3 is the top open-weight model on Epoch’s Cyber ECI, scoring where the closed-weight frontier stood 6–7 months earlier.",
    "title": "Open-weight models trail closed models in cyber capabilities by 6–7 months",
    "url": "https://epoch.ai/data-insights/open-closed-cyber-eci-gap"
-  },
-  {
-   "feed": "https://www.noahpinion.blog/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "noah-smith",
-   "published": "2026-10-15",
-   "summary": "Are we in 1872?",
-   "title": "AI vs. the railroads",
-   "url": "https://www.noahpinion.blog/p/ai-vs-the-railroads"
   },
   {
    "feed": "https://phillipspobrien.substack.com/feed",
@@ -3763,16 +3783,6 @@
    "summary": "Or click here if the above doesn’t work. Recorded in-person in my office at UT Austin, with a bulleted list containing “ARC,” “Scalable Oversight,” and “Models” behind me on my blackboard for some reason (I no longer remember who put those there or why). 90 minutes long. Sometimes you see my disembodied arm waving in…",
    "title": "My “Knowmads” podcast on science and AI",
    "url": "https://scottaaronson.blog/?p=10127"
-  },
-  {
-   "feed": "https://www.science.org/blogs/pipeline/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "derek-lowe",
-   "published": "2026-09-28",
-   "summary": "Here’s a recent paper illustrating an impurity problem that I’ll bet none of us out there have experienced! It describes process work on an antifungal molecule, efinaconazole, which is now available as a generic drug. The authors were checking the purity of various batches of the final product and kept noticing a small peak shouldering the desired one under LC conditions. They estimated it at…",
-   "title": "Now That's An Impurity Story",
-   "url": "https://www.science.org/content/blog-post/now-s-impurity-story"
   },
   {
    "feed": "https://www.quantamagazine.org/mathematics/feed/",
