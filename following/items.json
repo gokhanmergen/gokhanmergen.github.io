@@ -15,6 +15,36 @@
  },
  "items": [
   {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-08",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-08",
+   "summary": "Productivity trends are especially important to view over the longer-term, nonetheless: U.S. nonfarm business labor productivity grew at a 4.9% annualized rate in the third quarter of 2026, revised sharply up from the initial 3.6% estimate, according to the Bureau of Labor Statistics. Here is the link.",
+   "title": "Not the worst news",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/not-the-worst-news-2.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-08",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-08",
+   "summary": "Two tenure-track slots, here is the ad.",
+   "title": "GMU assistant professor of economics advertisement",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/gmu-assistant-professor-of-economics-advertisement.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-08",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-08",
+   "summary": "This has been one of my very best years for listening to classical music, most of all thanks to advanced AI models. I have learned so much more per week than ever before (sorry Bitcoin holders!). As for listening on disc or online this year, here is what struck me the most. Most but not…",
+   "title": "Classical music listening in 2026",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/classical-music-listening-in-2026.html"
+  },
+  {
    "feed": "https://www.science.org/blogs/pipeline/feed",
    "first_seen": "2026-12-07",
    "kind": "post",
@@ -23,6 +53,16 @@
    "summary": "Now that we have some independent data on the lead azide detonation in Iowa, let’s have a look at the topic again. You may have seen that the Environmental Protection Agency had already stated that they had not seen elevated lead levels in either air or water samples after the blast, and agnecy has concluded that the blast was not a “lead deposition event”, since soil samples were negative as…",
    "title": "After the Lead Detonation in Iowa",
    "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa"
+  },
+  {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2026-12-08",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-12-07",
+   "summary": "We have decided to pause AI research, but only into cryptography. This, and a series of cryptic announcements about unknown breakthroughs while urging us to upgrade our systems, is for now our national strategy for cryptography in the age of …",
+   "title": "AI Research Into Cryptography Is Paused",
+   "url": "https://thezvi.wordpress.com/2026/12/07/ai-research-into-cryptography-is-paused/"
   },
   {
    "feed": "https://marginalrevolution.com/feed",
@@ -63,6 +103,16 @@
    "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. A shorter issue than usual this week because one of my kids has a fever so my weekend has been spent replenishing popsicles and having multiple ‘tea parties’ at a play kitchen. Subscribe now New benchmark…",
    "title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
    "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/"
+  },
+  {
+   "feed": "https://epoch.ai/atom.xml",
+   "first_seen": "2026-12-08",
+   "kind": "post",
+   "person": "epoch-ai",
+   "published": "2026-12-07",
+   "summary": "On EBR-bench, Gemini 4 Neon, Gemini 4 Carbon, and Fable 5.2 are the first models to improve substantially over 10 board game playthroughs. Our breakdown of how frontier models learn from practice.",
+   "title": "AI can now learn from practice almost as much as humans on EBR-bench",
+   "url": "https://epoch.ai/data-insights/ebr-bench-learning-from-practice"
   },
   {
    "feed": "https://www.noahpinion.blog/feed",
@@ -193,6 +243,16 @@
    "summary": "Presentation by Sam Papenfuss, Deputy Director of CBO's Budget Analysis Division, at the Council of State Governments 2026 National Conference.",
    "title": "Federal Fiscal Policy",
    "url": "https://www.cbo.gov/publication/62916"
+  },
+  {
+   "feed": "https://www.cbo.gov/publications/all/rss.xml",
+   "first_seen": "2026-12-08",
+   "kind": "report",
+   "person": "cbo",
+   "published": "2026-12-04",
+   "summary": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues.",
+   "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 7, 2026",
+   "url": "https://www.cbo.gov/publication/62900"
   },
   {
    "feed": "https://www.alexnowrasteh.com/feed",
@@ -853,36 +913,6 @@
    "summary": "1. Macrohistory in six facts. 2. Patrick Collison on Tocqueville. 3. The minimum wage: current vs. lifetime perspectives. By Francisco Libano-Monteiro, on the economics job market from LSE. 4. Kurt Rosenwinkel, Ruby My Dear. 5. Profile of Perry Mehrling. 6. The jagged frontier.",
    "title": "Wednesday assorted links",
    "url": "https://marginalrevolution.com/marginalrevolution/2026/11/wednesday-assorted-links-581.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-11-25",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-11-25",
-   "summary": "Between 1970 and 1990 the U.S. legal services industry underwent a dramatic demand shift. Its employment share more than doubled and the relative wages of lawyers rose by 60%, in contrast to stability before and after. We attribute this shift to three related changes in the legal environment: a wave of new legislation and regulation…",
-   "title": "How did the United States become a lawyerly society?",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/how-did-the-united-states-become-a-lawyerly-society.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-11-25",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-11-25",
-   "summary": "Recently many people are debating whether AI will lead to our disempowerment. One simple example is that we might use AI to pursue or solve various intellectual tasks for us, rather than doing it ourselves. So say there are twenty important math problems, and we let the AIs (with some human guidance) take a crack…",
-   "title": "Avoiding disempowerment through protectionism?",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/avoiding-disempowerment-through-protectionism.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-11-26",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-11-25",
-   "summary": "We found that recent frontier models are now consistently proposing research designs that human and LLM graders alike judge more compelling than what the very top expert in the field has been developing. Yet these outstanding AI research designs are still often in service of new research questions that graders found substantially less valuable than…",
-   "title": "AI in research",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/ai-in-research.html"
   },
   {
    "feed": "https://www.science.org/blogs/pipeline/feed",
@@ -1935,6 +1965,16 @@
    "url": "https://terrytao.wordpress.com/2026/11/09/our-survey-of-early-career-mathematicians/"
   },
   {
+   "feed": "https://metr.org/feed.xml",
+   "first_seen": "2026-12-08",
+   "kind": "report",
+   "person": "metr",
+   "published": "2026-11-09",
+   "summary": "Note on independence: This evaluation was conducted under an unpaid agreement for AI R&D assessment. 1 We drafted the initial summary, and then Anthropic had the opportunity to review and edit the text. We signed off on this final text from the Claude Mythos 5.2 system card . 1) Summary of conclusions The following are METR’s observations from September 23 about Claude Mythos 5.2’s AI R&D…",
+   "title": "Summary of METR's predeployment evaluation of Claude Mythos 5.2",
+   "url": "https://metr.org/blog/2026-11-09-claude-mythos-5-2/"
+  },
+  {
    "feed": "https://jack-clark.net/feed/",
    "first_seen": "2026-11-10",
    "kind": "post",
@@ -2723,16 +2763,6 @@
    "summary": "Illegal immigrants reduce government deficits",
    "title": "The White House’s Estimated Cost of Illegal Immigration Rests on Bad Math",
    "url": "https://www.alexnowrasteh.com/p/the-white-houses-estimated-cost-of"
-  },
-  {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-10-29",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-10-28",
-   "summary": "The full text is finally here, so we are giving it the full RTFB of model card treatment. First, a recap of the state of Anthropic finances, then a close reading of the relevant parts of the S-1. A lot …",
-   "title": "Anthropic Files Its S-1",
-   "url": "https://thezvi.wordpress.com/2026/10/28/anthropic-files-its-s-1/"
   },
   {
    "feed": "https://terrytao.wordpress.com/feed/",
@@ -3985,16 +4015,6 @@
    "url": "https://epoch.ai/latest/scaling-ai-data-centers-research"
   },
   {
-   "feed": "https://epoch.ai/atom.xml",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "epoch-ai",
-   "published": "2026-09-16",
-   "summary": "OpenAI's GPT-6 Astra tops the Epoch Capabilities Index (ECI) with a score of 166, ahead of Claude Fable 5.1 at 164 and GPT-5.6 Sol at 162. Its Math-ECI of 170 sets a new record, but on software engineering benchmarks its SWE-ECI of 164 still lags behind Fable 5.1's 167.",
-   "title": "GPT-6 Astra leads on math benchmarks, but not on software engineering",
-   "url": "https://epoch.ai/data-insights/astra-eci-breakdown"
-  },
-  {
    "feed": "https://scottaaronson.blog/?feed=rss2",
    "first_seen": "2026-10-24",
    "kind": "post",
@@ -4183,6 +4203,16 @@
    "summary": "I woke up yesterday with the following thoughts, which are probably either obvious or dumb. A central thesis that many readers, including me, took from Douglas Hofstadter’s Gödel Escher Bach when young was that the secret of intelligence (and therefore, of AI) was going to have a lot to do with self-referentiality and “strange loops.”…",
    "title": "LLMs and self-referentiality",
    "url": "https://scottaaronson.blog/?p=10046"
+  },
+  {
+   "feed": "https://metr.org/feed.xml",
+   "first_seen": "2026-12-08",
+   "kind": "report",
+   "person": "metr",
+   "published": "2026-09-01",
+   "summary": "Note on independence: This evaluation was conducted under an unpaid agreement for AI R&D assessment. 1 We drafted the initial summary, and then Anthropic had the opportunity to review and edit the text. We signed off on this final text from the Claude Mythos 5.1 system card . We conducted a preliminary assessment of Mythos 5.1’s AI R&D capabilities 2 . This assessment was based primarily 3 on…",
+   "title": "Summary of METR's predeployment evaluation of Claude Mythos 5.1",
+   "url": "https://metr.org/blog/2026-09-01-claude-mythos-5-1/"
   },
   {
    "feed": "https://www.dwarkesh.com/feed",
