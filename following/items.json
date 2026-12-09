@@ -15,6 +15,116 @@
  },
  "items": [
   {
+   "feed": "https://www.quantamagazine.org/mathematics/feed/",
+   "first_seen": "2026-12-09",
+   "kind": "post",
+   "person": "quanta",
+   "published": "2026-12-09",
+   "summary": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go.",
+   "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+   "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
+  },
+  {
+   "feed": "https://www.noahpinion.blog/feed",
+   "first_seen": "2026-12-09",
+   "kind": "post",
+   "person": "noah-smith",
+   "published": "2026-12-09",
+   "summary": "It’s not about race, it’s about public spaces that work for everyone.",
+   "title": "America needs safe subways",
+   "url": "https://www.noahpinion.blog/p/america-needs-safe-subways"
+  },
+  {
+   "feed": "https://www.cbo.gov/publications/all/rss.xml",
+   "first_seen": "2026-12-09",
+   "kind": "report",
+   "person": "cbo",
+   "published": "2026-12-09",
+   "summary": "CBO estimates the cost of having the federal government guarantee the solvency of Fannie Mae and Freddie Mac if they are released from government control and the effects of such a guarantee on the federal budget and the mortgage market.",
+   "title": "Valuing Federal Guarantees for Fannie Mae and Freddie Mac After Conservatorship",
+   "url": "https://www.cbo.gov/publication/62885"
+  },
+  {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2026-12-09",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-12-09",
+   "summary": "Two days ago AB 1 and SB 27 were introduced in California. I did an emergency RTFB (read the bill) and am happy to endorse both measures. There is still much that needs to be ironed out or improved in …",
+   "title": "Exploring Perplexity and How to Pace the Frontier",
+   "url": "https://thezvi.wordpress.com/2026/12/09/exploring-perplexity-and-how-to-pace-the-frontier/"
+  },
+  {
+   "feed": "https://terrytao.wordpress.com/feed/",
+   "first_seen": "2026-12-09",
+   "kind": "post",
+   "person": "terence-tao",
+   "published": "2026-12-09",
+   "summary": "[This is a guest post by Raghu Meka. -T.] This is to bring attention to a new publication venue anonymath.ai. Whether you uncover a result yourself or an AI solves a problem incidentally en route to another goal, you may want to disseminate the discovery without putting your name on 100% AI-generated work. Submitting to…",
+   "title": "Anonymath.ai",
+   "url": "https://terrytao.wordpress.com/2026/12/08/anonymath-ai/"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-09",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-09",
+   "summary": "1. On different corporate tax regimes. Jokey. 2. MIE: “Zhang Fei and Guan Yu, a capybara and a pony, both named after historical Chinese warlords, were recently available to rent for $75 and $120 per hour in Shenzhen.” (NYT) 3. Using AI at the thrift store to spot books. 4. The lost Gram Parsons tapes…",
+   "title": "Wednesday assorted links",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-583.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-09",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-09",
+   "summary": "This is so far the best job market paper I have seen this season, by Arjun Ramani and Whitney Zhang (Whitney being on the job market from MIT): We study the labor market consequences of technologies that affect signals in hiring across two contrasting settings: applicant use of generative AI since 2023 and firm adoption…",
+   "title": "Adversarial Hiring",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/adversarial-hiring.html"
+  },
+  {
+   "feed": "https://www.science.org/blogs/pipeline/feed",
+   "first_seen": "2026-12-09",
+   "kind": "post",
+   "person": "derek-lowe",
+   "published": "2026-12-08",
+   "summary": "Getting therapeutics across the blood-brain barrier is a long, long-standing problem in drug discovery. As those in the field appreciate, the blood vessels in the brain (and boy, are there a lot of them) have particularly tight cellular membrane junctions in their epithelial layers, and this region of the bloodstream is notably resistant to letting foreign substances diffuse through. Which is…",
+   "title": "Into the Brain We Go",
+   "url": "https://www.science.org/content/blog-post/brain-we-go"
+  },
+  {
+   "feed": "https://www.cbo.gov/publications/all/rss.xml",
+   "first_seen": "2026-12-09",
+   "kind": "report",
+   "person": "cbo",
+   "published": "2026-12-08",
+   "summary": "The federal budget deficit totaled $588 billion in October and November 2026, the first two months of fiscal year 2027, CBO estimates. That amount is $130 billion more than the deficit recorded during the same period last fiscal year.",
+   "title": "Monthly Budget Review: November 2026",
+   "url": "https://www.cbo.gov/publication/61987"
+  },
+  {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2026-12-09",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-12-08",
+   "summary": "Welcome to this rare double edition of RTFB (Read the Bill). We got two important bills on December 7 in California, AB 1 and SB 27. This post examines them both. We also got SB 11, which would impose an …",
+   "title": "RTFB: California Bills AB 1 and SB 27",
+   "url": "https://thezvi.wordpress.com/2026/12/08/rtfb-california-bills-ab-1-and-sb-27/"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-09",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-08",
+   "summary": "1. AI-driven growth and the change in the primary deficit? 2. A Matt Clancy scenario for semi-explosive growth. 3. Fertility and status correlations, across the American decades. 4. Latin America embraces data centers (WSJ). 5. “AURA is physical AI brought into the IVF lab, a system that perceives, reasons, and executes the 200-plus precise steps…",
+   "title": "Tuesday assorted links",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-598.html"
+  },
+  {
    "feed": "https://marginalrevolution.com/feed",
    "first_seen": "2026-12-08",
    "kind": "post",
@@ -50,7 +160,7 @@
    "kind": "post",
    "person": "derek-lowe",
    "published": "2026-12-07",
-   "summary": "Now that we have some independent data on the lead azide detonation in Iowa, let’s have a look at the topic again. You may have seen that the Environmental Protection Agency had already stated that they had not seen elevated lead levels in either air or water samples after the blast, and agnecy has concluded that the blast was not a “lead deposition event”, since soil samples were negative as…",
+   "summary": "Now that we have some independent data on the lead azide detonation in Iowa, let’s have a look at the topic again. You may have seen that the Environmental Protection Agency had already stated that they had not seen elevated lead levels in either air or water samples after the blast, and the agency has concluded that the blast was not a “lead deposition event”, since soil samples were negative as…",
    "title": "After the Lead Detonation in Iowa",
    "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa"
   },
@@ -835,26 +945,6 @@
    "url": "https://podcasters.spotify.com/pod/show/matt-kaeberlein/episodes/Rapamycin-and-Longevity-What-the-New-Study-Actually-Found-e3ssiu4"
   },
   {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-11-27",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-11-26",
-   "summary": "1. What is Rockabilly? (short video) 2. What is the plan to grow Chicago? 3. On Chinese clinical trials. 4. The economy is booming. 5. Seb Krier, on Pinker. 6. At least one attempt at asteroid deflection succeeded. 7. Progress in green cement production?",
-   "title": "Thanksgiving assorted links",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/thanksgiving-assorted-links-6.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-11-26",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-11-26",
-   "summary": "Here is the audio, video, and transcript. From the episode summary: Tyler and Moxie discuss whether AI could break cryptography, Marlinspike’s own private AI chat service, his case for surveilling AI models instead of the humans using them, his skepticism of airport facial recognition, the case he tentatively makes for consent-based over centralized surveillance, why…",
-   "title": "My excellent Conversation with Moxie Marlinspike of Signal",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/my-excellent-conversation-with-moxie-marlinspike-of-signal.html"
-  },
-  {
    "feed": "https://www.noahpinion.blog/feed",
    "first_seen": "2026-11-26",
    "kind": "post",
@@ -903,16 +993,6 @@
    "summary": "I feel like my previous posts (and post titles), and podcasts, and talks, have failed to do full justice to the magnitude of what’s now happening, so I’m trying again. Last night, we had friends and colleagues over for dinner. We were still trying to process OpenAI’s and Anthropic’s proofs of VP ≠ VNP—hot on…",
    "title": "HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT",
    "url": "https://scottaaronson.blog/?p=10379"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-11-26",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-11-25",
-   "summary": "1. Macrohistory in six facts. 2. Patrick Collison on Tocqueville. 3. The minimum wage: current vs. lifetime perspectives. By Francisco Libano-Monteiro, on the economics job market from LSE. 4. Kurt Rosenwinkel, Ruby My Dear. 5. Profile of Perry Mehrling. 6. The jagged frontier.",
-   "title": "Wednesday assorted links",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/wednesday-assorted-links-581.html"
   },
   {
    "feed": "https://www.science.org/blogs/pipeline/feed",
@@ -2605,16 +2685,6 @@
    "url": "https://www.alexnowrasteh.com/p/us-immigrant-share-growing-at-the"
   },
   {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-10-31",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-10-30",
-   "summary": "Nikole Hannah-Jones wrote a brave self-critical piece in The New York Times, centrally about how she intentionally sent her daughter to a well-funded but failing school, PS 307, in the hopes of using voice to improve it, and how that …",
-   "title": "Childhood and Education #22: Voice Without Exit",
-   "url": "https://thezvi.wordpress.com/2026/10/30/childhood-and-education-22-voice-without-exit/"
-  },
-  {
    "feed": "https://terrytao.wordpress.com/feed/",
    "first_seen": "2026-10-31",
    "kind": "post",
@@ -2663,16 +2733,6 @@
    "summary": "Preparing to interview Robert Caro.",
    "title": "What I learned about power from LBJ and Robert Moses",
    "url": "https://www.dwarkesh.com/p/lessons-in-power"
-  },
-  {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-10-30",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-10-29",
-   "summary": "Anthropic filed its S-1 this week to prepare for its IPO. They still have to fill a lot of the numbers including the share price. That still left a lot to be learned, including how the messaging to investors differs …",
-   "title": "AI #192: Anthropic Is Going Public",
-   "url": "https://thezvi.wordpress.com/2026/10/29/ai-192-anthropic-is-going-public/"
   },
   {
    "feed": "https://terrytao.wordpress.com/feed/",
@@ -2803,16 +2863,6 @@
    "summary": "The humanities; Data center crowd-out; Chinese local governments; AI and capitalism; How Japan builds; Phones bad; Chinese manufacturing; Rent control",
    "title": "Roundup #90: In which Noah joins a Japanese VC firm",
    "url": "https://www.noahpinion.blog/p/roundup-90-in-which-noah-joins-a"
-  },
-  {
-   "feed": "https://terrytao.wordpress.com/feed/",
-   "first_seen": "2026-10-28",
-   "kind": "post",
-   "person": "terence-tao",
-   "published": "2026-10-27",
-   "summary": "Just a short note that Maksym Radziwill will be giving a hybrid talk on the quasi-Riemann hypothesis at Courant tomorrow.",
-   "title": "The quasi-Riemann hypothesis",
-   "url": "https://terrytao.wordpress.com/2026/10/27/the-quasi-riemann-hypothesis/"
   },
   {
    "feed": "https://snyder.substack.com/feed",
@@ -3203,16 +3253,6 @@
    "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now Here’s a speech I gave on Saturday the 17th of October at the IMF meeting in Bangkok. This speech is inspired by the megatrend readers have…",
    "title": "Import AI 477: In which I tell the IMF the Singularity has begun",
    "url": "https://jack-clark.net/2026/10/19/import-ai-477-in-which-i-tell-the-imf-the-singularity-has-begun/"
-  },
-  {
-   "feed": "https://www.noahpinion.blog/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "noah-smith",
-   "published": "2026-10-18",
-   "summary": "America’s New Right believes that savagery is the key to victory.",
-   "title": "Why are we ruled by barbarians?",
-   "url": "https://www.noahpinion.blog/p/why-are-we-ruled-by-barbarians"
   },
   {
    "feed": "https://snyder.substack.com/feed",
@@ -3773,16 +3813,6 @@
    "summary": "Recent works have demonstrated that quantum oracles have subtle behavior, as access to inverse, conjugate or controlled queries can exponentially change the query complexity of certain tasks. Inspired by these works, we introduce the notion of meta-complexity of quantum relativization. We ask: for any two quantum complexity classes, under which \"types\" of quantum oracles are they equal or…",
    "title": "A Separation Between Types of Quantum Oracle Separations",
    "url": "https://arxiv.org/abs/2609.38704v1"
-  },
-  {
-   "feed": "https://www.science.org/blogs/pipeline/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "derek-lowe",
-   "published": "2026-09-29",
-   "summary": "There’s a situation over in J. Med. Chem. that has developed about a paper published there earlier this year, and after looking things over I can’t help but feel that someone involved - several people, actually - should end up feeling a bit embarrassed. See what you think! The featured paper in issue 12 back in June was Wang et al. of Jiangsu University on targeted protein degradation of…",
-   "title": "Hold Up a Minute",
-   "url": "https://www.science.org/content/blog-post/hold-minute"
   },
   {
    "feed": "https://www.alexnowrasteh.com/feed",
@@ -4413,26 +4443,6 @@
    "summary": "A debate about recursive self-improvement.",
    "title": "Ryan Greenblatt – What happens once AI can automate AI research?",
    "url": "https://www.dwarkesh.com/p/ryan-greenblatt"
-  },
-  {
-   "feed": "https://jack-clark.net/feed/",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "jack-clark",
-   "published": "2026-08-10",
-   "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now Want to be able to deal with RSI? Here are 23 actionable policy ideas:…IFP serves up some “low-regret” policy recommendations…Policy experts with think tank IFP have…",
-   "title": "Import AI 468: 23 RSI ideas; PostTrainBench+; and how trust and transparency interplay with AI racing",
-   "url": "https://jack-clark.net/2026/08/10/import-ai-468-23-rsi-ideas-posttrainbench-and-how-trust-and-transparency-interplay-with-ai-racing/"
-  },
-  {
-   "feed": "https://anneapplebaum.substack.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "anne-applebaum",
-   "published": "2026-08-10",
-   "summary": "Russia's Human Safari, and its imitators",
-   "title": "The Dystopian Future of War",
-   "url": "https://anneapplebaum.substack.com/p/the-dystopian-future-of-war"
   }
  ]
 }
