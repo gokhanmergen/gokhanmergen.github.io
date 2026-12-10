@@ -15,6 +15,66 @@
  },
  "items": [
   {
+   "feed": "https://www.science.org/blogs/pipeline/feed",
+   "first_seen": "2026-12-10",
+   "kind": "post",
+   "person": "derek-lowe",
+   "published": "2026-12-10",
+   "summary": "Well, since I was just going on about the blood-brain barrier, let’s tie in this new paper as well. Since the BBB relies on excluding most things while importing specific molecules through active transport, the authors are using chem-bio techniques to look at the “transportome”. For instance, out of 191 click-labeled plasma proteins (using trans-cyclooctene with later conjugation via tetrazines)…",
+   "title": "A Close Look at Brain Protein Transport",
+   "url": "https://www.science.org/content/blog-post/close-look-brain-protein-transport"
+  },
+  {
+   "feed": "https://www.cbo.gov/publications/all/rss.xml",
+   "first_seen": "2026-12-10",
+   "kind": "report",
+   "person": "cbo",
+   "published": "2026-12-10",
+   "summary": "CBO's Director describes the budget options that the agency released today. They describe a variety of policies that would reduce federal budget deficits by increasing revenues or decreasing spending.",
+   "title": "Director's Statement on CBO's Latest Volume of Budget Options",
+   "url": "https://www.cbo.gov/publication/62923"
+  },
+  {
+   "feed": "https://www.cbo.gov/publications/all/rss.xml",
+   "first_seen": "2026-12-10",
+   "kind": "report",
+   "person": "cbo",
+   "published": "2026-12-10",
+   "summary": "CBO periodically issues a compendium of policy options and their estimated effects on the federal budget. This report presents 64 options for altering spending or revenues to reduce federal budget deficits.",
+   "title": "Options for Reducing the Deficit: 2027 to 2036",
+   "url": "https://www.cbo.gov/publication/62259"
+  },
+  {
+   "feed": "https://www.alexnowrasteh.com/feed",
+   "first_seen": "2026-12-10",
+   "kind": "post",
+   "person": "alex-nowrasteh",
+   "published": "2026-12-10",
+   "summary": "Eliminating immigration won’t end fentanyl smuggling.",
+   "title": "New Paper: US Citizens Were 81% of Convicted Drug Traffickers in 2025",
+   "url": "https://www.alexnowrasteh.com/p/new-paper-us-citizens-were-81-of"
+  },
+  {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2026-12-10",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-12-10",
+   "summary": "In case you are wondering why I’m posting every day, or why I’m looking to hire a chief of staff or executive assistant or potentially both, this was a summary of the big news stories from the first nine days, …",
+   "title": "AI #198: Introduction to Cryptography",
+   "url": "https://thezvi.wordpress.com/2026/12/10/ai-198-introduction-to-cryptography/"
+  },
+  {
+   "feed": "https://epoch.ai/atom.xml",
+   "first_seen": "2026-12-10",
+   "kind": "post",
+   "person": "epoch-ai",
+   "published": "2026-12-10",
+   "summary": "An analysis of context memory efficiency across 79 models since 2023, and what this means for inference.",
+   "title": "Open-weight models store 2.3× more context tokens per GB of memory per layer each year",
+   "url": "https://epoch.ai/data-insights/context-cache-efficiency-open-models"
+  },
+  {
    "feed": "https://www.quantamagazine.org/mathematics/feed/",
    "first_seen": "2026-12-09",
    "kind": "post",
@@ -2515,16 +2575,6 @@
    "url": "https://www.alexnowrasteh.com/p/legal-migrants-arent-ticking-time"
   },
   {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-11-03",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-11-02",
-   "summary": "If you are helping build something that might kill everyone, maybe stop doing that. Ideally, when you do stop, tell everyone else to also stop building it. That is certainly the obvious, first-level thing to do. You need a damn …",
-   "title": "Scott Alexander’s Against SURA Seems Deeply Confused",
-   "url": "https://thezvi.wordpress.com/2026/11/02/scott-alexanders-against-sura-seems-deeply-confused/"
-  },
-  {
    "feed": "https://terrytao.wordpress.com/feed/",
    "first_seen": "2026-11-03",
    "kind": "post",
@@ -3775,16 +3825,6 @@
    "url": "https://epoch.ai/latest/introducing-the-chatgpt-usage-explorer"
   },
   {
-   "feed": "https://www.science.org/blogs/pipeline/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "derek-lowe",
-   "published": "2026-09-30",
-   "summary": "I'll be taking the rest of this week and all of next week off (catching up on some things and recharging my batteries in general) Posting will resume on Monday the 12th, and I'll see everyone then!",
-   "title": "Time Off",
-   "url": "https://www.science.org/content/blog-post/timeoff26"
-  },
-  {
    "feed": "https://metr.org/feed.xml",
    "first_seen": "2026-10-24",
    "kind": "report",
@@ -4033,16 +4073,6 @@
    "summary": "Epoch AI's analysis of trade data finds a pattern consistent with $3B worth of chips smuggled to China via Malaysia. China recorded $3.8B of server imports from Malaysia in 2024–25; Malaysia recorded only $0.6B of exports.",
    "title": "Trade data is consistent with more than $3 billion of chips smuggled into China via Malaysia",
    "url": "https://epoch.ai/data-insights/malaysia-china-chip-smuggling"
-  },
-  {
-   "feed": "https://epoch.ai/atom.xml",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "epoch-ai",
-   "published": "2026-09-16",
-   "summary": "Epoch AI's AI Data Centers explorer now covers an estimated 44% of global AI compute across 86 sites, with a redesigned interface and expanding global coverage.",
-   "title": "We're scaling our AI Data Centers research",
-   "url": "https://epoch.ai/latest/scaling-ai-data-centers-research"
   },
   {
    "feed": "https://scottaaronson.blog/?feed=rss2",
@@ -4433,16 +4463,6 @@
    "summary": "Landmark independent studies challenge longstanding dogma for brain aging",
    "title": "Why Our Memory Slips After Age 50",
    "url": "https://erictopol.substack.com/p/why-our-memory-slips-after-age-50"
-  },
-  {
-   "feed": "https://www.dwarkesh.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "podcast",
-   "person": "dwarkesh-patel",
-   "published": "2026-08-11",
-   "summary": "A debate about recursive self-improvement.",
-   "title": "Ryan Greenblatt – What happens once AI can automate AI research?",
-   "url": "https://www.dwarkesh.com/p/ryan-greenblatt"
   }
  ]
 }
