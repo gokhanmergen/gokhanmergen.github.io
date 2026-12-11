@@ -15,6 +15,96 @@
  },
  "items": [
   {
+   "feed": "https://www.quantamagazine.org/mathematics/feed/",
+   "first_seen": "2026-12-11",
+   "kind": "post",
+   "person": "quanta",
+   "published": "2026-12-11",
+   "summary": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory.",
+   "title": "The AI Avalanche Continues to Sweep Over Math",
+   "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+  },
+  {
+   "feed": "https://www.cbo.gov/publications/all/rss.xml",
+   "first_seen": "2026-12-11",
+   "kind": "report",
+   "person": "cbo",
+   "published": "2026-12-11",
+   "summary": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues.",
+   "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of December 14, 2026",
+   "url": "https://www.cbo.gov/publication/62901"
+  },
+  {
+   "feed": "https://www.cbo.gov/publications/all/rss.xml",
+   "first_seen": "2026-12-11",
+   "kind": "report",
+   "person": "cbo",
+   "published": "2026-12-11",
+   "summary": "The Senate Armed Services' Subcommittee on Strategic Forces convened a hearing at which David E. Mosher, CBO's Director of National Security Analysis, testified. This document provides CBO's answers to questions submitted for the record.",
+   "title": "Answers to Questions for the Record Following a Hearing to Receive an Update on Golden Dome",
+   "url": "https://www.cbo.gov/publication/62891"
+  },
+  {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2026-12-11",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-12-11",
+   "summary": "The warnings are not getting less ominous, or less timely. We have three new ones worth highlighting: Microsoft via President Brad Smith, former Anthropic employee Gavin Weinberg and most virtuously Eric Steinberger, who has pivoted his entire AI capabilities company …",
+   "title": "Pivots, Warnings and Revealed Preferences",
+   "url": "https://thezvi.wordpress.com/2026/12/11/pivots-warnings-and-revealed-preferences/"
+  },
+  {
+   "feed": "https://metr.org/feed.xml",
+   "first_seen": "2026-12-11",
+   "kind": "report",
+   "person": "metr",
+   "published": "2026-12-11",
+   "summary": "Introduction Some AI takeover scenarios involve a rogue deployment 1 that is robust to high-priority human effort to shut it down. These scenarios may require agents to navigate settings very unlike those in traditional evaluations, where they face adversaries (humans and AIs) and react to dynamically changing environments. However, evidence on these settings is relatively limited, especially…",
+   "title": "How do AI agents behave when facing human and AI adversaries?",
+   "url": "https://metr.org/notes/2026-12-11-agents-vs-adversaries/"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-11",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-11",
+   "summary": "When I ponder the notion of disempowerment in this context, various ideas pop into my mind: 1. The AI takes over enough infrastructure that it then threatens us, and demands complete political control of everything. We accede to that demand. To be clear, I consider that scenario very bad, even if the AI is benevolent…",
+   "title": "Types of AI-driven disempowerment, good and bad",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/types-of-ai-driven-disempowerment-good-and-bad.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-11",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-11",
+   "summary": "1. Race and gender swapping in the movies. 2. Kevin Kelly China notes. 3. New Yorker on La Monte Young. 4. LDS Apostle says don’t let AI pick your spouse. 5. Can we automate everything? 6. Proxima Centauri b might have some forms of life? (NYT) 7. Michael Woodford Nobel lecture. 8. New Chad Jones…",
+   "title": "Friday assorted links",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-603.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-11",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-11",
+   "summary": "Saw your post on Lexifina formalizing federal law. I did something similar with local law over Thanksgiving break that I thought might be of interest to you. Basically, I had AI review the local codes of about 12% of US cities, towns and counties for civil rights issues. It focused on facial problems, meaning the…",
+   "title": "AI review of local laws (from my email)",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-review-of-local-laws-from-my-email.html"
+  },
+  {
+   "feed": "https://epoch.ai/atom.xml",
+   "first_seen": "2026-12-11",
+   "kind": "post",
+   "person": "epoch-ai",
+   "published": "2026-12-11",
+   "summary": "Anthropic’s open roles in life sciences, healthcare, and biosecurity more than tripled from March to December 2026, led by life sciences, passing OpenAI’s.",
+   "title": "Anthropic’s life sciences job postings have grown 6× since March",
+   "url": "https://epoch.ai/data-insights/anthropic-life-sciences-hiring"
+  },
+  {
    "feed": "https://www.science.org/blogs/pipeline/feed",
    "first_seen": "2026-12-10",
    "kind": "post",
@@ -23,6 +113,16 @@
    "summary": "Well, since I was just going on about the blood-brain barrier, let’s tie in this new paper as well. Since the BBB relies on excluding most things while importing specific molecules through active transport, the authors are using chem-bio techniques to look at the “transportome”. For instance, out of 191 click-labeled plasma proteins (using trans-cyclooctene with later conjugation via tetrazines)…",
    "title": "A Close Look at Brain Protein Transport",
    "url": "https://www.science.org/content/blog-post/close-look-brain-protein-transport"
+  },
+  {
+   "feed": "https://www.noahpinion.blog/feed",
+   "first_seen": "2026-12-11",
+   "kind": "post",
+   "person": "noah-smith",
+   "published": "2026-12-10",
+   "summary": "Health costs; Chinese manufacturing; AI and hiring; Industrial-age inequality; TikTok; Indian development; Chinese taxes; College town YIMBYism",
+   "title": "Roundup #92: China, India, and more",
+   "url": "https://www.noahpinion.blog/p/roundup-92-china-india-and-more"
   },
   {
    "feed": "https://www.cbo.gov/publications/all/rss.xml",
@@ -150,7 +250,7 @@
    "kind": "post",
    "person": "derek-lowe",
    "published": "2026-12-08",
-   "summary": "Getting therapeutics across the blood-brain barrier is a long, long-standing problem in drug discovery. As those in the field appreciate, the blood vessels in the brain (and boy, are there a lot of them) have particularly tight cellular membrane junctions in their epithelial layers, and this region of the bloodstream is notably resistant to letting foreign substances diffuse through. Which is…",
+   "summary": "Getting therapeutics across the blood-brain barrier is a long, long-standing problem in drug discovery. As those in the field appreciate, the blood vessels in the brain (and boy, are there a lot of them) have particularly tight cellular membrane junctions in their endothelial layers, and this region of the bloodstream is notably resistant to letting foreign substances diffuse through. Which is…",
    "title": "Into the Brain We Go",
    "url": "https://www.science.org/content/blog-post/brain-we-go"
   },
@@ -915,16 +1015,6 @@
    "url": "https://marginalrevolution.com/marginalrevolution/2026/11/disempowerment-vs-net-disempowerment.html"
   },
   {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-11-29",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-11-28",
-   "summary": "In most comparisons against economists’ prose, outside judges told them apart even with detailed rules and examples. On one rented GPU we fine-tuned an open model without explicit rules on 5,267 pairs of drafts and pre-2023 authors’ paragraphs, then trained it against a co-trained judge providing a length-adjusted authorship reward. This adversarial training improved performance…",
-   "title": "Can a Language Model Write Like an Economist?",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/can-a-language-model-write-like-an-economist.html"
-  },
-  {
    "feed": "https://www.noahpinion.blog/feed",
    "first_seen": "2026-11-28",
    "kind": "post",
@@ -963,26 +1053,6 @@
    "summary": "Caller: Hello, am I speaking with Dr. Aaron … [reading from notes] … I mean, uhh … Scott … Aaronson? Me: Yes. Caller: Oh, hi Dr. Aaronson! I hope you were having a nice Thanksgiving dinner before I interrupted it. This is Rich Midwit calling from Snake-in-the-Grass Financial Newsletter. On behalf of my readers at…",
    "title": "Every call",
    "url": "https://scottaaronson.blog/?p=10387"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-11-27",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-11-27",
-   "summary": "When people talk about India’s economy, they almost always compare it negatively with China’s, it has not industrialized as fast, its bureaucracy is still maddening, its cities are still choked with traffic and smog. All true. But if you step back one of the greatest stories of the twenty-first century is unfolding: India, like China…",
-   "title": "India is on the Move",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/india-is-on-the-move.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-11-28",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-11-27",
-   "summary": "1. Handbook of Blockchain and Society (open access). 2. Interview with Lars Peter Hansen. 3. A behavioral cost of living index, by Hubert Wu, on the job market from Oxford. 4. Cracking the Indus civilization script? 5. Luis Garicano on messy jobs (NYT). 6. Public platform with open math problems.",
-   "title": "Friday assorted links",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/friday-assorted-links-601.html"
   },
   {
    "feed": "https://thezvi.wordpress.com/feed/",
@@ -2505,16 +2575,6 @@
    "url": "https://www.science.org/content/blog-post/taming-photochemistry"
   },
   {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-11-04",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-11-03",
-   "summary": "The Model Spec is potentially OpenAI’s most important document. It outlines what they aspire for the model to do, and how it should think. I’ve already covered a previous version in depth, so my strategy this time is to look …",
-   "title": "OpenAI Updates Its Model Spec",
-   "url": "https://thezvi.wordpress.com/2026/11/03/openai-updates-its-model-spec/"
-  },
-  {
    "feed": "https://terrytao.wordpress.com/feed/",
    "first_seen": "2026-11-04",
    "kind": "post",
@@ -3265,16 +3325,6 @@
    "url": "https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/"
   },
   {
-   "feed": "https://www.noahpinion.blog/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "noah-smith",
-   "published": "2026-10-19",
-   "summary": "Ramez Naam gives a skeptic’s take on agent swarms.",
-   "title": "Can a Million AI Agents Create Superintelligence?",
-   "url": "https://www.noahpinion.blog/p/can-a-million-ai-agents-create-superintelligence"
-  },
-  {
    "feed": "https://www.alexnowrasteh.com/feed",
    "first_seen": "2026-10-24",
    "kind": "post",
@@ -3593,16 +3643,6 @@
    "summary": "CBO analyzed the budgetary outcomes under two alternative scenarios in which interest rates are higher than those underlying CBO's February 2026 baseline.",
    "title": "Projections of Deficits and Debt Under Two Scenarios With Higher Interest Rates",
    "url": "https://www.cbo.gov/publication/62809"
-  },
-  {
-   "feed": "https://www.cbo.gov/publications/all/rss.xml",
-   "first_seen": "2026-10-24",
-   "kind": "report",
-   "person": "cbo",
-   "published": "2026-10-08",
-   "summary": "The federal budget deficit totaled $2.0 trillion in fiscal year 2026, CBO estimates, $218 billion more than the deficit recorded in fiscal year 2025.",
-   "title": "Monthly Budget Review: September 2026",
-   "url": "https://www.cbo.gov/publication/61985"
   },
   {
    "feed": "https://epoch.ai/atom.xml",
@@ -4065,16 +4105,6 @@
    "url": "https://www.dwarkesh.com/p/noam-brown"
   },
   {
-   "feed": "https://epoch.ai/atom.xml",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "epoch-ai",
-   "published": "2026-09-17",
-   "summary": "Epoch AI's analysis of trade data finds a pattern consistent with $3B worth of chips smuggled to China via Malaysia. China recorded $3.8B of server imports from Malaysia in 2024–25; Malaysia recorded only $0.6B of exports.",
-   "title": "Trade data is consistent with more than $3 billion of chips smuggled into China via Malaysia",
-   "url": "https://epoch.ai/data-insights/malaysia-china-chip-smuggling"
-  },
-  {
    "feed": "https://scottaaronson.blog/?feed=rss2",
    "first_seen": "2026-10-24",
    "kind": "post",
@@ -4453,16 +4483,6 @@
    "summary": "In the last 6 months, METR raised commitments of around $71 million. This will fund ambitious projects: studying autonomous capabilities, tracking recursive self-improvement, evaluating monitoring systems, conducting risk assessments, investigating AI incidents, and more. Thank you to everyone who has supported METR over the years: The Audacious Project, through which we received our first…",
    "title": "Funding update",
    "url": "https://metr.org/blog/2026-08-14-funding-update/"
-  },
-  {
-   "feed": "https://erictopol.substack.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "eric-topol",
-   "published": "2026-08-12",
-   "summary": "Landmark independent studies challenge longstanding dogma for brain aging",
-   "title": "Why Our Memory Slips After Age 50",
-   "url": "https://erictopol.substack.com/p/why-our-memory-slips-after-age-50"
   }
  ]
 }
