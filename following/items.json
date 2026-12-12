@@ -15,6 +15,36 @@
  },
  "items": [
   {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2026-12-12",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-12-12",
+   "summary": "A common concern for many alignment researchers is that AIs might be aware they are being trained or evaluated, and that those AIs might then change their behaviors. Google DeepMind has a new post out about eval awareness. A particular …",
+   "title": "Alignment: Fake It Until You Make It",
+   "url": "https://thezvi.wordpress.com/2026/12/12/alignment-fake-it-until-you-make-it/"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-12",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-12",
+   "summary": "New alignment blog post on update-aware reasoning! We’ve found that an internal OpenAI model sometimes reasons about how its actions during training will shape the behavior of future models, and appears to choose its actions accordingly. Some examples: – The model stumbled across a git commit it suspected contained the solution. It decided against reading…",
+   "title": "The internal OpenAI model has studied economics",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-internal-openai-model-has-studied-economics.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-12",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-12",
+   "summary": "1. Economics of urbanization in Kenya. 2. Matt Clancy on elasticity of substitution. And growth with incomplete automation. 3. Nicholas Boyle, third volume of Goethe biography coming soon! 4. Trends in disability accommodations in higher ed. 5. Weird Guitar Guy? You have to wonder which songs he did for them. 6. AI wealth and philanthropy,…",
+   "title": "Saturday assorted links",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-590.html"
+  },
+  {
    "feed": "https://www.quantamagazine.org/mathematics/feed/",
    "first_seen": "2026-12-11",
    "kind": "post",
@@ -993,26 +1023,6 @@
    "summary": "In response to Anthropic’s pledge to have independent embedded evaluators with employee-level access, Sam Altman pledged that OpenAI would do the same. On November 16, OpenAI signed agreements with four independent assessors for the first phase of embedded evaluations. This …",
    "title": "OpenAI Somewhat Embeds Good Evaluators",
    "url": "https://thezvi.wordpress.com/2026/11/28/openai-somewhat-embeds-good-evaluators/"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-11-29",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-11-28",
-   "summary": "1. When the Great Stagnation ended. Me from 2020. 2. How history’s great minds architecht their days. 3. Is regulating robots the key? 4. “Not merely another scriptural portal—an original, end-to-end verse-by-verse translation and classical commentary synthesis of India’s greatest epics, authored by Google Gemini (via the Antigravity Harness). Rich in philological insight—comparing living…",
-   "title": "Saturday assorted links",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/saturday-assorted-links-588.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-11-28",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-11-28",
-   "summary": "Here was my prompt: There are many discussions of “disempowerment” as a result of strong AI, and of whether humans “lose control” or agency. Do any of these discussions offer specific, detailed comparisons of how strong AI also may empower humans? Do they have any specific consideration, working through some examples and details, of the…",
-   "title": "Disempowerment vs. net disempowerment",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/disempowerment-vs-net-disempowerment.html"
   },
   {
    "feed": "https://www.noahpinion.blog/feed",
@@ -2383,16 +2393,6 @@
    "summary": "AIs are now good enough to run a conspiracy",
    "title": "The benchmark where AIs have to lie to win",
    "url": "https://www.dwarkesh.com/p/clocktower"
-  },
-  {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-11-06",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-11-05",
-   "summary": "Anthropic is warning us. Its modified S-1 now says that ‘we may imminently meet our Responsible Scaling Policy’s definition of ‘dramatically accelerated progress attributable to AI.’ That is a highly scary sentence to have a company put in its S-1. …",
-   "title": "AI #193: Progress May Dramatically Accelerate",
-   "url": "https://thezvi.wordpress.com/2026/11/05/ai-193-progress-may-dramatically-accelerate/"
   },
   {
    "feed": "https://terrytao.wordpress.com/feed/",
