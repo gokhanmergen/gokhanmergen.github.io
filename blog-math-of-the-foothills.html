@@ -1,0 +1,314 @@
+<!--
+GENERATED FILE — DO NOT EDIT DIRECTLY.
+Source: posts/math-of-the-foothills.md
+Generator: build_blog.py
+Regenerate from the repository root with: python3 build_blog.py
+Manual changes will be overwritten.
+-->
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The Math of the Foothills: Unpacking Anthropic&#x27;s Model of Recursive Self-Improvement — A heavyweight team of growth economists just plugged the last two years of AI acceleration into an R&amp;D model. Their headline projection—superhuman cognitive capabilities by the end of 2028 in 69% of the scenarios they examine—is striking. The mechanics underneath are even more illuminating.">
+  <title>The Math of the Foothills: Unpacking Anthropic&#x27;s Model of Recursive Self-Improvement | My Blog: Post AGI</title>
+  <link rel="alternate" type="application/rss+xml" title="My Blog: Post AGI" href="feed.xml">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" integrity="sha384-nB0miv6/jRmo5UMMR1wu3Gz6NLsoTkbqJghGIsx//Rlm+ZU03BU6SQNC66uf4l5+" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" integrity="sha384-7zkQWkzuo3B5mTepMUcHkMB5jZaolc2xDwL6VFqjFALcbeS9Ggm/Yr2r3Dy4lfFg" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" integrity="sha384-43gviWU0YVjaDtb/GhzOouOXtZMP/7XUzwPTstBeZFe/+rCMvRwr4yROQP43s0Xk" crossorigin="anonymous" onload="renderMathInElement(document.querySelector('.blog-article-content'), {delimiters: [{left: '\\[', right: '\\]', display: true}, {left: '\\(', right: '\\)', display: false}], throwOnError: false})"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="blog-page blog-post-page">
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Gökhan Mergen home">Gökhan <span>Mergen</span></a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html#about">About</a>
+        <a class="nav-link" href="blog.html" aria-current="page">My Blog</a>
+        <a class="nav-link" href="pubs.html">Publications</a>
+        <a class="nav-link" href="https://www.linkedin.com/in/gokhanmergen/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="nav-link" href="quantBibliography.html">Quant finance</a>
+        <a class="nav-link" href="https://github.com/gokhanmergen/" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="nav-link" href="photography.html">Photography</a>
+      </nav>
+    </header>
+
+    <main>
+      <header class="blog-article-intro" aria-labelledby="page-title">
+        <a class="blog-article-back" href="blog.html">← Back to My Blog: Post AGI</a>
+        <p class="eyebrow">My Blog: Post AGI · Post 01</p>
+        <h1 id="page-title">The Math of the Foothills: Unpacking Anthropic&#x27;s Model of Recursive Self-Improvement</h1>
+        <p class="blog-article-dek">A heavyweight team of growth economists just plugged the last two years of AI acceleration into an R&amp;D model. Their headline projection—superhuman cognitive capabilities by the end of 2028 in 69% of the scenarios they examine—is striking. The mechanics underneath are even more illuminating.</p>
+
+        <div class="blog-author-row">
+          <div class="blog-author">
+            <img src="gokhan2.jpg" alt="Portrait of Gökhan Mergen">
+            <div>
+              <strong>Gökhan Mergen</strong>
+              <span>My Blog: Post AGI</span>
+            </div>
+          </div>
+          <div class="blog-article-meta" aria-label="Post details">
+            <span>Dec 11, 2026 · 13 min read</span>
+          </div>
+        </div>
+      </header>
+
+      <div class="blog-article-layout">
+        <article class="blog-article-content" data-slug="math-of-the-foothills">
+<p>If you have been paying attention to frontier AI over the last few months, it has been hard to shake the feeling that the slope of the curve changed.</p>
+
+<p>Two years ago, the best models on earth famously failed to count the <em>r</em>&#x27;s in &quot;strawberry&quot; or read an analog clock. By late 2026, Claude is writing more than 90% of the code added to Anthropic&#x27;s own codebase, frontier models are helping make fundamental advances in biology, and—as I <a href="https://www.gokhanmergen.com/blog-math-is-so-back.html" target="_blank" rel="noopener noreferrer">recently wrote about</a>—AI is now solving Millennium Prize–level math problems, including the Riemann Hypothesis.</p>
+
+<p>In Silicon Valley, people describe this moment in dramatic prose. Demis Hassabis calls it the &quot;foothills of the singularity.&quot; Dario Amodei warns that progress could soon become &quot;staggeringly fast&quot; unless labs deliberately &quot;pace the frontier.&quot; Skeptics, meanwhile, point to historical hype cycles and ask a fair question: <em>Is this actually recursive self-improvement, or are we just watching the predictable payoff of throwing 5× more compute and 2× more researchers at the problem every year?</em></p>
+
+<p>On December 10, 2026, The Anthropic Institute released a working paper that tries to answer that question with the tools of formal macroeconomics: <a href="https://www.anthropic.com/research/working-papers/2026-04" target="_blank" rel="noopener noreferrer"><em>Recursive Self-Improvement and the Pace of AI Progress</em></a> (Working Paper 2026-04). What makes this paper unusual is its author list: Anthropic&#x27;s Johannes Hermle and Peter McCrory, plus four economists best known from academia—Charles I. Jones, Benjamin F. Jones, and Anton Korinek, all now at Anthropic on leave from their universities, and Stanford&#x27;s Christopher Tonetti. If you know modern growth theory, those names carry weight. Chad Jones literally wrote the canonical 1995 paper on semi-endogenous growth and co-authored <em>&quot;Are Ideas Getting Harder to Find?&quot;</em>—the classic empirical argument <em>against</em> effortless exponential acceleration.</p>
+
+<p>When the economists most famous for showing that ideas get harder to find sit down to model AI progress and conclude that, absent efforts to pace it, there is a &quot;better than even chance&quot; of broadly superhuman cognitive AI by the end of 2028, it is worth opening the hood and checking the math.</p>
+
+<h2>What 53 Points Bought Us—and What 300 Means</h2>
+
+<p>The empirical anchor of the paper is the <strong>Anthropic Epoch Capabilities Index (AECI)</strong>, Anthropic&#x27;s own version of Epoch AI&#x27;s composite benchmark index. Because the AECI is constructed on a logarithmic scale, a straight line upward represents steady exponential growth in capability.</p>
+
+<p>Here is the anomaly that kicked off the paper:</p>
+
+<ul><li><strong>Before October 2025</strong>, the AECI frontier rose at a steady <strong>15.3 points per year</strong>.</li><li><strong>Since October 2025</strong>, the slope more than doubled to <strong>32.3 points per year</strong>—a factor of 2.1 jump (with a 95% confidence interval of 1.7 to 2.6 across benchmark resamplings). The newest internal model sits even above that accelerated trendline.</li></ul>
+
+<figure class="blog-article-figure"><img src="foothills-01-aeci-frontier.png" alt="Line chart of the AECI frontier from 2024 to 2030. Frontier models rise along a 15.3-points-a-year trend until a slope break in October 2025, then along a steeper 32.3-points-a-year line to today&#x27;s 186. Extended as a straight line, the 2026 pace reaches 254 by the end of 2028 and the AECI 300 benchmark for broadly superhuman AI in June 2030, while the 2025 pace would stay below 230." loading="lazy"></figure>
+
+<p><em>Model points read off Figure 4 of the paper (approximate); slopes, break date, 254 and June 2030 as the paper reports them</em></p>
+
+<p>Corroborating signals point in the same direction. Pretraining loss is falling faster in 2026 than in prior years at both Anthropic and OpenAI, an agent-team version of the AECI shows an even sharper slope break, and Anthropic&#x27;s latest estimates suggest Claude may already be doubling the company&#x27;s overall rate of capabilities progress.</p>
+
+<p>To make index points concrete, consider what happened between late 2024 and late 2026. Over those two years, the AECI rose from <strong>133 to 186</strong>—a gain of <strong>53 points</strong>. That 53-point jump is the entire distance from &quot;cannot count letters in strawberry&quot; to &quot;writes 90% of a frontier lab&#x27;s codebase and helps prove deep theorems.&quot;</p>
+
+<p>The authors use <strong>AECI 300</strong>—114 points above today&#x27;s frontier—as their benchmark for broadly superhuman intelligence. What does 300 mean? They offer two anchors:</p>
+
+<ol><li><strong>The GPT-2 yardstick:</strong> Going from today&#x27;s frontier (186) to 300 is at least as large a leap as going from GPT-2 (a 2019 model that struggled to hold together a coherent paragraph) to today&#x27;s frontier, a distance the authors put at about 80 points.</li><li><strong>The task-horizon yardstick:</strong> Historically, every 5 points on the index has roughly doubled the length of software tasks an AI can complete with 50% reliability (the METR time horizon). GPT-2 sat around 2 seconds; today&#x27;s frontier sits around a week of human work. Extrapolating 114 more points pushes that horizon past 100,000 years of human labor. Obviously, the benchmark breaks long before that number has literal meaning—which is the point. AECI 300 represents a regime off the scale of human cognitive measurement, or what Amodei has called a &quot;country of geniuses in a datacenter.&quot;</li></ol>
+
+<figure class="blog-article-figure"><img src="foothills-02-aeci-ruler.png" alt="A ruler of the AECI scale with four marks: GPT-2 in 2019 (task horizon 2 seconds), late 2024 at 133, today at 186 (about a week of work) and AECI 300 (over 100,000 years). Late 2024 to today is 53 points; GPT-2 to today is about 80 points, or 16 doublings of the task horizon; today to AECI 300 is 114 points, about 23 doublings." loading="lazy"></figure>
+
+<p><em>Figures from the paper; GPT-2&#x27;s position is the authors&#x27; estimate from the task horizon (16 doublings at 5 points each)</em></p>
+
+<p>In the paper&#x27;s main simulation grid (assuming no deliberate slowdown), <strong>69% of scenarios surpass AECI 300 by the end of 2028</strong>. Even if you simply draw a straight ruler along the 2026 pace with <em>zero</em> further acceleration, you still hit 254 by late 2028 and 300 by June 2030.</p>
+
+<h2>Four Parameters Governing the Future</h2>
+
+<p>To move beyond naive curve-fitting, the authors build a stripped-down macroeconomic model of AI R&amp;D resting on two equations.</p>
+
+<p>First, an <strong>idea production function</strong> directly descended from Romer (1990) and Jones (1995):</p>
+
+<div class="blog-math">\[\frac{\dot{Q}_t}{Q_t} = \bar{q}\, R_t^{\lambda}\, Q_t^{-\beta}\]</div>
+
+<p>Here Q is AI capability and R is the composite research input. Two forces tug in opposite directions:</p>
+
+<ul><li><strong>Diminishing returns to research (λ ∈ (0, 1]):</strong> At any moment, doubling your lab&#x27;s research inputs increases the flow of new ideas by less than double (researchers &quot;step on each other&#x27;s toes&quot;).</li><li><strong>Ideas getting harder to find (β &gt; 0):</strong> As Q rises, low-hanging fruit is exhausted, pulling the growth rate of capabilities down.</li></ul>
+
+<p>Second, an <strong>automation equation</strong> describing how AI enters its own R&amp;D pipeline:</p>
+
+<div class="blog-math">\[R_t = F(Q_t K_t,\; L_t)\]</div>
+
+<p>Research output is produced by combining human researchers (L) with &quot;effective compute&quot; (Q×K), where raw compute (K) becomes proportionally more productive as AI capability (Q) improves.</p>
+
+<p>Taking logs and differentiating yields the paper&#x27;s central <strong>acceleration equation</strong>:</p>
+
+<div class="blog-math">\[\frac{d \ln g_{Q,t}}{dt} = \underbrace{\lambda\, g_{\kappa,t}}_{\text{more inputs}} + \big(\underbrace{\lambda\, s_{K,t}}_{\text{better AI}} - \underbrace{\beta}_{\text{harder ideas}}\big)\, g_{Q,t}\]</div>
+
+<p>where \(g_Q\) is the growth rate of AI capabilities, \(g_\kappa\) is the weighted growth rate of raw physical inputs (compute and human researchers), and \(s_K\) is the <strong>compute elasticity</strong>—the share of research spending going to compute under cost minimization, which can rise as AI automates a larger fraction of research tasks.</p>
+
+<p>Once you add a fourth parameter—<strong>weak links (θ ≤ 1)</strong>, capturing how fast AI improves on the <em>hardest</em> research tasks—the entire long-run fate of AI progress boils down to a single dimensionless feedback ratio:</p>
+
+<div class="blog-math">\[\text{Feedback ratio} = \frac{\lambda\, s_K\, \theta}{\beta}\]</div>
+
+<figure class="blog-article-figure"><img src="foothills-03-feedback-loop.png" alt="Diagram of the model as one loop. Inputs (compute growing about 5× a year, researchers about 2× a year) feed research input R = F(Q×K, L), which raises AI capability Q with returns λ. Harder ideas (β) pull growth down, while a feedback arrow shows better AI doing more of the research (s_K), scaled down by progress on the weakest tasks (θ). Net feedback = λ × s_K × θ / β: above 1, growth explodes; below 1, it settles at a faster steady pace." loading="lazy"></figure>
+
+<p><em>The idea production function and automation equation as one loop · four parameters</em></p>
+
+<p>This ratio cleanly separates two worlds:</p>
+
+<ul><li><strong>Explosive growth (ratio &gt; 1):</strong> The positive feedback from better AI automating research outweighs the drag of ideas getting harder to find. Growth feeds on itself and reaches a mathematical singularity in finite time (not literal infinity in the physical universe, of course, but a rapid ascent past human cognitive limits).</li><li><strong>Semi-endogenous transition (ratio &lt; 1):</strong> Ideas getting harder to find ultimately wins. Growth does not explode; instead, it converges to a steady, elevated long-run pace determined by how fast we keep pouring in compute and researchers. With the compute share fixed and all tasks improving alike, that pace is:</li></ul>
+
+<div class="blog-math">\[g_Q^{*} = \frac{\lambda\, g_\kappa}{\beta - \lambda\, s_K}\]</div>
+
+<p>(In the weak-links version, where \(s_K\) eventually reaches 1, the denominator becomes β − λθ.)</p>
+
+<p>Here is the first subtle insight of the paper: <strong>observing acceleration today does not prove we are in an intelligence explosion.</strong> Even in the stable, semi-endogenous world, if capability growth starts below its new steady state \(g^{\ast}\), the growth rate speeds up sharply along the transition path before leveling off.</p>
+
+<figure class="blog-article-figure"><img src="foothills-04-takeoff-vs-transition.png" alt="Illustration of the growth rate of AI capability over time. Both paths match what the 2024–26 data can see up to today. The explosive path, with a feedback ratio above 1, runs away to a singularity in finite time; the semi-endogenous path, with a ratio below 1, accelerates for a while and then levels off at g*." loading="lazy"></figure>
+
+<p><em>Illustration of the model&#x27;s two regimes (shapes only, after Figure 3 of the paper)</em></p>
+
+<h2>The Identification Puzzle—and Why Rising Automation Tilts the Scales</h2>
+
+<p>So which world are we in? Can the AECI data tell us?</p>
+
+<p>Over the 2024–2026 sample, the slope of the AECI has accelerated at an average rate of about 0.48 per year (meaning the annual pace of progress rises by roughly 62% each year). In the model, that 0.48 must equal the sum of two terms:</p>
+
+<div class="blog-math">\[0.48 = \lambda\, g_\kappa + \tilde{b}\; \overline{\Delta \text{AECI}}\]</div>
+
+<p>where \(\tilde{b} = (\lambda s_K - \beta)/c\) is the net feedback term scaled into AECI units.</p>
+
+<p>Crucially, raw inputs have been growing fast: training compute at roughly 5× per year (ln 5 ≈ 1.6) and technical headcount at roughly 2× per year (ln 2 ≈ 0.7). That creates a fascinating identification trade-off:</p>
+
+<ul><li>If <strong>λ is small</strong> (below about 0.35 at the baseline compute share, meaning raw compute and headcount hit steep diminishing returns), then input growth alone <em>cannot</em> explain the 0.48 acceleration. Net feedback b̃ <em>must</em> be positive—which means we are already in the <strong>explosive regime</strong>.</li><li>If <strong>λ is large</strong> (say λ = 0.5 or 1), input growth explains all of the acceleration and then some, forcing b̃ to be negative—meaning we are in a <strong>semi-endogenous transition</strong>.</li></ul>
+
+<figure class="blog-article-figure"><img src="foothills-05-identification.png" alt="Bar chart for five values of λ, compute share fixed at 0.75. Input growth contributes 0.14, 0.35, 0.48, 0.69 and 1.38 a year against the observed acceleration of 0.48. At λ = 0.10 and 0.25 a positive feedback term of +0.34 and +0.13 fills the gap (explosive); at λ ≈ 0.35 inputs alone explain it; at λ = 0.50 and 1.00 feedback must be −0.21 and −0.90 (transition)." loading="lazy"></figure>
+
+<p><em>The paper&#x27;s equation (11) with compute growing 5× and researchers 2× a year (\(g_\kappa = 1.38\) at \(s_K = 0.75\))</em></p>
+
+<p>When the authors hold the compute elasticity constant—at 0.5, 0.75 or 0.9, with 0.75 (the top of the range estimated from OpenAI&#x27;s 2024 budget) as the baseline—the scenarios split roughly down the middle: <strong>44%</strong> of their 108 constant-elasticity cases reach AECI 300 by the end of 2028 (with a median date of February 2029).</p>
+
+<p><strong>Then comes Section 4, which changes everything.</strong></p>
+
+<p>Why would compute&#x27;s share of research (\(s_K\)) stay frozen if AI keeps getting smarter? As models take over more tasks from humans, cost-minimizing labs naturally shift spending from researchers to compute, pushing \(s_K\) toward 1. The authors show that even if underlying research tasks are complements, the reallocation of tasks from humans to AI makes aggregate compute and labor act as substitutes (an elasticity of substitution σ &gt; 1, with baseline σ = 1.1).</p>
+
+<p>When \(s_K\) rises toward 1, the long-run condition for an intelligence explosion relaxes from \(\lambda s_K &gt; \beta\) to simply \(\lambda &gt; \beta\). Most cases that looked stable under a fixed \(s_K\) flip into explosive territory. Across the 108 rising-elasticity scenarios:</p>
+
+<ul><li><strong>82%</strong> experience an intelligence explosion.</li><li><strong>94%</strong> exceed AECI 300 by the end of 2028, with a median arrival date of <strong>January 2028</strong>—just over a year from now.</li></ul>
+
+<figure class="blog-article-figure"><img src="foothills-06-when-aeci-300.png" alt="Dot plot of when the AECI reaches 300 with no pacing, median and range of cases. Rising compute share: January 2028, 94% of 108 cases by the end of 2028. All 216 scenarios: June 2028, 69%. Constant compute share: February 2029, 44%. A straight line at the 2026 pace reaches 300 in June 2030 and 254 by the end of 2028." loading="lazy"></figure>
+
+<p><em>Medians and shares from the paper (Figure 2, Section 7); ranges read from its Figures 6 and 8, approximate</em></p>
+
+<p>And notably, the result is surprisingly insensitive to how fast \(s_K\) rises (σ). Only as σ approaches 1, where the share stops rising, do the dates slip—and even at σ = 1, AECI 300 arrives before the end of 2029.</p>
+
+<h2>The Weak-Link Brake: Baumol&#x27;s Disease Inside the AI Lab</h2>
+
+<p>If you have read my previous posts—particularly <a href="https://www.gokhanmergen.com/blog-low-hanging-superintelligence.html" target="_blank" rel="noopener noreferrer"><em>Low-Hanging Superintelligence</em></a> and <a href="https://www.gokhanmergen.com/blog-interacting-with-asi.html" target="_blank" rel="noopener noreferrer"><em>How Will We Interact with ASI?</em></a>—you already know my favorite skepticism about straight-line takeoff models: <strong>verifiable tasks are not the whole world.</strong></p>
+
+<p>Writing code, proving theorems in Lean, and solving math olympiad problems have crisp feedback signals. They are the low-hanging fruit of reinforcement learning. Real scientific and engineering research also depends on fuzzier, non-verifiable skills: &quot;research taste,&quot; experimental design, noticing when a metric is lying to you, and deciding which of a hundred plausible directions is actually worth a ten-million-dollar training run.</p>
+
+<p>To the authors&#x27; credit, they devote Section 5 explicitly to this objection. They introduce a task-based model where research tasks are <strong>weak links</strong> (complements with \(\sigma_\tau &lt; 1\)) and AI improves at different speeds \(\theta_i\) across tasks.</p>
+
+<p>The economics here is pure <strong>Baumol&#x27;s cost disease</strong> applied to machine intelligence. As AI gets exponentially cheaper and better at fast-improving tasks (coding, math), spending and compute automatically pile up on the <em>slowest-improving</em> tasks—the ones with the lowest \(\theta_i\), denoted θ. In the long run, the entire R&amp;D engine is bottlenecked by its weakest link. The explosion condition tightens to:</p>
+
+<div class="blog-math">\[\lambda\, \theta &gt; \beta\]</div>
+
+<p>If the slow tasks barely improve (θ ≤ 0.25), there is no singularity, and when returns to research (λ) are also high, reaching AECI 300 slips into the 2030s.</p>
+
+<p>Yet even here, the paper surfaces a counterintuitive twist: <strong>a weak link can cap the long run while still allowing a violent near-term surge.</strong> Why? Because spending shifts toward the slow tasks only gradually as capability climbs. In the meantime, automating the other 90%–98% of research tasks pushes \(s_K\) up and frees human researchers to concentrate on the remaining bottlenecks. In the authors&#x27; uneven-progress simulations (with θ = 0.5 on slow tasks), the AECI still surges to between <strong>260 and 335 by the end of 2028</strong> before moderating to a steadier pace.</p>
+
+<figure class="blog-article-figure"><img src="foothills-07-weak-link-surge.png" alt="Chart of AECI points per year on three uneven-progress paths with slow tasks at θ = 0.5. With 2% slow tasks spread across all tasks, the pace peaks at 96 and the AECI reaches 335 by the end of 2028; with 10% slow tasks, 57 and 290; with the 2% hardest tasks automated last, 54 and 260. All three settle to a long-run pace near today&#x27;s 32 points a year; the straight line gives 254." loading="lazy"></figure>
+
+<p><em>The paper&#x27;s Figure 11 (λ = 0.5, c = 6, \(s_K\) starting at 0.75); paces given there in years of 2025 progress, converted at 15.3 points each</em></p>
+
+<p>In other words, you do not need full, human-free recursive self-improvement to experience a massive acceleration. Partial automation that eliminates every bottleneck except human taste still supercharges the humans providing the taste.</p>
+
+<h2>Pacing the Frontier: Why Freezing Compute Fails If Feedback Takes Over</h2>
+
+<p>Section 6 may be the most practically important part of the paper. Dario Amodei has recently called for frontier labs and policymakers to &quot;pace the frontier.&quot; The authors ask a sharp, quantitative question: <em>Suppose we actually try to slow down on January 1, 2027. Which levers actually work?</em></p>
+
+<p>They test two mechanisms, and the contrast between them is striking.</p>
+
+<h3>1. Freezing research inputs (\(g_K = g_L = 0\))</h3>
+
+<p>Suppose frontier labs freeze both research compute and researcher headcount permanently starting in 2027.</p>
+
+<ul><li>In <strong>transition</strong> (non-explosive) scenarios, a freeze is extraordinarily effective: it delays AECI 300 by a median of <strong>5.6 years</strong> (67.4 months), because progress relies on continuous input growth.</li><li>In <strong>explosive</strong> scenarios, a permanent freeze barely buys a season: the median delay is just <strong>3.4 months</strong>.</li></ul>
+
+<p>Why is an input freeze so toothless in an explosive regime? Look back at the acceleration equation. Setting \(g_\kappa = 0\) kills the first term, leaving:</p>
+
+<div class="blog-math">\[\frac{d \ln g_{Q,t}}{dt} = \left(\lambda s_{K,t} - \beta\right) g_{Q,t}\]</div>
+
+<p>If \(\lambda s_K &gt; \beta\), the feedback loop is already self-sustaining. Existing compute plus smarter software keeps compounding on its own. To actually <em>stop</em> an explosion via input controls alone, a one-time cut is not enough—you have to <strong>shrink compute and researchers exponentially</strong> every year to outrun software compounding. In their baseline rising-elasticity scenario (λ = 0.5, c = 6), stopping the explosion requires cutting inputs in half immediately <em>and</em> shrinking them by more than <strong>46% per year</strong> thereafter.</p>
+
+<figure class="blog-article-figure"><img src="foothills-08-cut-and-shrink.png" alt="Bar chart of when the AECI reaches 300 after a policy starting in January 2027. No pacing: January 2028. Cutting inputs in half, then freezing: May 2029. Cutting in half, then shrinking 40% a year: August 2030. Cutting in half, then shrinking 75% a year, above the 46%-a-year threshold: never, as the AECI levels off at 246." loading="lazy"></figure>
+
+<p><em>The paper&#x27;s Figure 14 (λ = 0.5, \(s_K\) rising from 0.75, c = 6, σ = 1.1); inputs cut on 1 January 2027</em></p>
+
+<h3>2. Waiting periods before deploying new models internally</h3>
+
+<p>The second lever attacks the feedback loop directly: labs impose a mandatory waiting period τ before using a newly trained frontier model to assist in further AI capabilities research. (Anthropic recently announced it is delaying its next pretraining run by at least six weeks and experimenting with a 14-day internal waiting period.)</p>
+
+<p>With a waiting period τ, the lab performs R&amp;D with an older model Q(t−τ) while facing the rising difficulty of finding ideas at the current frontier Q(t):</p>
+
+<div class="blog-math">\[\frac{d \ln g_{Q,t}}{dt} = \lambda\, g_{\kappa,t} + \lambda\, s_{K,t}\, g_{Q,\,t-\tau} - \beta\, g_{Q,t}\]</div>
+
+<p>This acts like an automatic governor. The faster progress tries to accelerate, the further behind the frontier the lagging model falls, and the harder the brake bites. Mathematically, as long as β &gt; 0, <em>any</em> positive waiting period eliminates a literal finite-time singularity.</p>
+
+<p>Quantitatively, the results are impressive:</p>
+
+<ul><li>Waits of <strong>1, 2, and 3 months</strong> postpone AECI 300 by medians of <strong>3.5, 6.4, and 9.0 months</strong> across all 216 cases.</li><li>In the <strong>explosive</strong> cases, a mere <strong>1-month waiting period</strong> produces the exact same median delay (3.4 months) as <strong>freezing compute and researchers forever</strong>.</li><li>Combining a <strong>freeze plus a 3-month wait</strong> drops the share of scenarios hitting AECI 300 by late 2028 from 69% down to <strong>20%</strong>, pushing the median date back by more than two and a half years (30.7 months).</li></ul>
+
+<figure class="blog-article-figure"><img src="foothills-09-wait-vs-freeze.png" alt="Dot plot of the median delay in reaching AECI 300, explosive versus transition cases, on a log scale. Waiting 1 month: 3.4 and 3.5 months. Waiting 2 months: 5.9 and 6.5. Waiting 3 months: 7.9 and 9.1. Freezing inputs: 3.4 and 67.4. Freeze plus a 3-month wait: 15.7 and 95.9. Shares at 300 by the end of 2028: 57%, 47%, 39%, 42% and 20%, against 69% with no pacing." loading="lazy"></figure>
+
+<p><em>The paper&#x27;s Table 1 · 216 cases; percentages are shares of the parameter grid, not probabilities</em></p>
+
+<p>Because we do not yet know whether we live in the transition world or the explosive world, pairing input restraint with deployment lags hedges against both regimes.</p>
+
+<h2>Where the Map Is Not the Territory</h2>
+
+<p>Good economists tell you how their own model could be wrong, and the authors close with an admirable list of caveats. Reading the paper from the perspective of a practitioner and a long-time observer of markets and systems, four limitations stand out to me as decisive.</p>
+
+<h3>1. The AECI may be flattering the verifiable</h3>
+
+<p>Composite capability indices are built from suites of non-randomly selected benchmarks, and they estimate benchmark difficulty and model capability jointly under functional-form assumptions that can drift. Even holding the methodology fixed, sampling noise in the benchmarks swings the 2028 AECI-300 share from <strong>39%</strong> (at the lower end of the slope-jump confidence interval) to <strong>96%</strong> (at the upper end). More fundamentally, if frontier labs are optimizing heavily on verifiable domains—code, math, structured puzzles—the AECI can double its slope while generalization to messy, ambiguous, open-ended research lags quietly behind.</p>
+
+<figure class="blog-article-figure"><img src="foothills-10-measurement-noise.png" alt="Interval chart of the share of cases at AECI 300 by the end of 2028, across the slope-jump confidence interval of 1.7× to 2.6×. All 216 cases: 69%, from 39% to 96%. Rising compute share: 94%, from 71% to 100%. Constant compute share: 44%, from 6% to 92%. Average over 1,000 resamples: 71%, with a 95% interval of 34% to 100%." loading="lazy"></figure>
+
+<p><em>The paper&#x27;s Section 7 and Figure 16; these intervals hold the AECI&#x27;s construction method fixed</em></p>
+
+<h3>2. Structural breaks in the idea production function</h3>
+
+<p>Every extrapolation assumes the underlying production function is stable across orders of magnitude. Yet history—and machine learning—is full of regimes where scaling laws hit a wall or shift slope right after you fit your regression. A sudden jump in β (hitting a data wall, an architectural ceiling, or a verification bottleneck) would invalidate the projection overnight.</p>
+
+<h3>3. Intelligence is not GDP</h3>
+
+<p>The authors state this explicitly, and it deserves to be underlined twice: <strong>an intelligence explosion in a datacenter does not automatically produce a GDP explosion in the physical economy.</strong> Even if a &quot;country of geniuses&quot; arrives in 2028 and drafts a thousand brilliant candidate cures for cancer in an afternoon, wet-lab biology still runs on cellular clocks, clinical trials still take years, chip fabs still take billions in capital and concrete, and regulators still move at institutional speed. As I have argued before, an irreducible physical world will continue to demand experiments, energy, and time. Cognitive superintelligence is a massive tailwind, not a magic wand that deletes friction from physical reality.</p>
+
+<h3>4. The missing game theory of pacing</h3>
+
+<p>Finally, there is a glaring silence in Section 6: <strong>the model has only one lab.</strong></p>
+
+<p>Writing a 3-month internal waiting period or an input freeze into a differential equation is clean. Implementing it in a hyper-competitive, multi-polar race—spanning Anthropic, OpenAI, Google DeepMind, well-funded open-weight ecosystems, and rival nation-states—is a brutal collective-action problem. If one lab waits three months while competitors compound uninterrupted, the unilateral pauser does not slow the global frontier; it merely surrenders its seat at the table. Until pacing policies grapple with verification, commercial incentives, and international coordination, the math of Section 6 describes what <em>could</em> work in principle, not yet what will happen in practice.</p>
+
+<h2>The Bottom Line</h2>
+
+<p>Strip away the sci-fi vocabulary, and what this paper really delivers is a sobering reframing.</p>
+
+<p>For years, the AI debate has been polarized between two caricatures: true believers expecting a vertical singularity next Tuesday, and skeptics insisting that diminishing returns will inevitably flatten the curve. What Jones, Korinek, and their co-authors show is that <strong>the distinction between a &quot;takeoff&quot; and a &quot;transition&quot; may matter much less over the next 24 months than either side assumes.</strong></p>
+
+<p>Whether the feedback ratio \(\lambda s_K \theta / \beta\) ultimately lands slightly above 1 or slightly below 1—and even if stubborn weak links eventually slow down the long run—the combination of massive capital inputs and rapidly rising software automation is already enough to generate a jarring leap in cognitive capability between 2026 and 2028.</p>
+
+<p>You do not have to accept the 69% figure as a literal probability (the authors explicitly warn that it is a grid fraction, not a calibrated forecast) to take the core message seriously. The foothills are no longer theoretical. Whether we climb them in two years or five, and whether society learns to pace the climb before the grade turns vertical, is rapidly becoming the defining engineering, economic, and governance question of our time.</p>
+        </article>
+      </div>
+
+      <section class="blog-subscribe" aria-labelledby="subscribe-title">
+        <div>
+          <p class="section-kicker">Subscribe</p>
+          <h2 id="subscribe-title">Get new posts by email.</h2>
+          <p>New posts arrive by email through my Substack. Unsubscribe anytime. Or follow the <a href="feed.xml">RSS feed</a>.</p>
+        </div>
+        <a class="button button-primary blog-subscribe-button" href="https://gokhanmergen.substack.com/subscribe" target="_blank" rel="noopener">Subscribe on Substack</a>
+      </section>
+
+      <section class="blog-comments" aria-labelledby="comments-title">
+        <h2 id="comments-title">Comments</h2>
+        <script src="https://giscus.app/client.js" data-repo="gokhanmergen/gokhanmergen.github.io" data-repo-id="R_kgDOUQjsYw" data-category="Announcements" data-category-id="DIC_kwDOUQjsY84DHS59" data-mapping="specific" data-term="math-of-the-foothills" data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="en" data-loading="lazy" crossorigin="anonymous" async></script>
+      </section>
+
+      <section class="blog-article-footer" aria-labelledby="next-reading-title">
+        <div>
+          <p class="section-kicker">More from My Blog: Post AGI</p>
+          <h2 id="next-reading-title">Read another article.</h2>
+        </div>
+        <div class="blog-closing-copy">
+          <p>Browse the archive or continue with the next older post.</p>
+          <div class="page-actions">
+            <a class="button button-primary" href="blog.html">All blog posts <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="blog-change-happens-slowly.html">Next older post <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Gökhan Mergen (c) 2026 · Opinions expressed are solely my own and do not express the views or opinions of my employer.</span>
+      <a href="blog.html">Back to the blog ↑</a>
+    </footer>
+  </div>
+</body>
+</html>

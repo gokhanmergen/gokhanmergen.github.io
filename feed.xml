@@ -14,6 +14,20 @@ Manual changes will be overwritten.
     <description>Essays by Gökhan Mergen on artificial intelligence, work, creativity, and the systems built around them.</description>
     <language>en</language>
     <item>
+      <title>The Math of the Foothills: Unpacking Anthropic&#x27;s Model of Recursive Self-Improvement</title>
+      <link>https://www.gokhanmergen.com/blog-math-of-the-foothills.html</link>
+      <guid isPermaLink="true">https://www.gokhanmergen.com/blog-math-of-the-foothills.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Futures / AI</category>
+      <description>A heavyweight team of growth economists just plugged the last two years of AI acceleration into an R&amp;D model. Their headline projection—superhuman cognitive capabilities by the end of 2028 in 69% of the scenarios they examine—is striking. The mechanics underneath are even more illuminating.</description>
+      <blog:readTime>13 min read</blog:readTime>
+      <content:encoded>&lt;p&gt;If you have been paying attention to frontier AI over the last few months, it has been hard to shake the feeling that the slope of the curve changed.&lt;/p&gt;
+&lt;p&gt;Two years ago, the best models on earth famously failed to count the &lt;em&gt;r&lt;/em&gt;&amp;#x27;s in &amp;quot;strawberry&amp;quot; or read an analog clock. By late 2026, Claude is writing more than 90% of the code added to Anthropic&amp;#x27;s own codebase, frontier models are helping make fundamental advances in biology, and—as I &lt;a href=&quot;https://www.gokhanmergen.com/blog-math-is-so-back.html&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;recently wrote about&lt;/a&gt;—AI is now solving Millennium Prize–level math problems, including the Riemann Hypothesis.&lt;/p&gt;
+&lt;p&gt;In Silicon Valley, people describe this moment in dramatic prose. Demis Hassabis calls it the &amp;quot;foothills of the singularity.&amp;quot; Dario Amodei warns that progress could soon become &amp;quot;staggeringly fast&amp;quot; unless labs deliberately &amp;quot;pace the frontier.&amp;quot; Skeptics, meanwhile, point to historical hype cycles and ask a fair question: &lt;em&gt;Is this actually recursive self-improvement, or are we just watching the predictable payoff of throwing 5× more compute and 2× more researchers at the problem every year?&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;On December 10, 2026, The Anthropic Institute released a working paper that tries to answer that question with the tools of formal macroeconomics: &lt;a href=&quot;https://www.anthropic.com/research/working-papers/2026-04&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;&lt;em&gt;Recursive Self-Improvement and the Pace of AI Progress&lt;/em&gt;&lt;/a&gt; (Working Paper 2026-04). What makes this paper unusual is its author list: Anthropic&amp;#x27;s Johannes Hermle and Peter McCrory, plus four economists best known from academia—Charles I. Jones, Benjamin F. Jones, and Anton Korinek, all now at Anthropic on leave from their universities, and Stanford&amp;#x27;s Christopher Tonetti. If you know modern growth theory, those names carry weight. Chad Jones literally wrote the canonical 1995 paper on semi-endogenous growth and co-authored &lt;em&gt;&amp;quot;Are Ideas Getting Harder to Find?&amp;quot;&lt;/em&gt;—the classic empirical argument &lt;em&gt;against&lt;/em&gt; effortless exponential acceleration.&lt;/p&gt;
+&lt;p&gt;When the economists most famous for showing that ideas get harder to find sit down to model AI progress and conclude that, absent efforts to pace it, there is a &amp;quot;better than even chance&amp;quot; of broadly superhuman cognitive AI by the end of 2028, it is worth opening the hood and checking the math.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>Change Happens Slowly, Then All at Once: The Future of Work in 2027</title>
       <link>https://www.gokhanmergen.com/blog-change-happens-slowly.html</link>
       <guid isPermaLink="true">https://www.gokhanmergen.com/blog-change-happens-slowly.html</guid>
