@@ -4,8 +4,8 @@ date: 2026-12-11
 category: Futures / AI
 read_time: 13 min read
 title: The Math of the Foothills: Unpacking Anthropic's Model of Recursive Self-Improvement
-deck: A heavyweight team of growth economists just plugged the last two years of AI acceleration into an R&D model. Their headline projection—superhuman cognitive capabilities by the end of 2028 in 69% of the scenarios they examine—is striking. The mechanics underneath are even more illuminating.
-archive_deck: A heavyweight team of growth economists just plugged the last two years of AI acceleration into an R&D model. Their headline projection—superhuman cognitive capabilities by the end of 2028 in 69% of the scenarios they examine—is striking. The mechanics underneath are even more illuminating.
+deck: A heavyweight team of growth economists just plugged the last two years of AI acceleration into an R&D model.
+archive_deck: A heavyweight team of growth economists just plugged the last two years of AI acceleration into an R&D model.
 ---
 
 If you have been paying attention to frontier AI over the last few months, it has been hard to shake the feeling that the slope of the curve changed.
