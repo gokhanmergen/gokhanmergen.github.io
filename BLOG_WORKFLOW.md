@@ -102,7 +102,7 @@ posts. Use the actual calendar date rather than relative labels such as “one
 week ago.”
 
 The parser supports headings, bold and italic text, ordered and unordered
-lists, blockquotes, inline code, and Markdown links. Horizontal rules are not
+lists, blockquotes, inline code, code blocks, and Markdown links. Horizontal rules are not
 supported; a standalone `---` line in the body renders as plain text.
 
 A blockquote renders as a pull quote. Each further `> ` line in the same
@@ -137,6 +137,11 @@ parent.postMessage({ type: 'embed-height', height: Math.ceil(document.body.getBo
 `blue-or-red.html` does this from a `ResizeObserver`. Inside the iframe it
 also switches to the site's light theme and hides its own title, deck and
 privacy note, since the post shows them (the privacy note as the caption).
+
+A code block, such as a prompt for readers to copy, goes between two lines
+of three backticks. The opening line may name a language (```` ```text ````),
+which is ignored. Its lines are shown as written, in monospace, wrapping on
+narrow screens.
 
 Tables use standard pipe syntax: a header row, a separator row such as
 `| --- | --- |`, then one row per line. Cells may contain links and emphasis.

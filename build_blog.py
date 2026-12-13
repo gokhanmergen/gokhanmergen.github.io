@@ -341,6 +341,7 @@ def is_block_start(line: str) -> bool:
         or line.startswith("> ")
         or line.startswith("$$")
         or line.startswith(":::")
+        or line.startswith("```")
         or is_table_row(line)
         or is_image(line)
         or is_embed(line)
@@ -406,6 +407,17 @@ def render_markdown(markdown: str) -> str:
 
         if line.startswith(":::"):
             raise ValueError(f"Unexpected line {line!r}: a fold opens with '::: fold' and closes with ':::'")
+
+        # A ``` line (it may name a language, as in ```text) up to the next ```
+        # line is a code block, such as a prompt to copy; its lines are kept as is.
+        if line.startswith("```"):
+            end = next((i for i in range(cursor + 1, len(lines)) if lines[i].strip() == "```"), None)
+            if end is None:
+                raise ValueError("A ``` code block has no closing ``` line")
+            code = "\n".join(lines[cursor + 1 : end])
+            output.append(f'<pre class="blog-code"><code>{escape(code)}</code></pre>')
+            cursor = end + 1
+            continue
 
         if line.startswith("$$"):
             math_lines = [line[2:]]

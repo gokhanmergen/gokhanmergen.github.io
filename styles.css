@@ -3740,6 +3740,21 @@ body.lightbox-open {
   margin: 0.4em 0;
 }
 
+/* Code blocks in blog articles (``` fences in posts/*.md). */
+.blog-code {
+  margin: 0 0 26px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #f3f5f9;
+  color: var(--ink);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
 .blog-article-content p .katex,
 .blog-article-content li .katex {
   font-size: 1.05em;
