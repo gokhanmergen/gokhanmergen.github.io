@@ -13,7 +13,7 @@ This morning I told my friend Cristian that my [Agentic Information Theory](http
 
 Cristian replied: *"Perhaps information theory will be solved in half a year or so."*
 
-I wrote back: *"Let us solve it ourselves."*
+I mostly agree, but also wrote back: *"Let us solve it ourselves."*
 
 ![A cartoon of Claude Shannon in a tweed suit, conducting with a baton in a wood-paneled study crowded with small white robots at work: one reads a book, one types on a laptop, one studies a diagram through a magnifying glass, one draws a block diagram, one fits puzzle pieces together, one points at a scatter plot on a monitor, and one touches a glowing network hologram. Behind him, a chalkboard shows a communication-channel block diagram, a bell curve and a tree.](agentic-it-shannon-robot-lab.jpg)
 
