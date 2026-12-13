@@ -3,7 +3,9 @@ slug: ai-is-a-mirror
 date: 2026-12-13
 category: Education / AI
 read_time: 3 min read
-title: AI Is a Mirror: Why Students Are Rushing Into Math—and What Universities Must Do Next
+title: AI Is a Mirror
+deck: Why Students Are Rushing Into Math—and What Universities Must Do Next
+archive_deck: Why Students Are Rushing Into Math—and What Universities Must Do Next
 ---
 
 Five years ago, few would have predicted that artificial intelligence would set off a stampede into pure mathematics. Yet here we are. Students are flocking to math—Harvard's famously brutal Math 55 just hit a record enrollment of 70, up from 11 two decades ago—even as AI models help crack decades-old conjectures at a dizzying pace.
