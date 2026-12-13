@@ -21,8 +21,8 @@ Manual changes will be overwritten.
       <category>Mathematics / AI</category>
       <description>Let&#x27;s Solve Information Theory Together</description>
       <blog:readTime>5 min read</blog:readTime>
-      <content:encoded>&lt;p&gt;This morning I told my friend Cristian that my &lt;a href=&quot;https://www.gokhanmergen.com/agentic-information-theory/papers/index.html&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Agentic Information Theory&lt;/a&gt; archive had reached about a hundred research papers, roughly half of them already checked by machine. I added an offer: point your AI agents at the project and become a coauthor. If publishing hard-core information theory papers is on your bucket list, now is the time.&lt;/p&gt;
-&lt;p&gt;Cristian replied: &lt;em&gt;&amp;quot;Perhaps information theory will be solved in half a year or so.&amp;quot;&lt;/em&gt;&lt;/p&gt;
+      <content:encoded>&lt;p&gt;This morning I told my friend that my &lt;a href=&quot;https://www.gokhanmergen.com/agentic-information-theory/index.html&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Agentic Information Theory&lt;/a&gt; archive had reached about a hundred research papers, roughly half of them already checked by machine. I added an offer: point your AI agents at the project and become a coauthor. If publishing hard-core information theory papers is on your bucket list, now is the time.&lt;/p&gt;
+&lt;p&gt;My friend replied: &lt;em&gt;&amp;quot;Perhaps information theory will be solved in half a year or so.&amp;quot;&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;I mostly agree, but also wrote back: &lt;em&gt;&amp;quot;Let us solve it ourselves.&amp;quot;&lt;/em&gt;&lt;/p&gt;
 &lt;h2&gt;What we&amp;#x27;ve built&lt;/h2&gt;
 &lt;p&gt;Information theory is the mathematics of communication. Claude Shannon founded it in 1948 to answer one question: how much data can be sent, compressed, or stored without errors? It sits underneath every phone call, Wi-Fi network, and video stream, and it is full of problems that have resisted experts for decades.&lt;/p&gt;

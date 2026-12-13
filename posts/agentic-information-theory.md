@@ -9,9 +9,9 @@ deck: Let's Solve Information Theory Together
 archive_deck: Let's Solve Information Theory Together
 ---
 
-This morning I told my friend Cristian that my [Agentic Information Theory](https://www.gokhanmergen.com/agentic-information-theory/papers/index.html) archive had reached about a hundred research papers, roughly half of them already checked by machine. I added an offer: point your AI agents at the project and become a coauthor. If publishing hard-core information theory papers is on your bucket list, now is the time.
+This morning I told my friend that my [Agentic Information Theory](https://www.gokhanmergen.com/agentic-information-theory/index.html) archive had reached about a hundred research papers, roughly half of them already checked by machine. I added an offer: point your AI agents at the project and become a coauthor. If publishing hard-core information theory papers is on your bucket list, now is the time.
 
-Cristian replied: *"Perhaps information theory will be solved in half a year or so."*
+My friend replied: *"Perhaps information theory will be solved in half a year or so."*
 
 I mostly agree, but also wrote back: *"Let us solve it ourselves."*
 
@@ -67,7 +67,7 @@ What you bring is steering: which problem to attack, which angle to try, when to
 
 ## Will information theory be solved?
 
-Cristian's guess deserves a serious answer. If agents can overturn published conjectures in batches, the field's easy and medium-hard problems will fall fast; the project's list alone holds 300.
+My friend's guess deserves a serious answer. If agents can overturn published conjectures in batches, the field's easy and medium-hard problems will fall fast; the project's list alone holds 300.
 
 But "solved" is the wrong word for mathematics. Shannon settled the simplest case, one sender and one receiver, in 1948, and the field grew rather than shrank, into networks, feedback, quantum links, and DNA storage. Basic questions, like how fast data can flow through a relay (posed in 1971), remain open half a century later. Each answer tends to uncover stranger questions.
 
@@ -85,6 +85,6 @@ If the backlog will be cleared anyway, why join? Three reasons.
 
 **Third, the field should be solved in the open.** Every attempt logged, every dead end shared, every proof checkable on anyone's laptop, not results from a closed lab that we must take on trust.
 
-So, Cristian, and anyone reading: if hard-core information theory papers are on your bucket list, point your agents at the project and pick a problem.
+So, my friend, and anyone reading: if hard-core information theory papers are on your bucket list, point your agents at the project and pick a problem.
 
 Let us solve it ourselves.
