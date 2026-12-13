@@ -15,6 +15,66 @@
  },
  "items": [
   {
+   "feed": "https://www.noahpinion.blog/feed",
+   "first_seen": "2026-12-13",
+   "kind": "post",
+   "person": "noah-smith",
+   "published": "2026-12-13",
+   "summary": "Is this about giving ourselves time to compete, or are we simply fighting the future?",
+   "title": "What’s the purpose of banning Chinese cars?",
+   "url": "https://www.noahpinion.blog/p/whats-the-purpose-of-banning-chinese"
+  },
+  {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2026-12-13",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-12-13",
+   "summary": "Anthropic recently trained an internal model, known as Model 7, that could pose a new level of risk related to high-stakes misalignment or automated AI R&D. Thus, we have an updated risk report, with a call from Alignment lead Evan …",
+   "title": "Risk Rises For Anthropic’s Model 7",
+   "url": "https://thezvi.wordpress.com/2026/12/13/risk-rises-for-anthropics-model-7/"
+  },
+  {
+   "feed": "https://scottaaronson.blog/?feed=rss2",
+   "first_seen": "2026-12-13",
+   "kind": "post",
+   "person": "scott-aaronson",
+   "published": "2026-12-13",
+   "summary": "This past week, I attended the Q2B (Quantum 2 Business) conference, which has merged with the Chicago Quantum Summit and was held for the first time in Chicago. John Preskill continued his tradition of giving a masterful keynote speech, summarizing all the many accomplishments of quantum computing in the past year, while I continued my…",
+   "title": "The Superhuman Era in Quantum Computing Theory",
+   "url": "https://scottaaronson.blog/?p=10487"
+  },
+  {
+   "feed": "https://anchor.fm/s/1119ecd40/podcast/rss",
+   "first_seen": "2026-12-13",
+   "kind": "podcast",
+   "person": "matt-kaeberlein",
+   "published": "2026-12-13",
+   "summary": "Which of the most talked-about longevity drugs has the best evidence? The answer depends on what you’re asking the drug to do. In this episode of Longevity Science, I take a look at the contenders and ask what the research actually supports, where the claims get ahead of the data, and what I’d want to see from future studies.#LongevityScience #HealthyAging #LongevityDrugsDISCLAIMER: The…",
+   "title": "Top 5 Longevity Drugs 2026",
+   "url": "https://podcasters.spotify.com/pod/show/matt-kaeberlein/episodes/Top-5-Longevity-Drugs-2026-e3u5i7p"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-13",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-13",
+   "summary": "If misalignment is AI safety’s main problem, why are millions of superintelligent agents doing so little damage? By Joshua Saxe, read the whole piece. Excerpt: Per hour of work, even counting headline incidents, agents do less damage than people; when they fail to follow instructions, it’s not to pursue malevolent plans. I have not seen…",
+   "title": "Questions that are increasingly asked",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-increasingly-asked.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-13",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-13",
+   "summary": "I was thinking about this recently with robotics. I think that as more robots appear, we will have to start thinking about how do we stay secure in a world full of them. And not just from the perspective of the robots going out of control, but also people using robots for nefarious purposes (e.g.…",
+   "title": "Dealing with robots and existential risk (from the comments)",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/dealing-with-robots-and-existential-risk-from-the-comments.html"
+  },
+  {
    "feed": "https://thezvi.wordpress.com/feed/",
    "first_seen": "2026-12-12",
    "kind": "post",
@@ -43,6 +103,16 @@
    "summary": "1. Economics of urbanization in Kenya. 2. Matt Clancy on elasticity of substitution. And growth with incomplete automation. 3. Nicholas Boyle, third volume of Goethe biography coming soon! 4. Trends in disability accommodations in higher ed. 5. Weird Guitar Guy? You have to wonder which songs he did for them. 6. AI wealth and philanthropy,…",
    "title": "Saturday assorted links",
    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-590.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-13",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-12",
+   "summary": "And Dean Ball points us to this Bach-style fugue, courtesy of Astra 6.3, not yet there but pretty impressive nonetheless. So AI-generated culture is (finally) making some real progress.",
+   "title": "Glumlot is really pretty good",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/glumlot-is-really-pretty-good.html"
   },
   {
    "feed": "https://www.quantamagazine.org/mathematics/feed/",
@@ -885,26 +955,6 @@
    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-remote-work.html"
   },
   {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-01",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-01",
-   "summary": "1. A quick take on post-quantum lattice-based algorithms. 2. Is this the socialist left-wing vision for Europe? How about financial repression, implied tax hikes, partial default on debt, inflation, and then…what…? “National sovereignty”? “Call the opponents fascists”? Avoid “austerity” by confiscating the resources up front? Where is the part of the picture where the economy…",
-   "title": "Tuesday assorted links",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-597.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-01",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-01",
-   "summary": "That is the title and theme of my latest Free Press column, here is one excerpt: Many people are revealed by their AI usage not to be frauds but simply lazy. They use it to do their homework or work assignments, or to figure out problems they ought to think about a bit first, even…",
-   "title": "AI is about to expose you",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-is-about-to-expose-you.html"
-  },
-  {
    "feed": "https://www.science.org/blogs/pipeline/feed",
    "first_seen": "2026-12-01",
    "kind": "post",
@@ -993,16 +1043,6 @@
    "summary": "Yes, the world of non-AI things continues, for now, to exist. Thanks to my extensive triage and the shifted attention of most people I follow and talk to, there is less here than usual. In many ways I consider that …",
    "title": "Monthly Roundup #48: November 2026",
    "url": "https://thezvi.wordpress.com/2026/11/29/monthly-roundup-48-november-2026/"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-11-29",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-11-29",
-   "summary": "Justin Wolfers say no and gives some numbers here. Here he extends the basic argument to AI-driven growth, same logic. I do not agree with these arguments. The most thorough look at this question, by Dynan, Elmendorf, and Sheiner finds that “an additional half percentage point of annual productivity growth brings debt down to 136%…",
-   "title": "Can America grow its way out of debt?",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html"
   },
   {
    "feed": "https://www.noahpinion.blog/feed",
@@ -2335,16 +2375,6 @@
    "url": "https://www.noahpinion.blog/p/for-the-democrats-now-comes-the-hard"
   },
   {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-11-07",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-11-06",
-   "summary": "For a while, UK AISI, Redwood Research and others have been concerned specifically with the possibility that AIs would sabotage safety research, and have invested in looking for signs that this may be happening. This was also a key element …",
-   "title": "GPT-6 Astra Covertly Underperforms on Safety Research Tasks",
-   "url": "https://thezvi.wordpress.com/2026/11/06/gpt-6-astra-covertly-underperforms-on-safety-research-tasks/"
-  },
-  {
    "feed": "https://terrytao.wordpress.com/feed/",
    "first_seen": "2026-11-07",
    "kind": "post",
@@ -3243,16 +3273,6 @@
    "summary": "Here’s one of those disturbing-but-not-necessarily-surprising reports about the state of the literature. In this case, the preprint linked is the result of a deliberate search for papers that are working with a list of twenty cell lines that have clear genetic deletions and/or mutations. Then a search was done for Western blot experiments in these papers, with particular attention to cases where…",
    "title": "The Case of the Should-Be-Missing Proteins",
    "url": "https://www.science.org/content/blog-post/case-should-be-missing-proteins"
-  },
-  {
-   "feed": "https://www.noahpinion.blog/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "noah-smith",
-   "published": "2026-10-21",
-   "summary": "A movie review, plus some thoughts on dishonesty, belief, and human communication.",
-   "title": "“You Can See Everything” and the nature of liars",
-   "url": "https://www.noahpinion.blog/p/you-can-see-everything-and-the-nature"
   },
   {
    "feed": "https://scottaaronson.blog/?feed=rss2",
@@ -4463,26 +4483,6 @@
    "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now DiG-bench shows that Fable displays some creative intuition:…The new frontier for analyzing AI systems is understanding how good they are at inferring the unwritten rules of…",
    "title": "Import AI 469: Science AI; RSI simulator; and Zuck’s technological pessimism",
    "url": "https://jack-clark.net/2026/08/17/import-ai-469-science-ai-rsi-simulator-and-zucks-technological-pessimism/"
-  },
-  {
-   "feed": "https://metr.org/feed.xml",
-   "first_seen": "2026-10-24",
-   "kind": "report",
-   "person": "metr",
-   "published": "2026-08-14",
-   "summary": "Q: How much has discovery accelerated? LLMs have shown the ability to make novel discoveries across many domains. How much has this affected the aggregate discovery rate? In the figures below we plot all the data sources we can find, and make some very loose observations: Discovery of cyber vulnerabilities has accelerated sharply. Discovery of math results has accelerated somewhat. However this…",
-   "title": "Have We Seen an Acceleration in Discoveries?",
-   "url": "https://metr.org/notes/2026-08-14-llm-contribution-to-discoveries/"
-  },
-  {
-   "feed": "https://metr.org/feed.xml",
-   "first_seen": "2026-10-24",
-   "kind": "report",
-   "person": "metr",
-   "published": "2026-08-14",
-   "summary": "In the last 6 months, METR raised commitments of around $71 million. This will fund ambitious projects: studying autonomous capabilities, tracking recursive self-improvement, evaluating monitoring systems, conducting risk assessments, investigating AI incidents, and more. Thank you to everyone who has supported METR over the years: The Audacious Project, through which we received our first…",
-   "title": "Funding update",
-   "url": "https://metr.org/blog/2026-08-14-funding-update/"
   }
  ]
 }
