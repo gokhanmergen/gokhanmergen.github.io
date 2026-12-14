@@ -1,19 +1,76 @@
 {
- "failing": {
-  "https://anneapplebaum.substack.com/feed": {
-   "since": "2026-11-25"
-  },
-  "https://erictopol.substack.com/feed": {
-   "since": "2026-11-25"
-  },
-  "https://phillipspobrien.substack.com/feed": {
-   "since": "2026-11-25"
-  },
-  "https://snyder.substack.com/feed": {
-   "since": "2026-11-25"
-  }
- },
+ "failing": {},
  "items": [
+  {
+   "feed": "https://www.science.org/blogs/pipeline/feed",
+   "first_seen": "2026-12-14",
+   "kind": "post",
+   "person": "derek-lowe",
+   "published": "2026-12-14",
+   "summary": "Here’s a new paper that extensively demonstrates just how exhausting CNS drug discovery can be. The team of authors (from Vanderbilt) have reported over the last few years on a program to discover “positive allosteric modulator” (PAM) compounds or the mGlu1 (metabotropic glutamate receptor). These could be quite interesting, and they have shown compounds that seem to have beneficial cognitive and…",
+   "title": "The Central Nervous System Minefield",
+   "url": "https://www.science.org/content/blog-post/central-nervous-system-minefield"
+  },
+  {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2026-12-14",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-12-14",
+   "summary": "OpenAI has dropped yet another upgrade, so it’s time to read another system card. Given the increasing frequency of model releases, it is increasingly duplicative to go over too many details, so I will focus on ways in which the …",
+   "title": "Astra 6.3: The System Card",
+   "url": "https://thezvi.wordpress.com/2026/12/14/astra-6-3-the-system-card/"
+  },
+  {
+   "feed": "https://scottaaronson.blog/?feed=rss2",
+   "first_seen": "2026-12-14",
+   "kind": "post",
+   "person": "scott-aaronson",
+   "published": "2026-12-14",
+   "summary": "If you wake up every morning terrified about the relentless advance of AI, what it means about where our civilization is headed, and how many people will yell at you for trying to discuss it … then no surprise if you latch onto any piece of good news that arrives. In that spirit, today I…",
+   "title": "Yair Lapid’s speech",
+   "url": "https://scottaaronson.blog/?p=10490"
+  },
+  {
+   "feed": "https://phillipspobrien.substack.com/feed",
+   "first_seen": "2026-12-14",
+   "kind": "post",
+   "person": "phillips-obrien",
+   "published": "2026-12-14",
+   "summary": "That most have overlooked....",
+   "title": "The Most Interesting Thing Drapatyi Said",
+   "url": "https://phillipspobrien.substack.com/p/the-most-interesting-thing-drapatyi"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-14",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-14",
+   "summary": "1. “I used to eat receipt paper as a kid.” 2. “What if an AI or robotic system could autonomously manage the entire process of assisted dying—from assessing informed consent to administering the lethal procedure—without direct physician supervision?” 3. Henry Oliver book recommendations. 4. What happened to Northern Virginia’s labor market after the 2025 federal job…",
+   "title": "Monday assorted links",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-590.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-14",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-14",
+   "summary": "Now we can! AI gives us unprecedented powers: a single researcher can read across millions of words in Classical Chinese, Arabic and Sanskrit, tracking change over time. The raw material is already online: heroic epigraphers and philologists have spent decades digitizing papyri, letters, court records, plays and poems. To me, this constitutes a major advance…",
+   "title": "How AI can revolutionize historical research",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/how-ai-can-revolutionize-historical-researc.html"
+  },
+  {
+   "feed": "https://epoch.ai/atom.xml",
+   "first_seen": "2026-12-14",
+   "kind": "post",
+   "person": "epoch-ai",
+   "published": "2026-12-14",
+   "summary": "AI data centers take a median of 31 months to reach 100 MW of IT power, but our data spreads from 4 months of construction to nearly five years. Our breakdown of the build time of 65 sites.",
+   "title": "Large AI data centers reach 100 MW in a median of 2.5 years, but timelines vary widely",
+   "url": "https://epoch.ai/data-insights/ai-data-center-build-times"
+  },
   {
    "feed": "https://www.noahpinion.blog/feed",
    "first_seen": "2026-12-13",
@@ -35,6 +92,16 @@
    "url": "https://thezvi.wordpress.com/2026/12/13/risk-rises-for-anthropics-model-7/"
   },
   {
+   "feed": "https://terrytao.wordpress.com/feed/",
+   "first_seen": "2026-12-14",
+   "kind": "post",
+   "person": "terence-tao",
+   "published": "2026-12-13",
+   "summary": "Elena Bunina and Alexei Miasnikov, “Viewpoint of Optimistic Mathematicians“ Frank Calegari, “The future of math“ “AI-generated proof commentaries“, curated by Sylvia Serfaty Some of my own interviews: “Six Math Essentials: An Evening with Fields Medalist Terence Tao“, The Linda Hall: Science Library & Arboretum, Kansas City, December 3, 2026. “Reading the negative answer to the … …",
+   "title": "More posts, repositories, interviews",
+   "url": "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/"
+  },
+  {
    "feed": "https://scottaaronson.blog/?feed=rss2",
    "first_seen": "2026-12-13",
    "kind": "post",
@@ -53,6 +120,16 @@
    "summary": "Which of the most talked-about longevity drugs has the best evidence? The answer depends on what you’re asking the drug to do. In this episode of Longevity Science, I take a look at the contenders and ask what the research actually supports, where the claims get ahead of the data, and what I’d want to see from future studies.#LongevityScience #HealthyAging #LongevityDrugsDISCLAIMER: The…",
    "title": "Top 5 Longevity Drugs 2026",
    "url": "https://podcasters.spotify.com/pod/show/matt-kaeberlein/episodes/Top-5-Longevity-Drugs-2026-e3u5i7p"
+  },
+  {
+   "feed": "https://phillipspobrien.substack.com/feed",
+   "first_seen": "2026-12-14",
+   "kind": "post",
+   "person": "phillips-obrien",
+   "published": "2026-12-13",
+   "summary": "Drapatyi and Putin: Two Very Different Realities",
+   "title": "Weekend Update #215: Trump’s Desperation Is Growing",
+   "url": "https://phillipspobrien.substack.com/p/weekend-update-215-trumps-desperation"
   },
   {
    "feed": "https://marginalrevolution.com/feed",
@@ -265,6 +342,16 @@
    "url": "https://thezvi.wordpress.com/2026/12/10/ai-198-introduction-to-cryptography/"
   },
   {
+   "feed": "https://phillipspobrien.substack.com/feed",
+   "first_seen": "2026-12-14",
+   "kind": "post",
+   "person": "phillips-obrien",
+   "published": "2026-12-10",
+   "summary": "So much so that attempts to protect reputations reveal greater problems",
+   "title": "The Problems With The Pentagon Are Deep Seated",
+   "url": "https://phillipspobrien.substack.com/p/the-problems-with-the-pentagon-are"
+  },
+  {
    "feed": "https://epoch.ai/atom.xml",
    "first_seen": "2026-12-10",
    "kind": "post",
@@ -320,9 +407,19 @@
    "kind": "post",
    "person": "terence-tao",
    "published": "2026-12-09",
-   "summary": "[This is a guest post by Raghu Meka. -T.] This is to bring attention to a new publication venue anonymath.ai. Whether you uncover a result yourself or an AI solves a problem incidentally en route to another goal, you may want to disseminate the discovery without putting your name on 100% AI-generated work. Submitting to…",
+   "summary": "[This is a guest post by Raghu Meka. -T.] This is to bring attention to a new publication venue anonymath.ai. Whether you uncover a result yourself or an AI solves a problem incidentally en route to another goal, you may want to disseminate the discovery without putting your name on 100% AI-generated work. Submitting to … …",
    "title": "Anonymath.ai",
    "url": "https://terrytao.wordpress.com/2026/12/08/anonymath-ai/"
+  },
+  {
+   "feed": "https://phillipspobrien.substack.com/feed",
+   "first_seen": "2026-12-14",
+   "kind": "post",
+   "person": "phillips-obrien",
+   "published": "2026-12-09",
+   "summary": "An autopsy on our analytical crisis",
+   "title": "The F-16 Debate Revisited",
+   "url": "https://phillipspobrien.substack.com/p/the-f-16-debate-revisited"
   },
   {
    "feed": "https://marginalrevolution.com/feed",
@@ -415,6 +512,16 @@
    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/classical-music-listening-in-2026.html"
   },
   {
+   "feed": "https://anneapplebaum.substack.com/feed",
+   "first_seen": "2026-12-14",
+   "kind": "post",
+   "person": "anne-applebaum",
+   "published": "2026-12-08",
+   "summary": "Also: Christmas books!",
+   "title": "How Do We Fix Public Health?",
+   "url": "https://anneapplebaum.substack.com/p/how-do-we-fix-public-health"
+  },
+  {
    "feed": "https://www.science.org/blogs/pipeline/feed",
    "first_seen": "2026-12-07",
    "kind": "post",
@@ -433,6 +540,16 @@
    "summary": "We have decided to pause AI research, but only into cryptography. This, and a series of cryptic announcements about unknown breakthroughs while urging us to upgrade our systems, is for now our national strategy for cryptography in the age of …",
    "title": "AI Research Into Cryptography Is Paused",
    "url": "https://thezvi.wordpress.com/2026/12/07/ai-research-into-cryptography-is-paused/"
+  },
+  {
+   "feed": "https://phillipspobrien.substack.com/feed",
+   "first_seen": "2026-12-14",
+   "kind": "post",
+   "person": "phillips-obrien",
+   "published": "2026-12-07",
+   "summary": "Democrats Must Wait Until They Take Congress, Not Deal Now.",
+   "title": "Trump Is Weakening Before Our Eyes",
+   "url": "https://phillipspobrien.substack.com/p/trump-is-weakening-before-our-eyes"
   },
   {
    "feed": "https://marginalrevolution.com/feed",
@@ -505,6 +622,16 @@
    "url": "https://thezvi.wordpress.com/2026/12/06/congress-roasts-jensen-huang/"
   },
   {
+   "feed": "https://phillipspobrien.substack.com/feed",
+   "first_seen": "2026-12-14",
+   "kind": "post",
+   "person": "phillips-obrien",
+   "published": "2026-12-06",
+   "summary": "Also: Putin’s Tenuous Grasp on Reality; A Christmas Atrocity",
+   "title": "Weekend Update #214: The Difference is Clear: Operation Whale and Ukrainian Combat Efficiency",
+   "url": "https://phillipspobrien.substack.com/p/weekend-update-214-the-difference"
+  },
+  {
    "feed": "https://marginalrevolution.com/feed",
    "first_seen": "2026-12-06",
    "kind": "post",
@@ -550,7 +677,7 @@
    "kind": "post",
    "person": "terence-tao",
    "published": "2026-12-05",
-   "summary": "Hiring this year: advice and changes from committees, curated by Proofs and Prompts Coalition Letter: Restore the Office of Technology Assessment A Statement on Hiring in Theoretical Computer Science (a petition inspired by this report on AI and TCS) AHM Recommendations on Hiring, Tenure, and Promotion David Bessis, “Beyond the theorem economy” (see also this…",
+   "summary": "Hiring this year: advice and changes from committees, curated by Proofs and Prompts Coalition Letter: Restore the Office of Technology Assessment A Statement on Hiring in Theoretical Computer Science (a petition inspired by this report on AI and TCS) AHM Recommendations on Hiring, Tenure, and Promotion David Bessis, “Beyond the theorem economy” (see also this … …",
    "title": "More posts, letters, talks, petitions, resources",
    "url": "https://terrytao.wordpress.com/2026/12/05/more-posts-letters-talks-petitions-resources/"
   },
@@ -583,6 +710,16 @@
    "summary": "1. Has the redevelopment of downtown Buffalo stalled? 2. Dwarkesh’s regulatory proposal: “Anthropic and OpenAI should commit to publicly deploy any new model before using it for RSI.” 3. One-person companies in China. 4. Rutger Bregman profile (New Yorker…regional thinker!). 5. Assay, a monthly review of AI for science. 6. AI and surveillance worries. 7.…",
    "title": "Saturday assorted links",
    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-589.html"
+  },
+  {
+   "feed": "https://erictopol.substack.com/feed",
+   "first_seen": "2026-12-14",
+   "kind": "post",
+   "person": "eric-topol",
+   "published": "2026-12-05",
+   "summary": "The Gradually and Then Suddenly Story",
+   "title": "Math and Computer Science Have Been Upended. Is Medicine Vulnerable?",
+   "url": "https://erictopol.substack.com/p/math-and-computer-science-have-been"
   },
   {
    "feed": "https://www.noahpinion.blog/feed",
@@ -650,7 +787,7 @@
    "kind": "post",
    "person": "terence-tao",
    "published": "2026-12-04",
-   "summary": "As part of its competition series, the SAIR foundation is launching a new online mathematics challenge, opening for registration on December 10, and co-organized and funded by Susquehanna and supported by Hugging Face. (I serve as chair of the board at SAIR.) Season 1 of the challenge officially begins on January 10, and we hope…",
+   "summary": "As part of its competition series, the SAIR foundation is launching a new online mathematics challenge, opening for registration on December 10, and co-organized and funded by Susquehanna and supported by Hugging Face. (I serve as chair of the board at SAIR.) Season 1 of the challenge officially begins on January 10, and we hope … …",
    "title": "New SAIR competition: the Understanding challenge",
    "url": "https://terrytao.wordpress.com/2026/12/04/new-sair-competition-the-understanding-challenge/"
   },
@@ -720,9 +857,19 @@
    "kind": "post",
    "person": "terence-tao",
    "published": "2026-12-03",
-   "summary": "[This is a guest post by Paul-Olivier Dehaye (PersonalData.IO, Data.Foundation and Hestia.ai). This blog post was initially written in a different file format and converted using AI. Author AI disclosure: drafted with Claude (Anthropic) from my notes; revised and checked by me. The embeddings of that conversation now sit with Anthropic, and I will be…",
+   "summary": "[This is a guest post by Paul-Olivier Dehaye (PersonalData.IO, Data.Foundation and Hestia.ai). This blog post was initially written in a different file format and converted using AI. Author AI disclosure: drafted with Claude (Anthropic) from my notes; revised and checked by me. The embeddings of that conversation now sit with Anthropic, and I will be … …",
    "title": "Who owns the embedding of your mathematics?",
    "url": "https://terrytao.wordpress.com/2026/12/03/who-owns-the-embedding-of-your-mathematics/"
+  },
+  {
+   "feed": "https://phillipspobrien.substack.com/feed",
+   "first_seen": "2026-12-14",
+   "kind": "post",
+   "person": "phillips-obrien",
+   "published": "2026-12-03",
+   "summary": "Or an entirely new hybrid model?",
+   "title": "Is Donald Trump a “Useful Idiot”, an “Agent Of Influence”, or a “Paid Agent”?",
+   "url": "https://phillipspobrien.substack.com/p/is-donald-trump-a-useful-idiot-an"
   },
   {
    "feed": "https://marginalrevolution.com/feed",
@@ -810,7 +957,7 @@
    "kind": "post",
    "person": "terence-tao",
    "published": "2026-12-02",
-   "summary": "“Terence Tao’s Math(s) Essentials“, Brady Haran, Numberphile, November 9, 2026. “Terence Tao on Proof, Beauty, and the Future of Mathematics“, Tyler Cowen, Conversations with Tyler, November 11, 2026. “Math 2.0“, interview with Julien Crockett, Los Angeles Review of Books, November 15, 2026. “Terence Tao on the Mathpocalypse with Janna Levin“, Janna Levin’s Higher Dimensions, November…",
+   "summary": "“Terence Tao’s Math(s) Essentials“, Brady Haran, Numberphile, November 9, 2026. “Terence Tao on Proof, Beauty, and the Future of Mathematics“, Tyler Cowen, Conversations with Tyler, November 11, 2026. “Math 2.0“, interview with Julien Crockett, Los Angeles Review of Books, November 15, 2026. “Terence Tao on the Mathpocalypse with Janna Levin“, Janna Levin’s Higher Dimensions, November … …",
    "title": "Even more of my interviews and talks",
    "url": "https://terrytao.wordpress.com/2026/12/02/even-more-of-my-interviews-and-talks/"
   },
@@ -865,14 +1012,24 @@
    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/henry-oliver-on-ai-and-writing-styles.html"
   },
   {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-03",
-   "kind": "post",
-   "person": "tyler-cowen",
+   "feed": "https://erictopol.substack.com/feed",
+   "first_seen": "2026-12-14",
+   "kind": "podcast",
+   "person": "eric-topol",
    "published": "2026-12-02",
-   "summary": "We could say the utility of accessing information on an interface like Twitter outweighed the costs. However, the costs are going through the attention trenches and seeing productive debate warped or mutated by different incentive structures that are inherent to the attention economy. On net, it is still worth it, but the distraction and distortion…",
-   "title": "AI will help fix some of the problems with the internet",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-will-help-fix-some-of-the-problems-with-the-internet.html"
+   "summary": "A recording from Eric Topol's live video",
+   "title": "Steve Strogatz and What is Happening in Math?",
+   "url": "https://erictopol.substack.com/p/steve-strogatz-and-what-is-happening"
+  },
+  {
+   "feed": "https://anneapplebaum.substack.com/feed",
+   "first_seen": "2026-12-14",
+   "kind": "podcast",
+   "person": "anne-applebaum",
+   "published": "2026-12-02",
+   "summary": "A recording from Anne Applebaum and Scott Galloway's live video",
+   "title": "Anne Applebaum: Democracy’s Year in Review",
+   "url": "https://anneapplebaum.substack.com/p/anne-applebaum-democracys-year-in"
   },
   {
    "feed": "https://www.science.org/blogs/pipeline/feed",
@@ -935,6 +1092,16 @@
    "url": "https://thezvi.wordpress.com/2026/12/01/giving-tuesday-balsa-research-lightcone-commons-and-my-current-outlook/"
   },
   {
+   "feed": "https://phillipspobrien.substack.com/feed",
+   "first_seen": "2026-12-14",
+   "kind": "post",
+   "person": "phillips-obrien",
+   "published": "2026-12-01",
+   "summary": "Rheinmetall’s Share Price Is Down--That Might Be A Good Thing",
+   "title": "What Is The Best Evidence Military Learning Might Be Happening?",
+   "url": "https://phillipspobrien.substack.com/p/what-is-the-best-evidence-military"
+  },
+  {
    "feed": "https://metr.org/feed.xml",
    "first_seen": "2026-12-01",
    "kind": "report",
@@ -945,14 +1112,14 @@
    "url": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/"
   },
   {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-01",
+   "feed": "https://anneapplebaum.substack.com/feed",
+   "first_seen": "2026-12-14",
    "kind": "post",
-   "person": "tyler-cowen",
+   "person": "anne-applebaum",
    "published": "2026-12-01",
-   "summary": "We examine how remote work affects productivity and employment outcomes for firms at different stages of their lifecycle. Using an instrumental variables design based on pre-pandemic occupational remote work suitability, we find the productivity benefits of remote work are higher for startups than established firms. This differential is consistent with two channels: labor market scaling…",
-   "title": "Who Benefits from Remote Work?",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-remote-work.html"
+   "summary": "Plus: Christmas charities!",
+   "title": "Congress can check the Supreme Court",
+   "url": "https://anneapplebaum.substack.com/p/congress-can-check-the-supreme-court"
   },
   {
    "feed": "https://www.science.org/blogs/pipeline/feed",
@@ -1000,7 +1167,7 @@
    "kind": "post",
    "person": "terence-tao",
    "published": "2026-11-30",
-   "summary": "[This is a guest post by Marc Klinger, Charlie Cummings, and Cynthia Keeler. This blog post was initially written in a different file format and converted using AI. — T.] We are excited to announce the launch of our new website Physics and Prompts, a forum for physicists, built by physicists, to discuss the role…",
+   "summary": "[This is a guest post by Marc Klinger, Charlie Cummings, and Cynthia Keeler. This blog post was initially written in a different file format and converted using AI. — T.] We are excited to announce the launch of our new website Physics and Prompts, a forum for physicists, built by physicists, to discuss the role … …",
    "title": "On a Physicist’s Version of Proofs and Prompts",
    "url": "https://terrytao.wordpress.com/2026/11/30/on-a-physicists-version-of-proofs-and-prompts/"
   },
@@ -1035,6 +1202,16 @@
    "url": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/"
   },
   {
+   "feed": "https://erictopol.substack.com/feed",
+   "first_seen": "2026-12-14",
+   "kind": "post",
+   "person": "eric-topol",
+   "published": "2026-11-30",
+   "summary": "Facts, data and analytics about biomedical matters",
+   "title": "Missed Opportunities in Cardiovascular Medicine",
+   "url": "https://erictopol.substack.com/p/missed-opportunities-in-cardiovascular"
+  },
+  {
    "feed": "https://thezvi.wordpress.com/feed/",
    "first_seen": "2026-11-30",
    "kind": "post",
@@ -1043,6 +1220,16 @@
    "summary": "Yes, the world of non-AI things continues, for now, to exist. Thanks to my extensive triage and the shifted attention of most people I follow and talk to, there is less here than usual. In many ways I consider that …",
    "title": "Monthly Roundup #48: November 2026",
    "url": "https://thezvi.wordpress.com/2026/11/29/monthly-roundup-48-november-2026/"
+  },
+  {
+   "feed": "https://phillipspobrien.substack.com/feed",
+   "first_seen": "2026-12-14",
+   "kind": "post",
+   "person": "phillips-obrien",
+   "published": "2026-11-29",
+   "summary": "The Reaction To Ukrainian Sea Attacks: The Kushner Interview, 2 Parts You Might Have Missed",
+   "title": "Weekend Update #213: Do Not Forget The War At Sea",
+   "url": "https://phillipspobrien.substack.com/p/weekend-update-213-do-not-forget"
   },
   {
    "feed": "https://www.noahpinion.blog/feed",
@@ -1105,6 +1292,16 @@
    "url": "https://scottaaronson.blog/?p=10387"
   },
   {
+   "feed": "https://phillipspobrien.substack.com/feed",
+   "first_seen": "2026-12-14",
+   "kind": "post",
+   "person": "phillips-obrien",
+   "published": "2026-11-27",
+   "summary": "Billions and Billions, Some Of Them For Putin",
+   "title": "The Most Corrupt Week In US History?",
+   "url": "https://phillipspobrien.substack.com/p/the-most-corrupt-week-in-us-history"
+  },
+  {
    "feed": "https://thezvi.wordpress.com/feed/",
    "first_seen": "2026-11-26",
    "kind": "post",
@@ -1160,7 +1357,7 @@
    "kind": "post",
    "person": "terence-tao",
    "published": "2026-11-25",
-   "summary": "[This is a guest post by Anurag Sahay, Will Sawin, and Lior Silberman – T.] Last Friday Levent Alpöge announced a Lean certificate containing a proof of the Generalized Riemann hypothesis. Since then there has been a flurry of activity in validating the certificate, and toward extracting a human-understandable proof and simplifying the Lean certificate…",
+   "summary": "[This is a guest post by Anurag Sahay, Will Sawin, and Lior Silberman – T.] Last Friday Levent Alpöge announced a Lean certificate containing a proof of the Generalized Riemann hypothesis. Since then there has been a flurry of activity in validating the certificate, and toward extracting a human-understandable proof and simplifying the Lean certificate … …",
    "title": "G.R.H. Polymath",
    "url": "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/"
   },
@@ -1173,6 +1370,26 @@
    "summary": "I feel like my previous posts (and post titles), and podcasts, and talks, have failed to do full justice to the magnitude of what’s now happening, so I’m trying again. Last night, we had friends and colleagues over for dinner. We were still trying to process OpenAI’s and Anthropic’s proofs of VP ≠ VNP—hot on…",
    "title": "HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT",
    "url": "https://scottaaronson.blog/?p=10379"
+  },
+  {
+   "feed": "https://phillipspobrien.substack.com/feed",
+   "first_seen": "2026-12-14",
+   "kind": "post",
+   "person": "phillips-obrien",
+   "published": "2026-11-25",
+   "summary": "The Ukrainians Seem To Understand This--Finally",
+   "title": "The Trump Administration Is Pulling Out The Stops (For Putin)",
+   "url": "https://phillipspobrien.substack.com/p/the-trump-administration-is-pulling"
+  },
+  {
+   "feed": "https://anneapplebaum.substack.com/feed",
+   "first_seen": "2026-12-14",
+   "kind": "post",
+   "person": "anne-applebaum",
+   "published": "2026-11-25",
+   "summary": "Trump doesn’t care",
+   "title": "What Happens to the Microchips Sold to China?",
+   "url": "https://anneapplebaum.substack.com/p/what-happens-to-the-microchips-sold"
   },
   {
    "feed": "https://www.science.org/blogs/pipeline/feed",
@@ -1215,6 +1432,16 @@
    "url": "https://thezvi.wordpress.com/2026/11/24/jensen-huang-reinstated-as-nvidia-ceo-at-behest-of-president-trump/"
   },
   {
+   "feed": "https://snyder.substack.com/feed",
+   "first_seen": "2026-12-14",
+   "kind": "post",
+   "person": "timothy-snyder",
+   "published": "2026-11-24",
+   "summary": "Putin, Trump, and the Truth",
+   "title": "What is Friendship?",
+   "url": "https://snyder.substack.com/p/what-is-friendship"
+  },
+  {
    "feed": "https://scottaaronson.blog/?feed=rss2",
    "first_seen": "2026-11-25",
    "kind": "post",
@@ -1233,6 +1460,16 @@
    "summary": "Update (December 4, 2026): Anthropic has since published its own pretraining loss over time , along with some information about its training compute. Its loss also seems to have been falling faster in 2026 than in previous years, but this is less pronounced than in OpenAI’s data. Part of the difference may be that OpenAI’s loss was relatively flat before 2026 while Anthropic’s loss kept…",
    "title": "Interpreting a recent acceleration in pretraining loss",
    "url": "https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/"
+  },
+  {
+   "feed": "https://anneapplebaum.substack.com/feed",
+   "first_seen": "2026-12-14",
+   "kind": "post",
+   "person": "anne-applebaum",
+   "published": "2026-11-24",
+   "summary": "How to make voting easier, gerrymandering harder and spending smaller",
+   "title": "Fixing American democracy",
+   "url": "https://anneapplebaum.substack.com/p/fixing-american-democracy"
   },
   {
    "feed": "https://www.cbo.gov/publications/all/rss.xml",
@@ -1260,7 +1497,7 @@
    "kind": "post",
    "person": "terence-tao",
    "published": "2026-11-23",
-   "summary": "[This is a guest post by Matei P. Coiculescu. This blog post was initially written in a different file format and converted using AI. — T.] The Euler equations model the motion of an inviscid fluid: fluid motion in the absence of shear stresses arising from fluid particles “sliding past” each other. In an ideal…",
+   "summary": "[This is a guest post by Matei P. Coiculescu. This blog post was initially written in a different file format and converted using AI. — T.] The Euler equations model the motion of an inviscid fluid: fluid motion in the absence of shear stresses arising from fluid particles “sliding past” each other. In an ideal … …",
    "title": "Finite-Time Singularity Formation for the Three-Dimensional Euler Equations",
    "url": "https://terrytao.wordpress.com/2026/11/23/finite-time-singularity-formation-for-the-three-dimensional-euler-equations/"
   },
@@ -2205,16 +2442,6 @@
    "url": "https://www.alexnowrasteh.com/p/illegal-immigrants-arent-terrorists"
   },
   {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-11-10",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-11-09",
-   "summary": "METR came out with an extensive report on how much AI is accelerating AI R&D at Anthropic, and thus how close we might be to recursive self-improvement (RSI) and how far that might go. This is one of the most …",
-   "title": "AI R&D Is Accelerating Towards Potential RSI in 2027",
-   "url": "https://thezvi.wordpress.com/2026/11/09/ai-rd-is-accelerating-towards-potential-rsi-in-2027/"
-  },
-  {
    "feed": "https://terrytao.wordpress.com/feed/",
    "first_seen": "2026-11-10",
    "kind": "post",
@@ -2965,16 +3192,6 @@
    "url": "https://www.alexnowrasteh.com/p/the-white-houses-estimated-cost-of"
   },
   {
-   "feed": "https://terrytao.wordpress.com/feed/",
-   "first_seen": "2026-10-28",
-   "kind": "post",
-   "person": "terence-tao",
-   "published": "2026-10-28",
-   "summary": "— 1. The Hilbert transform — In this set of notes we begin the theory of singular integral operators – operators which are almost integral operators, except that their kernel just barely fails to be integrable near the diagonal . (This is in contrast to, say, fractional integral operators such as , whose kernels go…",
-   "title": "247A, Notes 3: Singular integral operators",
-   "url": "https://terrytao.wordpress.com/2026/10/27/247a-notes-3-singular-integral-operators/"
-  },
-  {
    "feed": "https://snyder.substack.com/feed",
    "first_seen": "2026-11-17",
    "kind": "post",
@@ -3175,16 +3392,6 @@
    "url": "https://snyder.substack.com/p/with-michael-weiss-on-ukraine-diplomacy"
   },
   {
-   "feed": "https://phillipspobrien.substack.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "podcast",
-   "person": "phillips-obrien",
-   "published": "2026-10-24",
-   "summary": "A recording from Phillips P. OBrien's live video",
-   "title": "Live with Phillips P. OBrien: AMA",
-   "url": "https://phillipspobrien.substack.com/p/live-with-phillips-p-obrien-ama"
-  },
-  {
    "feed": "https://www.science.org/blogs/pipeline/feed",
    "first_seen": "2026-10-24",
    "kind": "post",
@@ -3193,16 +3400,6 @@
    "summary": "This is one of those times - and there are many - when you should evaluate a biopharma news story based on the science and not on the stock market. I’m referring to the clinical trial data that Merck and Moderna released yesterday for their vaccine (intismeran autogene)/Keytruda combination in melanoma patients after surgery. That should probably read “released under duress”, because the data…",
    "title": "The Merck/Moderna Results",
    "url": "https://www.science.org/content/blog-post/merck-moderna-results"
-  },
-  {
-   "feed": "https://phillipspobrien.substack.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "podcast",
-   "person": "phillips-obrien",
-   "published": "2026-10-23",
-   "summary": "A recording from Phillips P. OBrien's live video",
-   "title": "Live with Phillips P. OBrien",
-   "url": "https://phillipspobrien.substack.com/p/live-with-phillips-p-obrien-3df"
   },
   {
    "feed": "https://anneapplebaum.substack.com/feed",
@@ -3243,16 +3440,6 @@
    "summary": "What I learned from touring Intel’s most advanced fab and talking to its leadership.",
    "title": "What will computer chips look like in 2045?",
    "url": "https://www.dwarkesh.com/p/intel-tour"
-  },
-  {
-   "feed": "https://phillipspobrien.substack.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "phillips-obrien",
-   "published": "2026-10-22",
-   "summary": "The Week The US Told The Gulf States The Truth; How The US Should Pull Out Of The Middle East",
-   "title": "Midweek Update#32: US and Israeli Bombing Threats Are So Political They Should Have Campaign Announcements",
-   "url": "https://phillipspobrien.substack.com/p/midweek-update32-us-and-israeli-bombing"
   },
   {
    "feed": "https://metr.org/feed.xml",
@@ -3303,16 +3490,6 @@
    "summary": "And what Ukraine is giving to us",
    "title": "Trump’s Big Lie about Ukraine",
    "url": "https://snyder.substack.com/p/trumps-big-lie-about-ukraine"
-  },
-  {
-   "feed": "https://phillipspobrien.substack.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "phillips-obrien",
-   "published": "2026-10-20",
-   "summary": "Some Home Truths To Understand Where We Have Been And Where We Might Be Going",
-   "title": "Time For A Reality Check",
-   "url": "https://phillipspobrien.substack.com/p/time-for-a-reality-check"
   },
   {
    "feed": "https://metr.org/feed.xml",
@@ -3375,36 +3552,6 @@
    "url": "https://jack-clark.net/2026/10/19/import-ai-477-in-which-i-tell-the-imf-the-singularity-has-begun/"
   },
   {
-   "feed": "https://snyder.substack.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "timothy-snyder",
-   "published": "2026-10-18",
-   "summary": "The voices of Ukrainians",
-   "title": "Rape as a weapon of war",
-   "url": "https://snyder.substack.com/p/rape-as-a-weapon-of-war"
-  },
-  {
-   "feed": "https://phillipspobrien.substack.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "phillips-obrien",
-   "published": "2026-10-18",
-   "summary": "Ukraine Seems To Get It This Time; Ukraine Keeps Steadily Progressing In The Land War",
-   "title": "Weekend Update #207: The US-Russia Alliance Is Signed--In Ukrainian Blood",
-   "url": "https://phillipspobrien.substack.com/p/weekend-update-207-the-us-russia"
-  },
-  {
-   "feed": "https://phillipspobrien.substack.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "phillips-obrien",
-   "published": "2026-10-17",
-   "summary": "Stop Saying He Is Pivoting",
-   "title": "Trump Protects Putin From Graham-Blumenthal",
-   "url": "https://phillipspobrien.substack.com/p/trump-protects-putin-from-graham"
-  },
-  {
    "feed": "https://www.quantamagazine.org/computer-science/feed/",
    "first_seen": "2026-10-24",
    "kind": "post",
@@ -3423,16 +3570,6 @@
    "summary": "Z.ai’s GLM-5.3 is the top open-weight model on Epoch’s Cyber ECI, scoring where the closed-weight frontier stood 6–7 months earlier.",
    "title": "Open-weight models trail closed models in cyber capabilities by 6–7 months",
    "url": "https://epoch.ai/data-insights/open-closed-cyber-eci-gap"
-  },
-  {
-   "feed": "https://phillipspobrien.substack.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "phillips-obrien",
-   "published": "2026-10-15",
-   "summary": "The Spacelink/Spaceshield Sabotage of Ukraine: A Primer; A Warning to Europe and the World.",
-   "title": "Midweek Update #31: Paying The Price For Trusting The USA",
-   "url": "https://phillipspobrien.substack.com/p/midweek-update-31-paying-the-price"
   },
   {
    "feed": "https://www.science.org/blogs/pipeline/feed",
@@ -3555,26 +3692,6 @@
    "url": "https://scottaaronson.blog/?p=10201"
   },
   {
-   "feed": "https://phillipspobrien.substack.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "phillips-obrien",
-   "published": "2026-10-13",
-   "summary": "It Is A Brand New World",
-   "title": "Targeting Data Centers As An Effective Tool Of War",
-   "url": "https://phillipspobrien.substack.com/p/targeting-data-centers-as-an-effective"
-  },
-  {
-   "feed": "https://www.science.org/blogs/pipeline/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "derek-lowe",
-   "published": "2026-10-12",
-   "summary": "Now that I’m back here in the ol’ blogging salt mine, I need to catch up with this year’s Nobel Prize in Chemistry. I generally do this on the morning of the award, but that wasn’t possible this year. It’s a very interesting topic, though, and I certainly don’t want to pass it up. As usual, the basic explanation from the Nobel committee is here, and the more advanced one is here, and as usual…",
-   "title": "The 2026 Nobel Prize in Chemistry: Chirality Abounds",
-   "url": "https://www.science.org/content/blog-post/2026-nobel-prize-chemistry-chirality-abounds"
-  },
-  {
    "feed": "https://www.quantamagazine.org/computer-science/feed/",
    "first_seen": "2026-10-24",
    "kind": "post",
@@ -3605,16 +3722,6 @@
    "url": "https://jack-clark.net/2026/10/12/import-ai-476-creativity-and-rsi-worse-than-china-open-weight-models-ai-goes-to-space/"
   },
   {
-   "feed": "https://phillipspobrien.substack.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "phillips-obrien",
-   "published": "2026-10-11",
-   "summary": "Russian Strikes Against Civilians; Do Ukraine And Europe Understand What They Must Do?",
-   "title": "Weekend Update #206: Trump Is Free To Be What He Has Always Been",
-   "url": "https://phillipspobrien.substack.com/p/weekend-update-206-trump-is-free"
-  },
-  {
    "feed": "https://erictopol.substack.com/feed",
    "first_seen": "2026-10-24",
    "kind": "post",
@@ -3625,16 +3732,6 @@
    "url": "https://erictopol.substack.com/p/a-tale-of-two-t-cells"
   },
   {
-   "feed": "https://phillipspobrien.substack.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "phillips-obrien",
-   "published": "2026-10-10",
-   "summary": "What Really Matters From The Last Few Hours",
-   "title": "This Is About Much More Than Just Diesel",
-   "url": "https://phillipspobrien.substack.com/p/this-is-about-much-more-than-just"
-  },
-  {
    "feed": "https://www.alexnowrasteh.com/feed",
    "first_seen": "2026-10-24",
    "kind": "post",
@@ -3643,16 +3740,6 @@
    "summary": "The administration wants fewer immigrants, illegal but mostly legal.",
    "title": "President Trump Cut Legal Immigrant Entries 2.7 Times More Than Illegal Entries",
    "url": "https://www.alexnowrasteh.com/p/president-trump-cut-legal-immigrant"
-  },
-  {
-   "feed": "https://phillipspobrien.substack.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "phillips-obrien",
-   "published": "2026-10-09",
-   "summary": "And The US Cannot Admit It",
-   "title": "This Is What The End Of An “Age” Looks Like",
-   "url": "https://phillipspobrien.substack.com/p/this-is-what-the-end-of-an-age-looks"
   },
   {
    "feed": "https://www.cbo.gov/publications/all/rss.xml",
@@ -4103,16 +4190,6 @@
    "summary": "What can we actually do to protect our brains as we age, and how much of cognitive decline may be preventable or even reversible?In this episode of Longevity Science, I sit down with neuroscientist and physician Dr. Tommy Wood, author of The Stimulated Mind, for a wide-ranging conversation about the science of brain health, cognitive resilience, and dementia risk. Tommy introduces his “3S”…",
    "title": "Building a Resilient Brain with Dr. Tommy Wood",
    "url": "https://podcasters.spotify.com/pod/show/matt-kaeberlein/episodes/Building-a-Resilient-Brain-with-Dr--Tommy-Wood-e3p159c"
-  },
-  {
-   "feed": "https://epoch.ai/atom.xml",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "epoch-ai",
-   "published": "2026-09-18",
-   "summary": "Acknowledgments of AI use in arXiv math preprints rose from 4% in April 2026 to 25% in August, with 6% crediting AI with a substantial research contribution.",
-   "title": "In August, 25% of math preprints acknowledged AI use, up from 4% in April",
-   "url": "https://epoch.ai/data-insights/math-preprints-disclosed-ai-use"
   },
   {
    "feed": "https://www.dwarkesh.com/feed",
