@@ -15,6 +15,36 @@
  },
  "items": [
   {
+   "feed": "https://www.alexnowrasteh.com/feed",
+   "first_seen": "2026-12-16",
+   "kind": "post",
+   "person": "alex-nowrasteh",
+   "published": "2026-12-16",
+   "summary": "The Manhattan Institute (MI) published a report this month titled “A Better Way to Measure Immigrant Crime Rates.” The report is a response to Cato’s reports on immigrant incarceration rates. MI confirms Cato’s results that immigrants are much less likely to be incarcerated than the US-born.",
+   "title": "Manhattan Institute’s “Better Way to Measure Immigrant Crime” Is Worse",
+   "url": "https://www.alexnowrasteh.com/p/manhattan-institutes-better-way-to"
+  },
+  {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2026-12-16",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-12-16",
+   "summary": "Dario Amodei and his co-founders are having a moment in the spotlight. Dario Amodei is now the TIME Person of the Year and got to sit down for an extended interview with 60 Minutes. This was a platform from which …",
+   "title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
+   "url": "https://thezvi.wordpress.com/2026/12/16/dario-amodei-downplays-misalignment-and-existential-ai-risks/"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-16",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-16",
+   "summary": "The authors are David A. Vise and Mark Malseed, and the subtitle is Turmoil and Triumph on the Road to Superintelligence. This is a very good book. Like the Kevin Roose volume, it is a serious history, not just something packaged to take advantage of the growing interest in AI. Excerpt: Itt was a bitter…",
+   "title": "*Google on the Brink*",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/google-on-the-brink.html"
+  },
+  {
    "feed": "https://www.science.org/blogs/pipeline/feed",
    "first_seen": "2026-12-16",
    "kind": "post",
@@ -113,6 +143,16 @@
    "summary": "Basically not. Here is GPT, you can try the same prompt on Claude. Worth doing, no? There should be much higher returns in the economics profession for doing this work, as it is obviously an issue of importance today.",
    "title": "Is there a serious cost-benefit study of recent sports gambling?",
    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/is-there-a-serious-cost-benefit-study-of-recent-sports-gambling.html"
+  },
+  {
+   "feed": "https://export.arxiv.org/api/query?search_query=au:Aaronson_Scott&sortBy=submittedDate&sortOrder=descending&max_results=10",
+   "first_seen": "2026-12-16",
+   "kind": "paper",
+   "person": "scott-aaronson",
+   "published": "2026-12-15",
+   "summary": "We classically simulate recent out-of-time-order correlator (OTOC) experiments from Google, IBM and Algorithmiq, and BlueQubit, each reported to lie beyond the practical reach of known classical algorithms. Our approach, which we call the reduced quantum register (RQR) method, reduces the cost of simulating an $N$-qubit system to that of a smaller $N_q$-qubit register through pruning and…",
+   "title": "Classical simulation of quantum scrambling experiments",
+   "url": "https://arxiv.org/abs/2612.25068v1"
   },
   {
    "feed": "https://www.science.org/blogs/pipeline/feed",
@@ -1015,16 +1055,6 @@
    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-580.html"
   },
   {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-04",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-03",
-   "summary": "Naomi Couriel, Buenos Aires, to become leading Spanish-language explainer of AI on YouTube. Vartan Shadarevian, Princeton economics, AI agents. Guntur Iqbal, Jakarta, writings on government and progress in Indonesia. Zubin Jain, Singapore, new magazine about Singapore. Aarav Chouhan, 17, North Carolina, general career support. Victoria Ren, DC, Abundance and Progress. Viktoriia Portnaia, Kyiv…",
-   "title": "Emergent Ventures, 61st cohort",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/emergent-ventures-61st-cohort.html"
-  },
-  {
    "feed": "https://epoch.ai/atom.xml",
    "first_seen": "2026-12-04",
    "kind": "post",
@@ -1573,6 +1603,16 @@
    "summary": "How to make voting easier, gerrymandering harder and spending smaller",
    "title": "Fixing American democracy",
    "url": "https://anneapplebaum.substack.com/p/fixing-american-democracy"
+  },
+  {
+   "feed": "https://www.jessicariedl.blog/feed",
+   "first_seen": "2026-12-16",
+   "kind": "post",
+   "person": "jessica-riedl",
+   "published": "2026-11-23",
+   "summary": "Military must become more efficient with limited budgets",
+   "title": "In a Dangerous World, Defense Spending Will Be Squeezed",
+   "url": "https://www.jessicariedl.blog/p/in-a-dangerous-world-defense-spending"
   },
   {
    "feed": "https://www.cbo.gov/publications/all/rss.xml",
@@ -2373,16 +2413,6 @@
    "summary": "Congress must end racial and demographic profiling, restoring Americans’ equal rights.",
    "title": "Videos of 1.5 Years of ICE’s Racial and Demographic Profiling of Americans",
    "url": "https://www.alexnowrasteh.com/p/videos-of-15-years-of-ices-racial"
-  },
-  {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-11-12",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-11-11",
-   "summary": "It’s that time again: Introducing the world’s most powerful model, Claude Mythos 5.2. At this point I’ve done a lot of these system cards. Thus I focus on what is new. There will be a lot of things to say …",
-   "title": "Fable and Mythos 5.2: The System Card",
-   "url": "https://thezvi.wordpress.com/2026/11/11/fable-and-mythos-5-2-the-system-card/"
   },
   {
    "feed": "https://snyder.substack.com/feed",
