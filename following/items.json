@@ -1,6 +1,119 @@
 {
- "failing": {},
+ "failing": {
+  "https://anneapplebaum.substack.com/feed": {
+   "since": "2026-12-16"
+  },
+  "https://erictopol.substack.com/feed": {
+   "since": "2026-12-16"
+  },
+  "https://phillipspobrien.substack.com/feed": {
+   "since": "2026-12-16"
+  },
+  "https://snyder.substack.com/feed": {
+   "since": "2026-12-16"
+  }
+ },
  "items": [
+  {
+   "feed": "https://www.science.org/blogs/pipeline/feed",
+   "first_seen": "2026-12-16",
+   "kind": "post",
+   "person": "derek-lowe",
+   "published": "2026-12-15",
+   "summary": "We have a couple of angles on the general problem of faked data to talk about. First off is when an AI system fakes it for you but doesn’t tell you. That’s what Aaron Ring of the Fred Hutch Cancer Center says happened to him. He was using OpenAI’s GPT-6.3 Astra (the latest iteration) and found that the software got caught up in an unexpected conflict between its biosafety rules and its…",
+   "title": "Data Fakery From Two Different Angles",
+   "url": "https://www.science.org/content/blog-post/data-fakery-two-different-angles"
+  },
+  {
+   "feed": "https://www.noahpinion.blog/feed",
+   "first_seen": "2026-12-16",
+   "kind": "post",
+   "person": "noah-smith",
+   "published": "2026-12-15",
+   "summary": "A short but definitive guide.",
+   "title": "How to Take Care of Rabbits",
+   "url": "https://www.noahpinion.blog/p/how-to-take-care-of-rabbits"
+  },
+  {
+   "feed": "https://www.cbo.gov/publications/all/rss.xml",
+   "first_seen": "2026-12-16",
+   "kind": "report",
+   "person": "cbo",
+   "published": "2026-12-15",
+   "summary": "As Passed by the House of Representatives on December 14, 2026",
+   "title": "Health Care Extenders and Improvement Act",
+   "url": "https://www.cbo.gov/publication/63031"
+  },
+  {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2026-12-16",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-12-15",
+   "summary": "To the extent that OpenAI was ever gone, OpenAI is back. Astra 6.3 is an excellent model. It is highly intelligent. People very much enjoy talking to it. They like its writing. Its math and science abilities are outstanding. It …",
+   "title": "Almost Everybody Likes Astra 6.3",
+   "url": "https://thezvi.wordpress.com/2026/12/15/almost-everybody-likes-astra-6-3/"
+  },
+  {
+   "feed": "https://terrytao.wordpress.com/feed/",
+   "first_seen": "2026-12-16",
+   "kind": "post",
+   "person": "terence-tao",
+   "published": "2026-12-15",
+   "summary": "I’ve uploaded to the arXiv my paper “A motivated explanation of the negative solution to the invariant subspace problem“. This (somewhat experimental) paper builds upon my recent reading of the AI-generated negative solution to the invariant subspace problem, which I recorded here. The initial AI-generated paper is only five pages long, but very densely written…",
+   "title": "A motivated explanation of the negative solution to the invariant subspace problem",
+   "url": "https://terrytao.wordpress.com/2026/12/15/a-motivated-explanation-of-the-negative-solution-to-the-invariant-subspace-problem/"
+  },
+  {
+   "feed": "https://scottaaronson.blog/?feed=rss2",
+   "first_seen": "2026-12-16",
+   "kind": "post",
+   "person": "scott-aaronson",
+   "published": "2026-12-15",
+   "summary": "After a brief interlude, we now return to your regularly scheduled Cryptocalypse programming. As you might have seen, last week Anthropic, presumably at the urging of the NSA, banned the public and researchers from “using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security…",
+   "title": "Statement from Cryptographers",
+   "url": "https://scottaaronson.blog/?p=10494"
+  },
+  {
+   "feed": "https://metr.org/feed.xml",
+   "first_seen": "2026-12-16",
+   "kind": "report",
+   "person": "metr",
+   "published": "2026-12-15",
+   "summary": "Summary Understanding how well AI agents can conceal their actions, and how well AI monitors can detect them, is a key question in assessing risks posed by frontier AI development. One way to study this, as in earlier AI Control evaluations , is to give an agent a main task and a side task, while telling a monitor only the main task and asking it to detect any off task actions ( Section 2.1 ). We…",
+   "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+   "url": "https://metr.org/blog/2026-12-15-monitorability/"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-16",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-15",
+   "summary": "1. AI agent gets an online college degree (NYT). 2. Indonesia uh oh. 3. “The charter cities moment is here.” 4. “Mental health crises reduce employment by 13 percent and earnings by 22 percent over the following four years, with little recovery thereafter.” (Sweden) 5. Non-fiction recommended on MR over the years. 6. Is insurance…",
+   "title": "Tuesday assorted links",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-599.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-16",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-15",
+   "summary": "My prediction for 2027: AI will discover an important new treatment, probably for cancer. The treatment won’t be a new drug but a new use for an old drug or combination of drugs. When thinking about AI and new treatments, most people think about an AI-designed new molecule. That won’t happen in 2027. Even some…",
+   "title": "My 2027 AI Prediction: Old Drugs, New Breakthrough Treatments",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/my-2027-ai-prediction-old-drugs-new-breakthrough-treatments.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-16",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-15",
+   "summary": "Basically not. Here is GPT, you can try the same prompt on Claude. Worth doing, no? There should be much higher returns in the economics profession for doing this work, as it is obviously an issue of importance today.",
+   "title": "Is there a serious cost-benefit study of recent sports gambling?",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/is-there-a-serious-cost-benefit-study-of-recent-sports-gambling.html"
+  },
   {
    "feed": "https://www.science.org/blogs/pipeline/feed",
    "first_seen": "2026-12-14",
@@ -63,6 +176,26 @@
   },
   {
    "feed": "https://epoch.ai/atom.xml",
+   "first_seen": "2026-12-16",
+   "kind": "post",
+   "person": "epoch-ai",
+   "published": "2026-12-14",
+   "summary": "An AI capability index built on lower-quality benchmark data scores today's best model at 168 instead of 172, a gap of about three months of frontier progress.",
+   "title": "Faulty benchmarking could understate frontier AI progress",
+   "url": "https://epoch.ai/data-insights/naive-eci-frontier"
+  },
+  {
+   "feed": "https://epoch.ai/atom.xml",
+   "first_seen": "2026-12-16",
+   "kind": "post",
+   "person": "epoch-ai",
+   "published": "2026-12-14",
+   "summary": "An analysis of customs records shows that smuggled AI chip imports into China fell from 9% of world compute supply in early 2025 to below 2% in 2026.",
+   "title": "Chips smuggled to China are a shrinking share of global compute after peaking in early 2025",
+   "url": "https://epoch.ai/data-insights/china-chip-smuggling-shrinking-share"
+  },
+  {
+   "feed": "https://epoch.ai/atom.xml",
    "first_seen": "2026-12-14",
    "kind": "post",
    "person": "epoch-ai",
@@ -97,7 +230,7 @@
    "kind": "post",
    "person": "terence-tao",
    "published": "2026-12-13",
-   "summary": "Elena Bunina and Alexei Miasnikov, “Viewpoint of Optimistic Mathematicians“ Frank Calegari, “The future of math“ “AI-generated proof commentaries“, curated by Sylvia Serfaty Some of my own interviews: “Six Math Essentials: An Evening with Fields Medalist Terence Tao“, The Linda Hall: Science Library & Arboretum, Kansas City, December 3, 2026. “Reading the negative answer to the … …",
+   "summary": "Elena Bunina and Alexei Miasnikov, “Viewpoint of Optimistic Mathematicians“ Frank Calegari, “The future of math“ “AI-generated proof commentaries“, curated by Sylvia Serfaty Some of my own interviews: “Six Math Essentials: An Evening with Fields Medalist Terence Tao“, The Linda Hall: Science Library & Arboretum, Kansas City, December 3, 2026. “Reading the negative answer to the…",
    "title": "More posts, repositories, interviews",
    "url": "https://terrytao.wordpress.com/2026/12/13/more-posts-repositories/"
   },
@@ -407,7 +540,7 @@
    "kind": "post",
    "person": "terence-tao",
    "published": "2026-12-09",
-   "summary": "[This is a guest post by Raghu Meka. -T.] This is to bring attention to a new publication venue anonymath.ai. Whether you uncover a result yourself or an AI solves a problem incidentally en route to another goal, you may want to disseminate the discovery without putting your name on 100% AI-generated work. Submitting to … …",
+   "summary": "[This is a guest post by Raghu Meka. -T.] This is to bring attention to a new publication venue anonymath.ai. Whether you uncover a result yourself or an AI solves a problem incidentally en route to another goal, you may want to disseminate the discovery without putting your name on 100% AI-generated work. Submitting to…",
    "title": "Anonymath.ai",
    "url": "https://terrytao.wordpress.com/2026/12/08/anonymath-ai/"
   },
@@ -677,7 +810,7 @@
    "kind": "post",
    "person": "terence-tao",
    "published": "2026-12-05",
-   "summary": "Hiring this year: advice and changes from committees, curated by Proofs and Prompts Coalition Letter: Restore the Office of Technology Assessment A Statement on Hiring in Theoretical Computer Science (a petition inspired by this report on AI and TCS) AHM Recommendations on Hiring, Tenure, and Promotion David Bessis, “Beyond the theorem economy” (see also this … …",
+   "summary": "Hiring this year: advice and changes from committees, curated by Proofs and Prompts Coalition Letter: Restore the Office of Technology Assessment A Statement on Hiring in Theoretical Computer Science (a petition inspired by this report on AI and TCS) AHM Recommendations on Hiring, Tenure, and Promotion David Bessis, “Beyond the theorem economy” (see also this…",
    "title": "More posts, letters, talks, petitions, resources",
    "url": "https://terrytao.wordpress.com/2026/12/05/more-posts-letters-talks-petitions-resources/"
   },
@@ -787,7 +920,7 @@
    "kind": "post",
    "person": "terence-tao",
    "published": "2026-12-04",
-   "summary": "As part of its competition series, the SAIR foundation is launching a new online mathematics challenge, opening for registration on December 10, and co-organized and funded by Susquehanna and supported by Hugging Face. (I serve as chair of the board at SAIR.) Season 1 of the challenge officially begins on January 10, and we hope … …",
+   "summary": "As part of its competition series, the SAIR foundation is launching a new online mathematics challenge, opening for registration on December 10, and co-organized and funded by Susquehanna and supported by Hugging Face. (I serve as chair of the board at SAIR.) Season 1 of the challenge officially begins on January 10, and we hope…",
    "title": "New SAIR competition: the Understanding challenge",
    "url": "https://terrytao.wordpress.com/2026/12/04/new-sair-competition-the-understanding-challenge/"
   },
@@ -857,7 +990,7 @@
    "kind": "post",
    "person": "terence-tao",
    "published": "2026-12-03",
-   "summary": "[This is a guest post by Paul-Olivier Dehaye (PersonalData.IO, Data.Foundation and Hestia.ai). This blog post was initially written in a different file format and converted using AI. Author AI disclosure: drafted with Claude (Anthropic) from my notes; revised and checked by me. The embeddings of that conversation now sit with Anthropic, and I will be … …",
+   "summary": "[This is a guest post by Paul-Olivier Dehaye (PersonalData.IO, Data.Foundation and Hestia.ai). This blog post was initially written in a different file format and converted using AI. Author AI disclosure: drafted with Claude (Anthropic) from my notes; revised and checked by me. The embeddings of that conversation now sit with Anthropic, and I will be…",
    "title": "Who owns the embedding of your mathematics?",
    "url": "https://terrytao.wordpress.com/2026/12/03/who-owns-the-embedding-of-your-mathematics/"
   },
@@ -957,7 +1090,7 @@
    "kind": "post",
    "person": "terence-tao",
    "published": "2026-12-02",
-   "summary": "“Terence Tao’s Math(s) Essentials“, Brady Haran, Numberphile, November 9, 2026. “Terence Tao on Proof, Beauty, and the Future of Mathematics“, Tyler Cowen, Conversations with Tyler, November 11, 2026. “Math 2.0“, interview with Julien Crockett, Los Angeles Review of Books, November 15, 2026. “Terence Tao on the Mathpocalypse with Janna Levin“, Janna Levin’s Higher Dimensions, November … …",
+   "summary": "“Terence Tao’s Math(s) Essentials“, Brady Haran, Numberphile, November 9, 2026. “Terence Tao on Proof, Beauty, and the Future of Mathematics“, Tyler Cowen, Conversations with Tyler, November 11, 2026. “Math 2.0“, interview with Julien Crockett, Los Angeles Review of Books, November 15, 2026. “Terence Tao on the Mathpocalypse with Janna Levin“, Janna Levin’s Higher Dimensions, November…",
    "title": "Even more of my interviews and talks",
    "url": "https://terrytao.wordpress.com/2026/12/02/even-more-of-my-interviews-and-talks/"
   },
@@ -980,36 +1113,6 @@
    "summary": "You see what I did with that title? It’s a “quasi” cryptocalypse both because Anthropic’s new quantum algorithm for low-rank module LWE runs in quasipolynomial time, and also because the huge constants as well as the need for a quantum computer make the cryptographic attack not immediately exploitable! Har har! I’m liking the podcast format…",
    "title": "Two podcasts about the quasi-cryptocalypse!",
    "url": "https://scottaaronson.blog/?p=10425"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-03",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-02",
-   "summary": "1. Tracker of AI-enabled science? 2. “I’m confused by people who think that: 1) An aligned AI will be powerful enough to take all jobs; and 2) We can’t use the AI to figure out how to have meaning Why can’t we just ask the AI what changes to make?” 3. Tribute to Roger Noll.…",
-   "title": "Wednesday assorted links",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-582.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-03",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-02",
-   "summary": "In an important new paper, Andrés Irarrázaval, who is on the job market from LSE, shows that income inequality has fallen much more than we think when measured in a realistic manner: This paper reveals a global Great Levelling, hidden by standard top income shares. The average top 1% share of national income was 18%…",
-   "title": "The Great Levelling",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-great-levelling.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-03",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-02",
-   "summary": "I have a more “jagged” view of this situation. Rather than “AI is clearly able to beat a human being in a blinded test of writing ability” I would say that a particular sub-set of modern writing is being taken over by AI submissions, or, perhaps, a sub-set of the literati who do the judging.…",
-   "title": "Henry Oliver on AI and writing styles",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/henry-oliver-on-ai-and-writing-styles.html"
   },
   {
    "feed": "https://erictopol.substack.com/feed",
@@ -1167,7 +1270,7 @@
    "kind": "post",
    "person": "terence-tao",
    "published": "2026-11-30",
-   "summary": "[This is a guest post by Marc Klinger, Charlie Cummings, and Cynthia Keeler. This blog post was initially written in a different file format and converted using AI. — T.] We are excited to announce the launch of our new website Physics and Prompts, a forum for physicists, built by physicists, to discuss the role … …",
+   "summary": "[This is a guest post by Marc Klinger, Charlie Cummings, and Cynthia Keeler. This blog post was initially written in a different file format and converted using AI. — T.] We are excited to announce the launch of our new website Physics and Prompts, a forum for physicists, built by physicists, to discuss the role…",
    "title": "On a Physicist’s Version of Proofs and Prompts",
    "url": "https://terrytao.wordpress.com/2026/11/30/on-a-physicists-version-of-proofs-and-prompts/"
   },
@@ -1357,7 +1460,7 @@
    "kind": "post",
    "person": "terence-tao",
    "published": "2026-11-25",
-   "summary": "[This is a guest post by Anurag Sahay, Will Sawin, and Lior Silberman – T.] Last Friday Levent Alpöge announced a Lean certificate containing a proof of the Generalized Riemann hypothesis. Since then there has been a flurry of activity in validating the certificate, and toward extracting a human-understandable proof and simplifying the Lean certificate … …",
+   "summary": "[This is a guest post by Anurag Sahay, Will Sawin, and Lior Silberman – T.] Last Friday Levent Alpöge announced a Lean certificate containing a proof of the Generalized Riemann hypothesis. Since then there has been a flurry of activity in validating the certificate, and toward extracting a human-understandable proof and simplifying the Lean certificate…",
    "title": "G.R.H. Polymath",
    "url": "https://terrytao.wordpress.com/2026/11/24/g-r-h-polymath/"
   },
@@ -1497,7 +1600,7 @@
    "kind": "post",
    "person": "terence-tao",
    "published": "2026-11-23",
-   "summary": "[This is a guest post by Matei P. Coiculescu. This blog post was initially written in a different file format and converted using AI. — T.] The Euler equations model the motion of an inviscid fluid: fluid motion in the absence of shear stresses arising from fluid particles “sliding past” each other. In an ideal … …",
+   "summary": "[This is a guest post by Matei P. Coiculescu. This blog post was initially written in a different file format and converted using AI. — T.] The Euler equations model the motion of an inviscid fluid: fluid motion in the absence of shear stresses arising from fluid particles “sliding past” each other. In an ideal…",
    "title": "Finite-Time Singularity Formation for the Three-Dimensional Euler Equations",
    "url": "https://terrytao.wordpress.com/2026/11/23/finite-time-singularity-formation-for-the-three-dimensional-euler-equations/"
   },
@@ -2322,16 +2425,6 @@
    "url": "https://www.alexnowrasteh.com/p/us-immigrant-share-ranked-in-the"
   },
   {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-11-10",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-11-10",
-   "summary": "Well, sure, it sounds bad when you put it like that. It is indeed quite bad. National security has been compromised. He must resign. Nvidia underperformed the Nasdaq roughly 7% on the news. Matt Levine has his usual ‘but is …",
-   "title": "Nvidia CEO Jensen Huang Had an Affair With a Chinese Spy",
-   "url": "https://thezvi.wordpress.com/2026/11/10/nvidia-ceo-jensen-huang-had-an-affair-with-a-chinese-spy/"
-  },
-  {
    "feed": "https://terrytao.wordpress.com/feed/",
    "first_seen": "2026-11-11",
    "kind": "post",
@@ -3112,16 +3205,6 @@
    "url": "https://terrytao.wordpress.com/2026/10/29/ai-mathematics-education-and-a-public-goods-problem/"
   },
   {
-   "feed": "https://terrytao.wordpress.com/feed/",
-   "first_seen": "2026-10-29",
-   "kind": "post",
-   "person": "terence-tao",
-   "published": "2026-10-29",
-   "summary": "Daniel Carter, Kevin O’Bryant, and I have uploaded to the arXiv our paper On the diameter and distribution of Sidon sets. This is a paper stemming from an interaction on my blog last year, regarding the use of AlphaEvolve to improve the then state of the art on the size of Sidon sets. We obtained…",
-   "title": "On the diameter and distribution of Sidon sets",
-   "url": "https://terrytao.wordpress.com/2026/10/28/on-the-diameter-and-distribution-of-sidon-sets/"
-  },
-  {
    "feed": "https://phillipspobrien.substack.com/feed",
    "first_seen": "2026-11-17",
    "kind": "post",
@@ -3422,16 +3505,6 @@
    "url": "https://www.science.org/content/blog-post/elevenostat-don-t-believe-label"
   },
   {
-   "feed": "https://www.noahpinion.blog/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "noah-smith",
-   "published": "2026-10-22",
-   "summary": "Immigration, the welfare state, and Keynesian economics are all showing signs of strain.",
-   "title": "France and the limits of liberalism",
-   "url": "https://www.noahpinion.blog/p/france-and-the-limits-of-liberalism"
-  },
-  {
    "feed": "https://www.dwarkesh.com/feed",
    "first_seen": "2026-10-24",
    "kind": "podcast",
@@ -3672,16 +3745,6 @@
    "url": "https://anneapplebaum.substack.com/p/russia-russia-russia"
   },
   {
-   "feed": "https://www.science.org/blogs/pipeline/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "derek-lowe",
-   "published": "2026-10-13",
-   "summary": "This paper caught my eye, but it’s in one of those categories that tends to do so. There are a number of things about chemical reactions that most of us chemists tend to sort of slide past, but which are (in theory) subject to manipulation, and this sort of thing could turn out to be very useful. Electric fields and electric field gradients are one of those, and over the years there have been…",
-   "title": "Accelerated Reactions in an Electric Field",
-   "url": "https://www.science.org/content/blog-post/accelerated-reactions-electric-field"
-  },
-  {
    "feed": "https://scottaaronson.blog/?feed=rss2",
    "first_seen": "2026-10-24",
    "kind": "post",
@@ -3740,16 +3803,6 @@
    "summary": "The administration wants fewer immigrants, illegal but mostly legal.",
    "title": "President Trump Cut Legal Immigrant Entries 2.7 Times More Than Illegal Entries",
    "url": "https://www.alexnowrasteh.com/p/president-trump-cut-legal-immigrant"
-  },
-  {
-   "feed": "https://www.cbo.gov/publications/all/rss.xml",
-   "first_seen": "2026-10-24",
-   "kind": "report",
-   "person": "cbo",
-   "published": "2026-10-08",
-   "summary": "CBO analyzed the budgetary outcomes under two alternative scenarios in which interest rates are higher than those underlying CBO's February 2026 baseline.",
-   "title": "Projections of Deficits and Debt Under Two Scenarios With Higher Interest Rates",
-   "url": "https://www.cbo.gov/publication/62809"
   },
   {
    "feed": "https://epoch.ai/atom.xml",
@@ -4102,16 +4155,6 @@
    "url": "https://anneapplebaum.substack.com/p/canadas-counter-revolution"
   },
   {
-   "feed": "https://epoch.ai/atom.xml",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "epoch-ai",
-   "published": "2026-09-23",
-   "summary": "AI model scores on Epoch AI's IKEA furniture assembly benchmark jumped from 28% to 80% in 10 months, with open-weight models trailing closed-weight models by about 7 months. Epoch AI's test of visual and spatial reasoning across 60 photos from three furniture builds.",
-   "title": "AI has improved significantly at reasoning about IKEA furniture assembly",
-   "url": "https://epoch.ai/publications/furniture-assembly"
-  },
-  {
    "feed": "https://metr.org/feed.xml",
    "first_seen": "2026-10-24",
    "kind": "report",
@@ -4120,16 +4163,6 @@
    "summary": "Note on independence: This evaluation was conducted under an unpaid agreement for AI R&D assessment. 1 We drafted the initial summary, and then Anthropic had the opportunity to review and edit the text. We signed off on this final text from the Claude Opus 5.5 system card . Our preliminary evaluation focused on how Claude Opus 5.5 might impact AI R&D, mainly based on its capabilities on…",
    "title": "Summary of METR's predeployment evaluation of Claude Opus 5.5",
    "url": "https://metr.org/blog/2026-09-22-claude-opus-5-5/"
-  },
-  {
-   "feed": "https://epoch.ai/atom.xml",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "epoch-ai",
-   "published": "2026-09-22",
-   "summary": "Epoch AI measures how fast the cost of a given level of AI performance is falling across five benchmarks covering math, science and games of skill: about 47% per quarter, or 13x per year, since 2023, faster than electricity, compute, batteries or DNA sequencing ever fell.",
-   "title": "The plunging price of thought",
-   "url": "https://epoch.ai/publications/the-plunging-price-of-thought"
   },
   {
    "feed": "https://jack-clark.net/feed/",
@@ -4382,16 +4415,6 @@
    "url": "https://www.dwarkesh.com/p/ajeya-cotra"
   },
   {
-   "feed": "https://scottaaronson.blog/?feed=rss2",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "scott-aaronson",
-   "published": "2026-09-01",
-   "summary": "I woke up yesterday with the following thoughts, which are probably either obvious or dumb. A central thesis that many readers, including me, took from Douglas Hofstadter’s Gödel Escher Bach when young was that the secret of intelligence (and therefore, of AI) was going to have a lot to do with self-referentiality and “strange loops.”…",
-   "title": "LLMs and self-referentiality",
-   "url": "https://scottaaronson.blog/?p=10046"
-  },
-  {
    "feed": "https://metr.org/feed.xml",
    "first_seen": "2026-12-08",
    "kind": "report",
@@ -4550,16 +4573,6 @@
    "summary": "A new estimate says 15M, but if there are more, the case for mass deportation is worse.",
    "title": "The More Illegal Immigrants, the Worse the Case for Mass Deportation",
    "url": "https://www.alexnowrasteh.com/p/the-more-illegal-immigrants-the-worse"
-  },
-  {
-   "feed": "https://jack-clark.net/feed/",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "jack-clark",
-   "published": "2026-08-17",
-   "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now DiG-bench shows that Fable displays some creative intuition:…The new frontier for analyzing AI systems is understanding how good they are at inferring the unwritten rules of…",
-   "title": "Import AI 469: Science AI; RSI simulator; and Zuck’s technological pessimism",
-   "url": "https://jack-clark.net/2026/08/17/import-ai-469-science-ai-rsi-simulator-and-zucks-technological-pessimism/"
   }
  ]
 }
