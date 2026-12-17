@@ -15,6 +15,26 @@
  },
  "items": [
   {
+   "feed": "https://www.noahpinion.blog/feed",
+   "first_seen": "2026-12-17",
+   "kind": "post",
+   "person": "noah-smith",
+   "published": "2026-12-17",
+   "summary": "Why you still shouldn’t bet against the U. S. of A.",
+   "title": "America, the adaptable nation",
+   "url": "https://www.noahpinion.blog/p/america-the-adaptable-nation"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-17",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-17",
+   "summary": "Here is the audio, video, and transcript. Here is part of the episode description: Tyler and Walter discuss who he’d trust to write his biography, if his new company Boswell & Co’s use of AI to gather research for people’s memoirs means robots will eventually out-write us too, why American elites have traded wisdom for…",
+   "title": "My excellent Conversation with Walter Isaacson",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-walter-isaacson.html"
+  },
+  {
    "feed": "https://www.alexnowrasteh.com/feed",
    "first_seen": "2026-12-16",
    "kind": "post",
@@ -35,6 +55,36 @@
    "url": "https://thezvi.wordpress.com/2026/12/16/dario-amodei-downplays-misalignment-and-existential-ai-risks/"
   },
   {
+   "feed": "https://scottaaronson.blog/?feed=rss2",
+   "first_seen": "2026-12-17",
+   "kind": "post",
+   "person": "scott-aaronson",
+   "published": "2026-12-16",
+   "summary": "[Announcement before the main post: Are you, like many who have emailed me, terrified by all these bombshells, and motivated by them to get involved in AI safety research? If so, you might want to attend a Berkeley Simons Laufer Winter School on Mechanistic Interpretation in Neural Nets, February 16-19. Or you might want to…",
+   "title": "Kaiyi Zhang’s (and GPT’s) advance on elliptic curve discrete log",
+   "url": "https://scottaaronson.blog/?p=10496"
+  },
+  {
+   "feed": "https://anchor.fm/s/1119ecd40/podcast/rss",
+   "first_seen": "2026-12-17",
+   "kind": "podcast",
+   "person": "matt-kaeberlein",
+   "published": "2026-12-16",
+   "summary": "Women live longer than men, on average, but does that mean they age more slowly or enjoy better health as they get older? And could understanding the biology of menopause help us extend female healthspan?In this episode of Longevity Science, Dr. Matt Kaeberlein sits down with Dr. Amy Killen, physician, longevity medicine expert, and author of the upcoming book The Female Longevity Advantage, for…",
+   "title": "The Female Longevity Advantage: Hormones, Menopause & Aging | Dr. Amy Killen",
+   "url": "https://podcasters.spotify.com/pod/show/matt-kaeberlein/episodes/The-Female-Longevity-Advantage-Hormones--Menopause--Aging--Dr--Amy-Killen-e3ssj20"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-17",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-16",
+   "summary": "1. Has Tom Whitwell become less interesting? 2. Greatest classical music written during WWII? I’ll say Ludus Tonalis, or Prokofiev sonata #7. For popular music maybe it is Kern-Hammerstein “All the Things You Are,” from October 1939? 3. Which universities are now receiving more federal funding? (NYT) 4. The dominant research fields in economics are…",
+   "title": "Wednesday assorted links",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-584.html"
+  },
+  {
    "feed": "https://marginalrevolution.com/feed",
    "first_seen": "2026-12-16",
    "kind": "post",
@@ -43,6 +93,26 @@
    "summary": "The authors are David A. Vise and Mark Malseed, and the subtitle is Turmoil and Triumph on the Road to Superintelligence. This is a very good book. Like the Kevin Roose volume, it is a serious history, not just something packaged to take advantage of the growing interest in AI. Excerpt: Itt was a bitter…",
    "title": "*Google on the Brink*",
    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/google-on-the-brink.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-17",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-16",
+   "summary": "Scientific progress is a key driver of economic growth and prosperity. There is great excitement- but also concerns- about how science could be transformed by AI, but, so far, limited data. We seek to address this with insights from four large data sources: about 1 million scientific interactions from Gemini (Gemini App, Google AI Mode…",
+   "title": "AI in science: early insights",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-in-science-early-insights.html"
+  },
+  {
+   "feed": "https://epoch.ai/atom.xml",
+   "first_seen": "2026-12-17",
+   "kind": "post",
+   "person": "epoch-ai",
+   "published": "2026-12-16",
+   "summary": "We scaled inference budgets in three ways — more attempts, longer trajectories, and more agents working together — to test whether math capability gains would plateau. With longer trajectories and more agents, they did not.",
+   "title": "Testing the limits of inference scaling for research mathematics",
+   "url": "https://epoch.ai/publications/inference-scaling-research-mathematics"
   },
   {
    "feed": "https://www.science.org/blogs/pipeline/feed",
@@ -975,26 +1045,6 @@
    "url": "https://scottaaronson.blog/?p=10448"
   },
   {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-05",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-04",
-   "summary": "From Adam Ozimek and Jiaxin He: George Borjas is out with a new paper in which he claims, once again, to find a negative effect from high-skilled immigration. This time he alleges that temporary skilled workers like H-1B visa holders have caused native workers’ wages to fall. We have written before that skilled workers at…",
-   "title": "High-skilled immigration and wages",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/high-skilled-immigration-and-wages.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-05",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-04",
-   "summary": "1. Six-page version of the Riemann proof. 2. Fining Netflix for an AI reconstruction of Michelangelo’s David’s penis. 3. Things Done Well — Substack on British institutional successes. 4. Home Depot. 5. Health economist job opening at Coefficient Giving. 6. Econ department rankings by papers in the Top Five.",
-   "title": "Friday assorted links",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-602.html"
-  },
-  {
    "feed": "https://www.noahpinion.blog/feed",
    "first_seen": "2026-12-04",
    "kind": "post",
@@ -1043,16 +1093,6 @@
    "summary": "Or an entirely new hybrid model?",
    "title": "Is Donald Trump a “Useful Idiot”, an “Agent Of Influence”, or a “Paid Agent”?",
    "url": "https://phillipspobrien.substack.com/p/is-donald-trump-a-useful-idiot-an"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-04",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-03",
-   "summary": "1. They no longer call it John Wayne Airport (NYT). 2. The divorce predictor app? 3. Trifonov discovers Latin American music (NYT). 4. Humanity was hitting a wall before AI came along. 5. Liechenstein has a funny kind of lump sum taxation for the wealthy? (FT). Here is a non-gated overview of the practice. 6.…",
-   "title": "Thursday assorted links",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-580.html"
   },
   {
    "feed": "https://epoch.ai/atom.xml",
@@ -3455,16 +3495,6 @@
    "url": "https://jack-clark.net/2026/10/26/import-ai-478-math-for-alignment-programbench-and-mirendil-shows-what-rsi-means/"
   },
   {
-   "feed": "https://www.noahpinion.blog/feed",
-   "first_seen": "2026-10-25",
-   "kind": "post",
-   "person": "noah-smith",
-   "published": "2026-10-25",
-   "summary": "What will be next to break?",
-   "title": "The internet breaks",
-   "url": "https://www.noahpinion.blog/p/the-internet-breaks"
-  },
-  {
    "feed": "https://snyder.substack.com/feed",
    "first_seen": "2026-11-17",
    "kind": "post",
@@ -4045,16 +4075,6 @@
    "url": "https://www.alexnowrasteh.com/p/sorry-to-the-cato-institute"
   },
   {
-   "feed": "https://epoch.ai/atom.xml",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "epoch-ai",
-   "published": "2026-10-01",
-   "summary": "Median monthly messages per active user rose from 14 in 2023 to 36 in 2025, and the top 10% of users sent 63% of all prompts. Epoch AI's ChatGPT usage explorer draws on 8.3 million messages from 5,000 US YouGov panelists.",
-   "title": "Introducing the ChatGPT usage explorer",
-   "url": "https://epoch.ai/latest/introducing-the-chatgpt-usage-explorer"
-  },
-  {
    "feed": "https://metr.org/feed.xml",
    "first_seen": "2026-10-24",
    "kind": "report",
@@ -4325,16 +4345,6 @@
    "url": "https://www.alexnowrasteh.com/p/post-911-counterterrorism-failed"
   },
   {
-   "feed": "https://scottaaronson.blog/?feed=rss2",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "scott-aaronson",
-   "published": "2026-09-11",
-   "summary": "Note: Of course I’ve been glued all week to the dramatic developments in AI. I’m working on a post about them. I’m not good at reacting to things in a timely way. So today, I’ll do my post marking the tragedy a quarter-century ago that we all commemorate. Please feel free to share your 9/11…",
-   "title": "9/11 in Berkeley",
-   "url": "https://scottaaronson.blog/?p=10071"
-  },
-  {
    "feed": "https://anchor.fm/s/1119ecd40/podcast/rss",
    "first_seen": "2026-10-24",
    "kind": "podcast",
@@ -4593,16 +4603,6 @@
    "summary": "It would create a massive new power for presidents to abuse.",
    "title": "Can Presidents Exempt People from US Law?",
    "url": "https://www.alexnowrasteh.com/p/can-presidents-exempt-people-from"
-  },
-  {
-   "feed": "https://www.alexnowrasteh.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "alex-nowrasteh",
-   "published": "2026-08-18",
-   "summary": "A new estimate says 15M, but if there are more, the case for mass deportation is worse.",
-   "title": "The More Illegal Immigrants, the Worse the Case for Mass Deportation",
-   "url": "https://www.alexnowrasteh.com/p/the-more-illegal-immigrants-the-worse"
   }
  ]
 }
