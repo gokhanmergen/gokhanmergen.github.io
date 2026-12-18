@@ -15,6 +15,36 @@
  },
  "items": [
   {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-18",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-18",
+   "summary": "There is a new paper by Raj Chetty, Gaia Dossi, Matthew Smith, John Van Reenen, and Owen Zidar, Princeton University and NBER Eric Zwick: We study the determinants of and returns to entrepreneurship using anonymized data on 10 million business founders constructed by linking individual and corporate tax returns. Individuals’ propensities to start businesses—especially high-growth…",
+   "title": "Who becomes a founder?",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/who-becomes-a-founder.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-18",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-18",
+   "summary": "Frequently, I am asked how the advent of very powerful AI systems changes talent spotting as a craft. I see two major issues. First, the very rapid trajectory of AI requires that we retrain ourselves very frequently, to keep up with the latest models and how to use them. This is unprecedented, and it means…",
+   "title": "How does AI change talent spotting?",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/how-does-ai-change-talent-spotting.html"
+  },
+  {
+   "feed": "https://www.science.org/blogs/pipeline/feed",
+   "first_seen": "2026-12-18",
+   "kind": "post",
+   "person": "derek-lowe",
+   "published": "2026-12-17",
+   "summary": "I quite enjoyed this article at Cell about the use (and misuse) of generative AI in scientific research. The author (Stephen Quake at the ETH) refers to the “Picasso Principal”, based on the artist’s career. He points out that in the last decades of his life Picasso outsourced some of the generation of his art, one example being the “Chicago Picasso” in Daley Plaza. Picasso was never in the…",
+   "title": "Was It Picasso's Work? Is It Yours?",
+   "url": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours"
+  },
+  {
    "feed": "https://www.noahpinion.blog/feed",
    "first_seen": "2026-12-17",
    "kind": "post",
@@ -25,6 +55,36 @@
    "url": "https://www.noahpinion.blog/p/america-the-adaptable-nation"
   },
   {
+   "feed": "https://www.cbo.gov/publications/all/rss.xml",
+   "first_seen": "2026-12-18",
+   "kind": "report",
+   "person": "cbo",
+   "published": "2026-12-17",
+   "summary": "CBO describes how Social Security works, how it is treated in the federal budget, what would happen if a trust fund was exhausted, the program's financial outlook, and the key parameters that shape its finances.",
+   "title": "Social Security: How the Program Works and Its Financial Outlook",
+   "url": "https://www.cbo.gov/publication/62890"
+  },
+  {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2026-12-18",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-12-17",
+   "summary": "The pace of AI developments continues to accelerate. In addition to my work finding a Chief of Staff, I am once again stepping up my attempts at triage across the board, dropping or greatly reducing coverage for things that are …",
+   "title": "AI #199: Lighting a Fire",
+   "url": "https://thezvi.wordpress.com/2026/12/17/ai-199-lighting-a-fire/"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-18",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-17",
+   "summary": "1. Tobias Osborne ten crazy predictions for 2027. 2. Do we have enough data to get superintelligence? 3. Data on this year’s job market for PhD economists. 4. Hazn interviews Eli Goldfine. 5. Jordan Peterson update. 6. Twenty Christmas songs to listen to. 7. Lean formalizations of economics. And this for econ theory proofs.",
+   "title": "Thursday assorted links",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-582.html"
+  },
+  {
    "feed": "https://marginalrevolution.com/feed",
    "first_seen": "2026-12-17",
    "kind": "post",
@@ -33,6 +93,26 @@
    "summary": "Here is the audio, video, and transcript. Here is part of the episode description: Tyler and Walter discuss who he’d trust to write his biography, if his new company Boswell & Co’s use of AI to gather research for people’s memoirs means robots will eventually out-write us too, why American elites have traded wisdom for…",
    "title": "My excellent Conversation with Walter Isaacson",
    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-walter-isaacson.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-18",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-17",
+   "summary": "The excellent Randall Parker asks Astra: Which kinds of institutions or sectors of the economy in the USA do the most to waste resources, do not have mechanisms to correct deteriorations in staffing quality or have shifted the most away from economically valuable purposes as compared to 50 or 100 years ago? What types of…",
+   "title": "Astra on US Institutions Most In Need of Reform",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/astra-on-us-institutions-most-in-need-of-reform.html"
+  },
+  {
+   "feed": "https://epoch.ai/atom.xml",
+   "first_seen": "2026-12-18",
+   "kind": "post",
+   "person": "epoch-ai",
+   "published": "2026-12-17",
+   "summary": "GPT-6.3 Astra wins 17% of Dread Mode runs, against 35% for the best human player we found and 6.1% for a broader human sample. We break down AI and human play on Slay the Spire 2's hardest mode.",
+   "title": "GPT-6.3 Astra beats average human players in Slay the Spire 2's Dread Mode, but trails the top human",
+   "url": "https://epoch.ai/data-insights/slay-the-spire-2-dread-mode"
   },
   {
    "feed": "https://www.alexnowrasteh.com/feed",
@@ -180,7 +260,7 @@
    "kind": "report",
    "person": "metr",
    "published": "2026-12-15",
-   "summary": "Summary Understanding how well AI agents can conceal their actions, and how well AI monitors can detect them, is a key question in assessing risks posed by frontier AI development. One way to study this, as in earlier AI Control evaluations , is to give an agent a main task and a side task, while telling a monitor only the main task and asking it to detect any off task actions ( Section 2.1 ). We…",
+   "summary": "Summary Understanding how well AI agents can conceal their actions, and how well AI monitors can detect them, is a key question in assessing risks posed by frontier AI development. One way to study this, as in earlier AI Control evaluations , is to give an agent a main task and a side task, while telling a monitor only the main task and asking it to detect any off task actions ( Section 2.1 ). In…",
    "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
    "url": "https://metr.org/blog/2026-12-15-monitorability/"
   },
@@ -875,36 +955,6 @@
    "url": "https://phillipspobrien.substack.com/p/weekend-update-214-the-difference"
   },
   {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-06",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-06",
-   "summary": "Clare Lombardelli, the Bank of England deputy governor for monetary policy, acknowledged at a conference last month that AI would “totally transform the profession” — hinting the BoE might employ fewer economists, albeit with “more interesting” jobs as their role might be to advise more than analyse. “In five or 10 years’ time, I imagine…",
-   "title": "To what extent can AI replace economists?",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/to-what-extent-can-ai-replace-economists.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-07",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-06",
-   "summary": "New reporting from Reuters: – Google, OpenAI, and Anthropic have frozen all cryptography research at the request of the NSA. Anthropic stopped in October. Google stopped in November. – The NSA is considering new regulations requiring U.S. government-issued security clearances for cryptography work done by anyone working in the AI industry. – The NSA is…",
-   "title": "The show so far",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-show-so-far-2.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-07",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-06",
-   "summary": "1. You still can visit Cap-Haitien (Bloomberg). 2. Joan Didion favorite books? 3. Matt Huang on where cryptography is at right now. 4. The Nazi Party membership dataset. 5. Best Latin American albums of the year? And DNGDNGDNG – Vestigio, unpleasant music from Peru. 6. Do not forget Sister Wendy! 7. Jason Furman on AI…",
-   "title": "Sunday assorted links",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-593.html"
-  },
-  {
    "feed": "https://thezvi.wordpress.com/feed/",
    "first_seen": "2026-12-05",
    "kind": "post",
@@ -943,16 +993,6 @@
    "summary": "In this post we present a possible explanation for why OpenAI’s perplexity data shows a pronounced trend break, whilst some capability metrics like ECI (Epoch Capability Index) and MCI ( METR Capability Index ) do not. In short, we think that models also differ in their ability to effectively use multiple output tokens, and that improvements in this ability can drive progress on benchmarks, even…",
    "title": "OpenAI perplexity shows a trend break, but we don’t see this in agentic capability measures like ECI and MCI. We present a possible reconciliation: models differ in their ability to utilize multiple output tokens.",
    "url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-06",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-05",
-   "summary": "1. Has the redevelopment of downtown Buffalo stalled? 2. Dwarkesh’s regulatory proposal: “Anthropic and OpenAI should commit to publicly deploy any new model before using it for RSI.” 3. One-person companies in China. 4. Rutger Bregman profile (New Yorker…regional thinker!). 5. Assay, a monthly review of AI for science. 6. AI and surveillance worries. 7.…",
-   "title": "Saturday assorted links",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-589.html"
   },
   {
    "feed": "https://erictopol.substack.com/feed",
@@ -2395,16 +2435,6 @@
    "url": "https://www.science.org/content/blog-post/dna-damage-and-lifespan"
   },
   {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-11-13",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-11-12",
-   "summary": "Tomorrow I head to Washington DC for a conference called The Takeoff. If you are there, do come say hello. I will be giving a talk on how to keep up with AI given a limited time budget. This week …",
-   "title": "AI #194: Spy Versus Guy",
-   "url": "https://thezvi.wordpress.com/2026/11/12/ai-194-spy-versus-guy/"
-  },
-  {
    "feed": "https://terrytao.wordpress.com/feed/",
    "first_seen": "2026-11-12",
    "kind": "post",
@@ -3705,16 +3735,6 @@
    "url": "https://epoch.ai/data-insights/open-closed-cyber-eci-gap"
   },
   {
-   "feed": "https://www.science.org/blogs/pipeline/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "derek-lowe",
-   "published": "2026-10-14",
-   "summary": "Let’s take a look at a little-discussed aspect of using AI for scientific research. I will admit that these results don’t surprise me very much, but I’m glad that the authors have brought this issue out into the daylight. One of the hopes for sufficiently capable AI/ML systems is that they will be able to dig into the corpus of existing scientific literature and find connections (and gaps) that…",
-   "title": "How LLMs Deal With Fraudulent Papers",
-   "url": "https://www.science.org/content/blog-post/how-llms-deal-fraudulent-papers"
-  },
-  {
    "feed": "https://www.jessicariedl.blog/feed",
    "first_seen": "2026-10-24",
    "kind": "post",
@@ -3723,16 +3743,6 @@
    "summary": "Progressive tax hike revenues should go to kids and working families, not wealthy seniors",
    "title": "The Progressive Case for Social Security and Medicare Reform",
    "url": "https://www.jessicariedl.blog/p/the-progressive-case-for-social-security"
-  },
-  {
-   "feed": "https://www.cbo.gov/publications/all/rss.xml",
-   "first_seen": "2026-10-24",
-   "kind": "report",
-   "person": "cbo",
-   "published": "2026-10-14",
-   "summary": "In this report, the latest in a quarterly series, CBO highlights its recent publications and summarizes its work in progress.",
-   "title": "CBO's Recent Publications and Work in Progress as of September 30, 2026",
-   "url": "https://www.cbo.gov/publication/62777"
   },
   {
    "feed": "https://metr.org/feed.xml",
@@ -4033,16 +4043,6 @@
    "summary": "Definitely not Americans",
    "title": "Who is American foreign policy for?",
    "url": "https://anneapplebaum.substack.com/p/who-is-american-foreign-policy-for"
-  },
-  {
-   "feed": "https://epoch.ai/atom.xml",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "epoch-ai",
-   "published": "2026-10-02",
-   "summary": "Memory shipped through 2027 could run 33–171 million concurrent frontier-model agents, or billions using efficient open models. Epoch AI estimates inference capacity from HBM supply, serving benchmarks, and agent-hour costs.",
-   "title": "How many AI agents could run on the AI chips shipped through 2027?",
-   "url": "https://epoch.ai/publications/estimating-the-agent-population"
   },
   {
    "feed": "https://www.quantamagazine.org/mathematics/feed/",
