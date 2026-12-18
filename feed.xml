@@ -14,27 +14,6 @@ Manual changes will be overwritten.
     <description>Essays by Gökhan Mergen on artificial intelligence, work, creativity, and the systems built around them.</description>
     <language>en</language>
     <item>
-      <title>Agentic Information Theory</title>
-      <link>https://www.gokhanmergen.com/blog-agentic-information-theory.html</link>
-      <guid isPermaLink="true">https://www.gokhanmergen.com/blog-agentic-information-theory.html</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Mathematics / AI</category>
-      <description>Let&#x27;s Solve Information Theory Together</description>
-      <blog:readTime>5 min read</blog:readTime>
-      <content:encoded>&lt;p&gt;This morning I told my friend that my &lt;a href=&quot;https://www.gokhanmergen.com/agentic-information-theory/index.html&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Agentic Information Theory&lt;/a&gt; archive had reached about a hundred research papers, roughly half of them already checked by machine. I added an offer: point your AI agents at the project and become a coauthor. If publishing hard-core information theory papers is on your bucket list, now is the time.&lt;/p&gt;
-&lt;p&gt;My friend replied: &lt;em&gt;&amp;quot;Perhaps information theory will be solved in half a year or so.&amp;quot;&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;I mostly agree, but also wrote back: &lt;em&gt;&amp;quot;Let us solve it ourselves.&amp;quot;&lt;/em&gt;&lt;/p&gt;
-&lt;h2&gt;What we&amp;#x27;ve built&lt;/h2&gt;
-&lt;p&gt;Information theory is the mathematics of communication. Claude Shannon founded it in 1948 to answer one question: how much data can be sent, compressed, or stored without errors? It sits underneath every phone call, Wi-Fi network, and video stream, and it is full of problems that have resisted experts for decades.&lt;/p&gt;
-&lt;p&gt;Agentic Information Theory is an experiment in a new way to attack them. Humans set the direction. AI agents, programs that can work on their own for hours, do the research and check each other&amp;#x27;s work.&lt;/p&gt;
-&lt;p&gt;The archive now produced 97 papers: 55 verified and 42 in review, across eleven corners of the field, from data storage to quantum communication. Behind them sit 144 problems written out precisely in Lean, 17 already solved there, and 1,793 logged attempts, dead ends included.&lt;/p&gt;
-&lt;p&gt;These are not homework exercises. Problems that stood open for years are starting to give way:&lt;/p&gt;
-&lt;p&gt;When results like these pass machine verification one by one, the conversation stops being hypothetical.&lt;/p&gt;
-&lt;h2&gt;Why trust a machine&amp;#x27;s math?&lt;/h2&gt;
-&lt;p&gt;A hundred AI-written papers should make any researcher skeptical. Language models are notorious for proofs that look right until a close read exposes the hand-waving.&lt;/p&gt;
-&lt;p&gt;Mathematics was never short of ideas; it was short of checking. A referee can spend months on one proof and still miss an error. Without a mechanical checker, fast-writing agents would just bury the field in plausible noise.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
       <title>AI Is a Mirror</title>
       <link>https://www.gokhanmergen.com/blog-ai-is-a-mirror.html</link>
       <guid isPermaLink="true">https://www.gokhanmergen.com/blog-ai-is-a-mirror.html</guid>
