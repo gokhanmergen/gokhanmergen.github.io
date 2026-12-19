@@ -94,6 +94,6 @@ Suppose agents gain that capacity. You would hand an agent work not just because
 
 The answer isn’t panic. Having changed fields roughly every five years, I’ve learned to prepare when the shift arrives, not years ahead of a guess.
 
-Just watch for the right signal. It won’t be a benchmark jump. It will be the day you haven’t corrected the same mistake twice, then the day an agent catches a mistake you were about to make because it remembers something you forgot. No new model, no training run. Just work turning into expertise.
+The breakthrough will likely come from a new model architecture, or a dedicated memory-and-learning model added to today’s LLMs. When it arrives, don’t just read the benchmark table. Watch what happens on the job: the day you stop correcting the same mistake twice, and the day an agent catches a mistake you were about to make because it has worked with you long enough to know better. That is when work starts turning into expertise.
 
 Until then, the flaw stays load-bearing: agents that can’t learn from experience still need people who have.
