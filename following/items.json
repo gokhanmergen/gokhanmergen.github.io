@@ -15,6 +15,66 @@
  },
  "items": [
   {
+   "feed": "https://www.noahpinion.blog/feed",
+   "first_seen": "2026-12-19",
+   "kind": "post",
+   "person": "noah-smith",
+   "published": "2026-12-19",
+   "summary": "We gave a voice to the voiceless, but we didn’t like what they had to say.",
+   "title": "The internet failed as a social technology",
+   "url": "https://www.noahpinion.blog/p/the-internet-failed-as-a-social-technology"
+  },
+  {
+   "feed": "https://www.science.org/blogs/pipeline/feed",
+   "first_seen": "2026-12-19",
+   "kind": "post",
+   "person": "derek-lowe",
+   "published": "2026-12-18",
+   "summary": "I have an interview in Nature Reviews Drug Discovery on (nearly) 25 years of “In the Pipeline”, which is a bit early (the actual anniversary comes in January). But readers might find it of interest, if you’re not getting your fill of me airing out my opinions. I won’t reprise the interview here, though. But one of the things I mentioned was this, which I’ve brought up on this site from time to…",
+   "title": "Weirdness At the Interface",
+   "url": "https://www.science.org/content/blog-post/weirdness-interface"
+  },
+  {
+   "feed": "https://www.cbo.gov/publications/all/rss.xml",
+   "first_seen": "2026-12-19",
+   "kind": "report",
+   "person": "cbo",
+   "published": "2026-12-18",
+   "summary": "CBO's Director, Phillip Swagel, discusses his recent speaking engagements, at which he discussed CBO's work and the nation's fiscal and economic outlook with investors, economists, tax professionals, state leaders, and students.",
+   "title": "Speaking Engagements Through the End of My Term",
+   "url": "https://www.cbo.gov/publication/63019"
+  },
+  {
+   "feed": "https://www.cbo.gov/publications/all/rss.xml",
+   "first_seen": "2026-12-19",
+   "kind": "report",
+   "person": "cbo",
+   "published": "2026-12-18",
+   "summary": "CBO provides details about its latest projections of the economy through 2029. Those projections were finalized on December 7, 2026.",
+   "title": "CBO's Current View of the Economy From 2027 to 2029",
+   "url": "https://www.cbo.gov/publication/62934"
+  },
+  {
+   "feed": "https://www.cbo.gov/publications/all/rss.xml",
+   "first_seen": "2026-12-19",
+   "kind": "report",
+   "person": "cbo",
+   "published": "2026-12-18",
+   "summary": "In its January 2025 budget projections for fiscal year 2026, CBO underestimated revenues by 5 percent and outlays by 1 percent. CBO's projection of the federal budget deficit for 2026 exceeded the actual amount by 0.7 percent of GDP.",
+   "title": "The Accuracy of CBO's Budget Projections for Fiscal Year 2026",
+   "url": "https://www.cbo.gov/publication/62933"
+  },
+  {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2026-12-19",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-12-18",
+   "summary": "The attorneys general have a point. The AI labs are indeed acting irresponsibly. They have now figured out a way to sue the AI labs over this. At minimum, this was sufficient to allow them to take a bunch of …",
+   "title": "State Attorneys General Sue to Halt AI R&D",
+   "url": "https://thezvi.wordpress.com/2026/12/18/state-attorneys-general-sue-to-halt-ai-rd/"
+  },
+  {
    "feed": "https://marginalrevolution.com/feed",
    "first_seen": "2026-12-18",
    "kind": "post",
@@ -26,6 +86,16 @@
   },
   {
    "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-19",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-18",
+   "summary": "From Daniel Schwarcz and Josephine Wolff: As Artificial Intelligence (AI) systems become increasingly embedded in decision-making, design, and development across public and private sectors, proposals to manage their risks through civil liability have gained significant momentum. Advocates argue that tort law offers a flexible and efficient means of incentivizing firms to prevent a wide range…",
+   "title": "The Limits of Regulating AI Safety Through Liability and Insurance: Lessons From Cybersecurity",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
    "first_seen": "2026-12-18",
    "kind": "post",
    "person": "tyler-cowen",
@@ -33,6 +103,26 @@
    "summary": "Frequently, I am asked how the advent of very powerful AI systems changes talent spotting as a craft. I see two major issues. First, the very rapid trajectory of AI requires that we retrain ourselves very frequently, to keep up with the latest models and how to use them. This is unprecedented, and it means…",
    "title": "How does AI change talent spotting?",
    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/how-does-ai-change-talent-spotting.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-19",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-18",
+   "summary": "1. The great Doug Irwin joins Hoover. 2. How chess captured the NHL? (NYT) 3. More on why a declining labor share of income is not a problem and is often a blessing. 4. APIs for intelligence. 5. Why 211 professors (and counting) have left for the AI labs. 6. Atalanta AI and art podcast.",
+   "title": "Friday assorted links",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-604.html"
+  },
+  {
+   "feed": "https://epoch.ai/atom.xml",
+   "first_seen": "2026-12-19",
+   "kind": "post",
+   "person": "epoch-ai",
+   "published": "2026-12-18",
+   "summary": "Across 131 models, Kimi K3 and GLM-5.3 write most like Claude Fable 5, while ByteDance models resemble only each other in writing.",
+   "title": "Evidence of distillation in AI models' outputs",
+   "url": "https://epoch.ai/publications/evidence-of-distillation"
   },
   {
    "feed": "https://www.science.org/blogs/pipeline/feed",
@@ -73,6 +163,16 @@
    "summary": "The pace of AI developments continues to accelerate. In addition to my work finding a Chief of Staff, I am once again stepping up my attempts at triage across the board, dropping or greatly reducing coverage for things that are …",
    "title": "AI #199: Lighting a Fire",
    "url": "https://thezvi.wordpress.com/2026/12/17/ai-199-lighting-a-fire/"
+  },
+  {
+   "feed": "https://metr.org/feed.xml",
+   "first_seen": "2026-12-19",
+   "kind": "report",
+   "person": "metr",
+   "published": "2026-12-17",
+   "summary": "METR maintains Hawk , an open-source AI evaluation platform: infrastructure for running large-scale and long-duration agentic evaluations, in which an AI model uses tools over many steps to complete a task. Hawk is already used by multiple organizations, including the EU AI Office , Trajectory Labs , SaferAI , and SecureBio , and is available to any organization that needs to evaluate AI agents’…",
+   "title": "Open-Source Agent Evaluation Platform",
+   "url": "https://metr.org/blog/2026-12-17-hawk/"
   },
   {
    "feed": "https://marginalrevolution.com/feed",
@@ -883,26 +983,6 @@
    "summary": "The new Netflix thriller, Trinity, opens with three world powers converging on a region near the Antarctic in order to take control of a giant, newly-discovered, gas field. As an economist, my reaction was meh–just let the lowest cost producer control the field and the world’s consumers will be the ones to gain. Here’s the…",
    "title": "The Economics of Trinity: Who Really Benefits from a Giant Gas Discovery?",
    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-trinity-who-really-benefits-from-a-giant-gas-discovery.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-07",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-07",
-   "summary": "We propose a method for estimating and simulating dynamic structural models in which the rational-expectations decision rule is replaced by the forward pass of a pre-trained large language model. We consider a calibrated two-asset life-cycle model of consumption and saving with unemployment risk. We hold the economic environment and estimation targets strictly fixed, while replacing…",
-   "title": "Structural Macroeconomics with AI Agents",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/structural-macroeconomics-with-ai-agents.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-07",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-07",
-   "summary": "1. Embarrassment. Uh oh. And from a lawyer. And more yet. And an AI investigation. And some biting comments from Ben Ansell. 2. How did octopus brains get so big? (NYT) 3. Our World in Data is hiring a writer. 4. NYT obituary for La Monte Young. 5. Ethan Mollick: “We will need to reconstruct…",
-   "title": "Monday assorted links",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-589.html"
   },
   {
    "feed": "https://jack-clark.net/feed/",
@@ -2385,16 +2465,6 @@
    "url": "https://www.cbo.gov/publication/62908"
   },
   {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-11-13",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-11-13",
-   "summary": "Jensen Huang has resigned as CEO of Nvidia and left its board. CFO Colette Kress will be interim CEO. Here is a quick profile of Kress. Here is a look at some of the potential long term successors. There were …",
-   "title": "Jensen Huang Resigns After Having Another Affair In Addition to the Chinese Spy",
-   "url": "https://thezvi.wordpress.com/2026/11/13/jensen-huang-resigns-after-having-another-affair-in-addition-to-the-chinese-spy/"
-  },
-  {
    "feed": "https://terrytao.wordpress.com/feed/",
    "first_seen": "2026-11-13",
    "kind": "post",
@@ -3355,16 +3425,6 @@
    "url": "https://www.cbo.gov/publication/62881"
   },
   {
-   "feed": "https://www.cbo.gov/publications/all/rss.xml",
-   "first_seen": "2026-10-29",
-   "kind": "report",
-   "person": "cbo",
-   "published": "2026-10-28",
-   "summary": "Presentation by Lara Robillard, an analyst in CBO's Budget Analysis Division, at AcademyHealth's 2026 Health Policy Orientation.",
-   "title": "Information Sources for Policymakers: Congressional Budget Office 101",
-   "url": "https://www.cbo.gov/publication/62795"
-  },
-  {
    "feed": "https://www.alexnowrasteh.com/feed",
    "first_seen": "2026-10-29",
    "kind": "post",
@@ -3393,16 +3453,6 @@
    "summary": "Medicinal chemists are always interested in getting more actual data on our various compound modification tricks and rules of thumb for changing activity and distribution. There are a lot of these, but the depth of the evidence behind them does vary. This new paper looks at lipidation (adding some sort of lipid tail to a given structure) as a strategy for increasing cell penetration. The…",
    "title": "Lipidation and Its Discontents",
    "url": "https://www.science.org/content/blog-post/lipidation-and-its-discontents"
-  },
-  {
-   "feed": "https://www.noahpinion.blog/feed",
-   "first_seen": "2026-10-27",
-   "kind": "post",
-   "person": "noah-smith",
-   "published": "2026-10-27",
-   "summary": "The humanities; Data center crowd-out; Chinese local governments; AI and capitalism; How Japan builds; Phones bad; Chinese manufacturing; Rent control",
-   "title": "Roundup #90: In which Noah joins a Japanese VC firm",
-   "url": "https://www.noahpinion.blog/p/roundup-90-in-which-noah-joins-a"
   },
   {
    "feed": "https://snyder.substack.com/feed",
@@ -3463,26 +3513,6 @@
    "summary": "A new topological model connects a centuries-old voting paradox to a surface with no distinct inside or outside.",
    "title": "How Voting Is Like a Klein Bottle",
    "url": "https://www.quantamagazine.org/how-voting-is-like-a-klein-bottle-20261026/"
-  },
-  {
-   "feed": "https://www.cbo.gov/publications/all/rss.xml",
-   "first_seen": "2026-10-27",
-   "kind": "report",
-   "person": "cbo",
-   "published": "2026-10-26",
-   "summary": "CBO presents its projections of revenues and outlays for the 2026–2036 period translated into projections of current federal receipts and expenditures in the national income and product accounts.",
-   "title": "CBO's Projections of Federal Receipts and Expenditures in the National Income and Product Accounts: 2026 to 2036",
-   "url": "https://www.cbo.gov/publication/62876"
-  },
-  {
-   "feed": "https://www.cbo.gov/publications/all/rss.xml",
-   "first_seen": "2026-10-27",
-   "kind": "report",
-   "person": "cbo",
-   "published": "2026-10-26",
-   "summary": "CBO explains the differences between revenues, outlays, and deficits in the federal budget and the corresponding measures of federal receipts, expenditures, and saving in the national income and product accounts.",
-   "title": "A Primer on CBO's Projections of Federal Receipts and Expenditures in the National Income and Product Accounts",
-   "url": "https://www.cbo.gov/publication/62778"
   },
   {
    "feed": "https://www.alexnowrasteh.com/feed",
@@ -3663,16 +3693,6 @@
    "summary": "Scope and access: this review was written based solely on Anthropic’s internal Risk Report from August 2026 and is relatively lightweight. The authors of this review were engaged prior to the “ An update on independent evaluators ” announcement and did not have the level of access to information described in that post. We expect future engagements to be governed by different terms. Redaction…",
    "title": "Review of the \"Misalignment in high-stakes settings\" section in Anthropic's Risk Report (August 2026)",
    "url": "https://metr.org/blog/2026-10-20-misalignment-risk-report-august-2026-review/"
-  },
-  {
-   "feed": "https://www.science.org/blogs/pipeline/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "derek-lowe",
-   "published": "2026-10-19",
-   "summary": "Here’s one that I wouldn’t have expected. Sulfur is of course an absolutely necessary element for life-as-we-know-it, what with key molecules like cysteine, glutathione, methionine, biotin, taurine, coenzyme A, S-adenosylmethionine, iron-sulfur protein sites and many, many more. So there are plenty of biochemical systems for uptake, production, storage, and handling of these molecules and their…",
-   "title": "Sulfur, Right There All Along",
-   "url": "https://www.science.org/content/blog-post/sulfur-right-there-all-along"
   },
   {
    "feed": "https://www.quantamagazine.org/mathematics/feed/",
@@ -4013,16 +4033,6 @@
    "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now When should you use swarms? When you are in a hurry:…How does swarm scaling work?…Toby Ord has a nice, short post about how to think about…",
    "title": "Import AI 475: Swarm scaling; Google DeepMind watermarks biology; and the AI science economy",
    "url": "https://jack-clark.net/2026/10/05/import-ai-475-swarm-scaling-google-deepmind-watermarks-biology-and-the-ai-science-economy/"
-  },
-  {
-   "feed": "https://epoch.ai/atom.xml",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "epoch-ai",
-   "published": "2026-10-05",
-   "summary": "OpenAI researchers’ coding-agent usage, valued at API prices, has recently been doubling roughly every month, according to breakpoint fits.",
-   "title": "Coding-agent spending by OpenAI researchers is doubling roughly every month",
-   "url": "https://epoch.ai/data-insights/openai-coding-agent-spending"
   },
   {
    "feed": "https://scottaaronson.blog/?feed=rss2",
