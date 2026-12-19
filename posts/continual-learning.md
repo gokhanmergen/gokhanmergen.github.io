@@ -34,7 +34,7 @@ That is what working with today’s agents feels like. **AI has absorbed somethi
 
 An engineer’s first month at a company is mostly learning what isn’t written down: the stale architecture diagram, the service that misbehaves only in production, the tests that pass when the system is broken. By month six they have a working model of the place and stop making whole categories of mistakes. That is real learning: not remembering how you solved a problem, but becoming less likely to meet it again.
 
-That is how an L5 becomes an L7. AI improves the other way: after six months with you, a model gets better only when the lab ships a new one.
+That is how an L5 becomes an L6, L7... AI improves the other way: after six months with you, a model gets better only when the lab ships a new one.
 
 Humans improve through deployment. Models improve through development.
 
