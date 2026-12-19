@@ -14,6 +14,24 @@ Manual changes will be overwritten.
     <description>Essays by Gökhan Mergen on artificial intelligence, work, creativity, and the systems built around them.</description>
     <language>en</language>
     <item>
+      <title>Continual Learning: AI’s Biggest Flaw &amp; Next-level Unlock</title>
+      <link>https://www.gokhanmergen.com/blog-continual-learning.html</link>
+      <guid isPermaLink="true">https://www.gokhanmergen.com/blog-continual-learning.html</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Work / AI</category>
+      <description>AI is a brilliant senior engineer who never learns on the job. That flaw is holding up more than we think.</description>
+      <blog:readTime>7 min read</blog:readTime>
+      <content:encoded>&lt;h2&gt;Two revolutions, and a third waiting&lt;/h2&gt;
+&lt;p&gt;AI has had two real revolutions so far, and they were different in kind.&lt;/p&gt;
+&lt;p&gt;The first was chat. When GPT-4 arrived in 2023, machines learned to talk: to answer, explain, draft and reason out loud well enough that hundreds of millions of people changed how they look things up. But the human stayed in the loop. You asked, it answered, you decided what to do with the answer.&lt;/p&gt;
+&lt;p&gt;The second came in late 2025, when models like Claude Opus 4.5 running inside Claude Code made autonomous software engineering practical. An agent could read a codebase, plan, edit, run the tests, fix what broke and come back with something that mostly worked. Within months, vibe coding went from a joke to a workflow. The human moved from doing the work to directing it.&lt;/p&gt;
+&lt;p&gt;Each was a threshold crossed, not a dial turned: chat crossed the threshold of language, agentic coding the threshold of autonomy. What is the third?&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;My answer: learning from working in the world, not just from being trained on it. Continual learning. I think it is the most important unsolved problem in AI, and it gets far too little attention.&lt;/strong&gt;&lt;/p&gt;
+&lt;h2&gt;A brilliant L5 on its first day, every day&lt;/h2&gt;
+&lt;p&gt;On a big-tech engineering ladder, I would put today’s best agents at roughly L5: a serious engineer who can take a well-scoped project and carry it end to end. In breadth and speed or in specific tasks such as math or performance optimization, they may already beat any L5 alive. No human knows every library, language and API by heart.&lt;/p&gt;
+&lt;p&gt;Now imagine hiring an unusually talented engineer with a strange condition. Every morning they arrive having forgotten nearly everything from the day before. They still know their textbooks, languages, algorithms and design patterns. They can read yesterday’s notes. But yesterday never sinks in. They crack a very hard problem on Monday and make an elementary mistake on Tuesday.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>AI Is a Mirror</title>
       <link>https://www.gokhanmergen.com/blog-ai-is-a-mirror.html</link>
       <guid isPermaLink="true">https://www.gokhanmergen.com/blog-ai-is-a-mirror.html</guid>
