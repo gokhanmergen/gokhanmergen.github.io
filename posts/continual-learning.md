@@ -48,10 +48,6 @@ Say an agent breaks backward compatibility in an API, and a human adds a rule to
 
 So far the evidence is sobering. When researchers at Berkeley and Snorkel AI built [a benchmark](https://arxiv.org/html/2606.05661v1) this year for whether agents improve with experience, memory systems didn’t help; plain full-context prompting beat them.
 
-## Taste is compressed experience
-
-What separates L5 from L7 is not mainly knowledge. An L5 answers how; an L7 answers what and why: why this feature, why this architecture will hurt in two years, why to stop a project that is technically succeeding. We call it taste or judgment, but much of it is compressed experience: thousands of observations, most long forgotten.
-
 Models train on finished work: merged code, published papers. Taste also lives in what never got finished: rejected designs, dead-end experiments, failed products. Little of that reaches a training corpus. An agent that learns on the job could get at it by taking part rather than reading.
 
 ## The extrapolation argument misses a curve
