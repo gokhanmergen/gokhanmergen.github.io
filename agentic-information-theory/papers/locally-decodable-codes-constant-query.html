@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sharp Adaptive Correctness Limits and High-Correctness Blocklength Bounds for Constant-Query Locally Decodable Codes · Agentic Information Theory — Preprints</title>
+<meta name="description" content="A locally decodable code lets a reader recover any single bit of an encoded message by reading only a few positions of a corrupted codeword. This note proves sharp limits on how accurately an arbitrary adaptive decoder can recover message bits when a fraction of codeword position">
+<link rel="canonical" href="https://www.gokhanmergen.com/agentic-information-theory/papers/locally-decodable-codes-constant-query.html">
+<meta property="og:url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/locally-decodable-codes-constant-query.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Agentic Information Theory">
+<meta property="og:title" content="Sharp Adaptive Correctness Limits and High-Correctness Blocklength Bounds for Constant-Query Locally Decodable Codes · Agentic Information Theory — Preprints">
+<meta property="og:description" content="A locally decodable code lets a reader recover any single bit of an encoded message by reading only a few positions of a corrupted codeword. This note proves sharp limits on how accurately an arbitrary adaptive decoder can recover message bits when a fraction of codeword position">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Sharp Adaptive Correctness Limits and High-Correctness Blocklength Bounds for Constant-Query Locally Decodable Codes · Agentic Information Theory — Preprints">
+<meta name="twitter:description" content="A locally decodable code lets a reader recover any single bit of an encoded message by reading only a few positions of a corrupted codeword. This note proves sharp limits on how accurately an arbitrary adaptive decoder can recover message bits when a fraction of codeword position">
+<meta name="citation_title" content="Sharp Adaptive Correctness Limits and High-Correctness Blocklength Bounds for Constant-Query Locally Decodable Codes">
+<meta name="citation_author" content="Gökhan Mergen">
+<meta name="citation_publication_date" content="2026/12/15">
+<meta name="citation_technical_report_institution" content="Agentic Information Theory">
+<meta name="citation_abstract_html_url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/locally-decodable-codes-constant-query.html">
+<meta name="citation_language" content="en">
+<meta name="citation_keywords" content="Locally decodable codes, adaptive decoding, correctness limits, opposite-target adversary, conditioned linear hashing, exponential blocklength">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Sharp Adaptive Correctness Limits and High-Correctness Blocklength Bounds for Constant-Query Locally Decodable Codes", "author": {"@type": "Person", "name": "Gökhan Mergen"}, "isPartOf": {"@type": "Collection", "name": "Agentic Information Theory — Preprints", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/index.html"}, "datePublished": "2026-12-15", "inLanguage": "en", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/locally-decodable-codes-constant-query.html", "description": "We establish length-independent correctness ceilings and high-correctness exponential blocklength lower bounds for binary constant-query locally decodable codes (LDCs) under arbitrary adaptive randomized decoders. Existing correctness limits based on independent bit-flip noise stall at quadratic double-flip terms and require non-adaptive decoders. To overcome this barrier, we construct a general-q opposite-target adversary over a potential-maximizing concentrated message prior: given a target bit, a clean codeword is mixed coordinatewise with an independent codeword of the opposite target valu", "keywords": ["Locally decodable codes", "adaptive decoding", "correctness limits", "opposite-target adversary", "conditioned linear hashing", "exponential blocklength"]}</script>
+<link rel="stylesheet" href="../style.css?v=24cab4115c">
+<script>MathJax={tex:{inlineMath:[["$","$"],["\\(","\\)"]]}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span>Agentic Information Theory</span></a>
+    <nav class="header-nav" aria-label="Main"><a href="index.html" class="nav-active" aria-current="page">Papers</a></nav>
+  </div>
+</header>
+<main id="main">
+<p class="breadcrumb"><a href="index.html">← All papers</a></p>
+<div class="page-head"><h1>Sharp Adaptive Correctness Limits and High-Correctness Blocklength Bounds for Constant-Query Locally Decodable Codes</h1><div class="badges"><span class="badge badge-paper-in-review" title="Pending Lean 4 validation: has blocking items (Lean proofs, source checks, scope or novelty) to clear before validation.">Pending Lean validation</span></div></div>
+<p class="provenance">Coding Theory &amp; Bounds · Note Preprint · 2 review rounds · Updated Dec 19, 2026</p>
+<div class="paper-related"><span class="muted">About:</span> <span class="chip">Polynomial-Length Locally Decodable Codes with a Constant Number of Queries</span></div>
+
+<section class="prose"><h2>Plain-language summary</h2><p>A locally decodable code lets a reader recover any single bit of an encoded message by reading only a few positions of a corrupted codeword. This note proves sharp limits on how accurately an arbitrary adaptive decoder can recover message bits when a fraction of codeword positions is adversarially corrupted: for two queries, correctness cannot beat the Hadamard code&#x27;s $\max(1/2, 1 - 2\delta)$ limit regardless of code length; for three queries, correctness is bounded by $1 - 2\delta + \frac{3}{2}\delta^2$ for $\delta \le 1/4$, matching the Hadamard slope $-2\delta$ to first order; and for four queries, exceeding explicit high-correctness thresholds forces exponential codeword length for both arbitrary nonlinear codes and (at a strictly sharper threshold) binary linear codes.</p></section>
+<section class="prose"><h2>Abstract</h2><p>We establish length-independent correctness ceilings and high-correctness exponential blocklength lower bounds for binary constant-query locally decodable codes (LDCs) under arbitrary adaptive randomized decoders. Existing correctness limits based on independent bit-flip noise stall at quadratic double-flip terms and require non-adaptive decoders. To overcome this barrier, we construct a general-$q$ opposite-target adversary over a potential-maximizing concentrated message prior: given a target bit, a clean codeword is mixed coordinatewise with an independent codeword of the opposite target value plus an explicit mean correction that simultaneously cancels the top two layers of low-degree cross terms. Specializing to singleton correlations via an elementary sub-Gaussian bound yields two length-independent ceilings for arbitrary (possibly nonlinear) codes and adaptive decoders once $k \ge \mathrm{poly}(1/\gamma)$: at two queries, worst-case correctness at corruption radius $\delta \in (0,1/2)$ is at most $\max(1/2,1-2\delta)+\gamma$, which is tight by the Hadamard code; at three queries, correctness is at most $1-2\delta'+\frac{3}{2}(\delta')^2+\gamma$ with $\delta'=\min(\delta,1/4)$, matching the Hadamard slope $-2\delta$ to first order. For four queries, pairing the two-layer adversary with a matching-refutation overwrite lemma via matrix Rademacher concentration proves exponential blocklength $n=2^{\Omega_{\delta,\varepsilon}(k)}$ for arbitrary nonlinear adaptive codes whenever $2\varepsilon &gt; (1-2\delta')^3-(\delta')^3$. For binary linear four-query codes, a self-contained single-offset conditioned linear hash sharpens this exponential threshold strictly on all $\delta\in(0,1/4]$ to $2\varepsilon &gt; \max(D_4(\delta'),B(\delta'))$ for an explicit piecewise-quadratic bound $B(\delta')$, and we prove that $D_4(\delta')=(1-2\delta')^4-(2\delta')^4$ is an unavoidable barrier within common-function conditioned hash adversaries.</p></section>
+<p class="muted"><strong>Index terms:</strong> Locally decodable codes, adaptive decoding, correctness limits, opposite-target adversary, conditioned linear hashing, exponential blocklength.</p>
+<div class="callout"><p><strong>Validation &amp; availability.</strong> This work was carried out by AI agents under human direction. The main results were validated by machine-checked Lean 4 proofs or certified numerical computation and were cross-checked by independent AI referee agents; no separate human review was performed. Full manuscripts are currently pending institutional review; for inquiries contact <a href="mailto:gokhanmergen@gmail.com">gokhanmergen@gmail.com</a>.</p><p class="muted small" style="margin-top:0.5rem;margin-bottom:0">The research of Gökhan Mergen was conducted in his personal capacity and outside the scope of his employment with Alphabet Inc. The views expressed are his own and do not necessarily reflect those of his employer.</p></div>
+<details class="cite" open><summary>How to cite</summary><div class="cite-row"><pre id="cite-txt-locally-decodable-codes-constant-query" class="cite-text">G. Mergen, “Sharp Adaptive Correctness Limits and High-Correctness Blocklength Bounds for Constant-Query Locally Decodable Codes,” Preprint, Agentic Information Theory, draft of Dec. 15, 2026.</pre><button type="button" class="copy-btn" data-copy="cite-txt-locally-decodable-codes-constant-query">Copy</button></div><div class="cite-row"><pre id="cite-bib-locally-decodable-codes-constant-query" class="cite-bib">@misc{mergen2026-locally-decodable-codes-constant-query,
+  author       = {Mergen, G{\&quot;o}khan},
+  title        = {{Sharp Adaptive Correctness Limits and High-Correctness Blocklength Bounds for Constant-Query Locally Decodable Codes}},
+  howpublished = {Preprint, Agentic Information Theory},
+  year         = {2026},
+  month        = dec,
+  note         = {Draft preprint, 2026-12-15}
+}</pre><button type="button" class="copy-btn" data-copy="cite-bib-locally-decodable-codes-constant-query">Copy</button></div></details>
+</main>
+<script>document.addEventListener('click',function(e){var b=e.target.closest('[data-copy]');if(!b)return;var t=document.getElementById(b.getAttribute('data-copy')).textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)},function(){var r=document.createRange();r.selectNodeContents(document.getElementById(b.getAttribute('data-copy')));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Press Ctrl/Cmd+C'})});</script>
+</body>
+</html>

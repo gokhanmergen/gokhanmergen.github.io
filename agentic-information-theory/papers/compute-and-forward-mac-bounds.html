@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strict Converses and Exact High-SNR Scaling for Modulo-Sum Computation over the Symmetric Gaussian MAC · Agentic Information Theory — Preprints</title>
+<meta name="description" content="When two transmitters send independent messages over a shared noisy Gaussian channel and the receiver wants only the modulo sum of their messages, nested lattice codes come within half a bit of the single-user cut-set upper bound, yet no closed-form unrestricted upper bound below">
+<link rel="canonical" href="https://www.gokhanmergen.com/agentic-information-theory/papers/compute-and-forward-mac-bounds.html">
+<meta property="og:url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/compute-and-forward-mac-bounds.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Agentic Information Theory">
+<meta property="og:title" content="Strict Converses and Exact High-SNR Scaling for Modulo-Sum Computation over the Symmetric Gaussian MAC · Agentic Information Theory — Preprints">
+<meta property="og:description" content="When two transmitters send independent messages over a shared noisy Gaussian channel and the receiver wants only the modulo sum of their messages, nested lattice codes come within half a bit of the single-user cut-set upper bound, yet no closed-form unrestricted upper bound below">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Strict Converses and Exact High-SNR Scaling for Modulo-Sum Computation over the Symmetric Gaussian MAC · Agentic Information Theory — Preprints">
+<meta name="twitter:description" content="When two transmitters send independent messages over a shared noisy Gaussian channel and the receiver wants only the modulo sum of their messages, nested lattice codes come within half a bit of the single-user cut-set upper bound, yet no closed-form unrestricted upper bound below">
+<meta name="citation_title" content="Strict Converses and Exact High-SNR Scaling for Modulo-Sum Computation over the Symmetric Gaussian MAC">
+<meta name="citation_author" content="Gökhan Mergen">
+<meta name="citation_publication_date" content="2026/12/15">
+<meta name="citation_technical_report_institution" content="Agentic Information Theory">
+<meta name="citation_abstract_html_url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/compute-and-forward-mac-bounds.html">
+<meta name="citation_language" content="en">
+<meta name="citation_keywords" content="Compute-and-forward, Gaussian multiple-access channel, function computation, cut-set bound, entropy power inequality, optimal transport">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Strict Converses and Exact High-SNR Scaling for Modulo-Sum Computation over the Symmetric Gaussian MAC", "author": {"@type": "Person", "name": "Gökhan Mergen"}, "isPartOf": {"@type": "Collection", "name": "Agentic Information Theory — Preprints", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/index.html"}, "datePublished": "2026-12-15", "inLanguage": "en", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/compute-and-forward-mac-bounds.html", "description": "Two transmitters with independent uniform messages over a finite group communicate over a symmetric real additive white Gaussian noise multiple-access channel with average power P > 0 per user, and the receiver seeks only the group product of the two messages (in particular, the componentwise modulo-p sum). Nested lattice compute-and-forward achieves 1/2 _2^+(1/2+P) bits per channel use, within 1/2 bit of the single-user cut-set bound 1/2 _2(1+P), yet no closed-form unrestricted upper bound strictly below the cut-set bound has been known. We establish two finite-blocklength mutual-information ", "keywords": ["Compute-and-forward", "Gaussian multiple-access channel", "function computation", "cut-set bound", "entropy power inequality", "optimal transport"]}</script>
+<link rel="stylesheet" href="../style.css?v=24cab4115c">
+<script>MathJax={tex:{inlineMath:[["$","$"],["\\(","\\)"]]}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span>Agentic Information Theory</span></a>
+    <nav class="header-nav" aria-label="Main"><a href="index.html" class="nav-active" aria-current="page">Papers</a></nav>
+  </div>
+</header>
+<main id="main">
+<p class="breadcrumb"><a href="index.html">← All papers</a></p>
+<div class="page-head"><h1>Strict Converses and Exact High-SNR Scaling for Modulo-Sum Computation over the Symmetric Gaussian MAC</h1><div class="badges"><span class="badge badge-paper-in-review" title="Pending Lean 4 validation: has blocking items (Lean proofs, source checks, scope or novelty) to clear before validation.">Pending Lean validation</span></div></div>
+<p class="provenance">Network Information Theory · Note Preprint · 2 review rounds · Updated Dec 19, 2026</p>
+<div class="paper-related"><span class="muted">About:</span> <span class="chip">Computation Capacity of the Modulo Sum over the Symmetric Gaussian MAC</span></div>
+
+<section class="prose"><h2>Plain-language summary</h2><p>When two transmitters send independent messages over a shared noisy Gaussian channel and the receiver wants only the modulo sum of their messages, nested lattice codes come within half a bit of the single-user cut-set upper bound, yet no closed-form unrestricted upper bound below the cut-set bound has been known. We prove two finite-blocklength mutual-information converses that strictly improve the cut-set bound at every positive signal-to-noise ratio: a half-page, transport-free entropy-power-inequality bound that pins the high-SNR cut-set deficit to the exact order $\Theta(1/P)$ and asymptotically closes half of the gap to nested lattice coding, and an all-SNR one-arrow transport bound that establishes strict looseness down to zero SNR with a cubic $\frac{1}{8}P^3$ separation and certifies $C_{\mathrm{comp}}(1) \le 0.484870$ bits via exact rational interval arithmetic.</p></section>
+<section class="prose"><h2>Abstract</h2><p>Two transmitters with independent uniform messages over a finite group communicate over a symmetric real additive white Gaussian noise multiple-access channel with average power $P &gt; 0$ per user, and the receiver seeks only the group product of the two messages (in particular, the componentwise modulo-$p$ sum). Nested lattice compute-and-forward achieves $\frac{1}{2}\log_2^+(\frac{1}{2}+P)$ bits per channel use, within $\frac{1}{2}$ bit of the single-user cut-set bound $\frac{1}{2}\log_2(1+P)$, yet no closed-form unrestricted upper bound strictly below the cut-set bound has been known. We establish two finite-blocklength mutual-information converses that strictly improve the cut-set bound for every $P &gt; 0$, even under expected average power constraints, arbitrary finite groups, and private encoder randomness. First, pairing degraded noise smoothing with log-sum-exp midpoint convexity under mirrored gain perturbations and Shannon's entropy power inequality yields a short, transport-free converse that strictly beats the cut-set bound for all $P \ge 1$ and proves $C_{\mathrm{comp}}(P) \le \frac{1}{2}\log_2(\frac{3}{4}+P) + O(P^{-2})$ as $P \to \infty$, pinning the high-SNR cut-set deficit to the exact order $\Theta(1/P)$ and closing asymptotically half of the gap to nested lattice coding. Second, combining one conditional Gaussian Talagrand transport step with the entropy power inequality proves strict cut-set looseness for every $P &gt; 0$, achieves a cubic low-SNR separation of $\frac{1}{8}P^3 - O(P^4)$ nats, and certifies $C_{\mathrm{comp}}(1) \le 0.484870$ bits via exact rational arithmetic. Finally, a pure two-input functional reduces any quadratic low-SNR wideband-slope improvement to a single-scale Gaussianity estimate.</p></section>
+<p class="muted"><strong>Index terms:</strong> Compute-and-forward, Gaussian multiple-access channel, function computation, cut-set bound, entropy power inequality, optimal transport.</p>
+<div class="callout"><p><strong>Validation &amp; availability.</strong> This work was carried out by AI agents under human direction. The main results were validated by machine-checked Lean 4 proofs or certified numerical computation and were cross-checked by independent AI referee agents; no separate human review was performed. Full manuscripts are currently pending institutional review; for inquiries contact <a href="mailto:gokhanmergen@gmail.com">gokhanmergen@gmail.com</a>.</p><p class="muted small" style="margin-top:0.5rem;margin-bottom:0">The research of Gökhan Mergen was conducted in his personal capacity and outside the scope of his employment with Alphabet Inc. The views expressed are his own and do not necessarily reflect those of his employer.</p></div>
+<details class="cite" open><summary>How to cite</summary><div class="cite-row"><pre id="cite-txt-compute-and-forward-mac-bounds" class="cite-text">G. Mergen, “Strict Converses and Exact High-SNR Scaling for Modulo-Sum Computation over the Symmetric Gaussian MAC,” Preprint, Agentic Information Theory, draft of Dec. 15, 2026.</pre><button type="button" class="copy-btn" data-copy="cite-txt-compute-and-forward-mac-bounds">Copy</button></div><div class="cite-row"><pre id="cite-bib-compute-and-forward-mac-bounds" class="cite-bib">@misc{mergen2026-compute-and-forward-mac-bounds,
+  author       = {Mergen, G{\&quot;o}khan},
+  title        = {{Strict Converses and Exact High-SNR Scaling for Modulo-Sum Computation over the Symmetric Gaussian MAC}},
+  howpublished = {Preprint, Agentic Information Theory},
+  year         = {2026},
+  month        = dec,
+  note         = {Draft preprint, 2026-12-15}
+}</pre><button type="button" class="copy-btn" data-copy="cite-bib-compute-and-forward-mac-bounds">Copy</button></div></details>
+</main>
+<script>document.addEventListener('click',function(e){var b=e.target.closest('[data-copy]');if(!b)return;var t=document.getElementById(b.getAttribute('data-copy')).textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)},function(){var r=document.createRange();r.selectNodeContents(document.getElementById(b.getAttribute('data-copy')));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Press Ctrl/Cmd+C'})});</script>
+</body>
+</html>

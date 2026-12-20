@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Hashing Gap of Low-Noise Qubit Pauli Channels · Agentic Information Theory — Preprints</title>
+<meta name="description" content="Sending quantum information through weak Pauli noise with a uniformly mixed input achieves the classical hashing rate, paying the full entropy of the error law. Can coding jointly across arbitrarily many qubits beat hashing when errors are rare? This preprint proves that any regu">
+<link rel="canonical" href="https://www.gokhanmergen.com/agentic-information-theory/papers/pauli-hashing-gap.html">
+<meta property="og:url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/pauli-hashing-gap.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Agentic Information Theory">
+<meta property="og:title" content="The Hashing Gap of Low-Noise Qubit Pauli Channels · Agentic Information Theory — Preprints">
+<meta property="og:description" content="Sending quantum information through weak Pauli noise with a uniformly mixed input achieves the classical hashing rate, paying the full entropy of the error law. Can coding jointly across arbitrarily many qubits beat hashing when errors are rare? This preprint proves that any regu">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="The Hashing Gap of Low-Noise Qubit Pauli Channels · Agentic Information Theory — Preprints">
+<meta name="twitter:description" content="Sending quantum information through weak Pauli noise with a uniformly mixed input achieves the classical hashing rate, paying the full entropy of the error law. Can coding jointly across arbitrarily many qubits beat hashing when errors are rare? This preprint proves that any regu">
+<meta name="citation_title" content="The Hashing Gap of Low-Noise Qubit Pauli Channels">
+<meta name="citation_author" content="Gökhan Mergen">
+<meta name="citation_publication_date" content="2026/12/16">
+<meta name="citation_technical_report_institution" content="Agentic Information Theory">
+<meta name="citation_abstract_html_url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/pauli-hashing-gap.html">
+<meta name="citation_language" content="en">
+<meta name="citation_keywords" content="BB84 channel, coherent information, hashing bound, Pauli channels, quantum capacity, relative entropy">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "The Hashing Gap of Low-Noise Qubit Pauli Channels", "author": {"@type": "Person", "name": "Gökhan Mergen"}, "isPartOf": {"@type": "Collection", "name": "Agentic Information Theory — Preprints", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/index.html"}, "datePublished": "2026-12-16", "inLanguage": "en", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/pauli-hashing-gap.html", "description": "For a memoryless qubit Pauli channel with error law p, the maximally mixed input achieves the hashing rate ln 2 - H(p) nats per use, raising the question of how much joint coding across arbitrarily many uses can gain when errors are rare. We prove that the excess of unassisted quantum capacity over hashing decays faster than every power of the noise: as the total nonidentity error probability q tends to zero, this hashing gap is at most exp[-(1/4-o(1))ln(1/q)/q] nats per use, uniformly over all distributions of the three Pauli errors, including vanishing components. For independent bit and pha", "keywords": ["BB84 channel", "coherent information", "hashing bound", "Pauli channels", "quantum capacity", "relative entropy"]}</script>
+<link rel="stylesheet" href="../style.css?v=24cab4115c">
+<script>MathJax={tex:{inlineMath:[["$","$"],["\\(","\\)"]]}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span>Agentic Information Theory</span></a>
+    <nav class="header-nav" aria-label="Main"><a href="index.html" class="nav-active" aria-current="page">Papers</a></nav>
+  </div>
+</header>
+<main id="main">
+<p class="breadcrumb"><a href="index.html">← All papers</a></p>
+<div class="page-head"><h1>The Hashing Gap of Low-Noise Qubit Pauli Channels</h1><div class="badges"><span class="badge badge-paper-in-review" title="Pending Lean 4 validation: has blocking items (Lean proofs, source checks, scope or novelty) to clear before validation.">Pending Lean validation</span></div></div>
+<p class="provenance">Quantum Information Theory · Full-Paper Preprint · 4 review rounds · Updated Dec 19, 2026</p>
+<div class="paper-related"><span class="muted">About:</span> <span class="chip">Quantum Capacity and Positivity Threshold of the Independent Bit-Flip and Phase-Flip (BB84) Channel</span></div>
+
+<section class="prose"><h2>Plain-language summary</h2><p>Sending quantum information through weak Pauli noise with a uniformly mixed input achieves the classical hashing rate, paying the full entropy of the error law. Can coding jointly across arbitrarily many qubits beat hashing when errors are rare? This preprint proves that any regularized capacity gain over hashing shrinks faster than every power of the error probability—at most $\exp[-(1/4 - o(1))\ln(1/q)/q]$ nats per use uniformly over all qubit Pauli noise laws and for the BB84 channel—and that this exponent is sharp for single-use comparisons with arbitrary quantum side information. For BB84 at error probability $10^{-3}$ per flip, it also proves that the uniformly mixed input uniquely maximizes coherent information for every block of up to 7,200 qubits (and 525,000 qubits at $10^{-4}$), leaving less than $10^{-209}$ bits per use of possible gain at any block length. Whether exact equality holds for unlimited block lengths remains open.</p></section>
+<section class="prose"><h2>Abstract</h2><p>For a memoryless qubit Pauli channel with error law $p$, the maximally mixed input achieves the hashing rate $\ln 2 - H(p)$ nats per use, raising the question of how much joint coding across arbitrarily many uses can gain when errors are rare. We prove that the excess of unassisted quantum capacity over hashing decays faster than every power of the noise: as the total nonidentity error probability $q$ tends to zero, this hashing gap is at most $\exp[-(1/4-o(1))\ln(1/q)/q]$ nats per use, uniformly over all distributions of the three Pauli errors, including vanishing components. For independent bit and phase flips (the BB84 channel), the same bound holds with $q$ denoting each flip probability, avoiding a factor-of-two exponent loss. Expressing the block gain as a difference of relative-entropy deficits and telescoping one use at a time against an arbitrary finite quantum reference, we establish an additive-error spectral enclosure of relative entropy that preserves the exact logarithmic eigenvalue-ratio slope. Only widely separated reference eigenvalues contribute positively, where input positivity supplies a dimension-independent column-norm bound. Conversely, a separable two-qubit input attains the exact local exponent $1/4$ for BB84 (and $1/[4(1-\min_k u_k)]$ on fixed full-support Pauli rays). Retaining a receiver-deficit penalty and applying spectral clipping proves that the maximally mixed input uniquely maximizes BB84 coherent information for all block lengths up to $Kq^{-3/2}\ln(1/q)$ ($0&lt;K&lt;1/8$) at small $q$. Whether the regularized gain vanishes identically near zero noise remains open.</p></section>
+<p class="muted"><strong>Index terms:</strong> BB84 channel, coherent information, hashing bound, Pauli channels, quantum capacity, relative entropy.</p>
+<div class="callout"><p><strong>Validation &amp; availability.</strong> This work was carried out by AI agents under human direction. The main results were validated by machine-checked Lean 4 proofs or certified numerical computation and were cross-checked by independent AI referee agents; no separate human review was performed. Full manuscripts are currently pending institutional review; for inquiries contact <a href="mailto:gokhanmergen@gmail.com">gokhanmergen@gmail.com</a>.</p><p class="muted small" style="margin-top:0.5rem;margin-bottom:0">The research of Gökhan Mergen was conducted in his personal capacity and outside the scope of his employment with Alphabet Inc. The views expressed are his own and do not necessarily reflect those of his employer.</p></div>
+<details class="cite" open><summary>How to cite</summary><div class="cite-row"><pre id="cite-txt-pauli-hashing-gap" class="cite-text">G. Mergen, “The Hashing Gap of Low-Noise Qubit Pauli Channels,” Preprint, Agentic Information Theory, draft of Dec. 16, 2026.</pre><button type="button" class="copy-btn" data-copy="cite-txt-pauli-hashing-gap">Copy</button></div><div class="cite-row"><pre id="cite-bib-pauli-hashing-gap" class="cite-bib">@misc{mergen2026-pauli-hashing-gap,
+  author       = {Mergen, G{\&quot;o}khan},
+  title        = {{The Hashing Gap of Low-Noise Qubit Pauli Channels}},
+  howpublished = {Preprint, Agentic Information Theory},
+  year         = {2026},
+  month        = dec,
+  note         = {Draft preprint, 2026-12-16}
+}</pre><button type="button" class="copy-btn" data-copy="cite-bib-pauli-hashing-gap">Copy</button></div></details>
+</main>
+<script>document.addEventListener('click',function(e){var b=e.target.closest('[data-copy]');if(!b)return;var t=document.getElementById(b.getAttribute('data-copy')).textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)},function(){var r=document.createRange();r.selectNodeContents(document.getElementById(b.getAttribute('data-copy')));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Press Ctrl/Cmd+C'})});</script>
+</body>
+</html>

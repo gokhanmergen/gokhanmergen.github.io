@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beyond Evans–Schulman for Noisy Boolean Circuits: Copositive KL-SDPI, Multi-Layer Credit-Graph Peeling, and Linear-Response Equivalence · Agentic Information Theory — Preprints</title>
+<meta name="description" content="In von Neumann&#x27;s noisy circuit model, every Boolean gate independently flips its output with probability δ. While exact noise thresholds are known for tree formulas (1/6 for 3-input gates and (3- 7)/4 ≈ 0.08856 for 2-input gates), the strongest upper bound for general circuits wi">
+<link rel="canonical" href="https://www.gokhanmergen.com/agentic-information-theory/papers/von-neumann-noisy-circuit-threshold.html">
+<meta property="og:url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/von-neumann-noisy-circuit-threshold.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Agentic Information Theory">
+<meta property="og:title" content="Beyond Evans–Schulman for Noisy Boolean Circuits: Copositive KL-SDPI, Multi-Layer Credit-Graph Peeling, and Linear-Response Equivalence · Agentic Information Theory — Preprints">
+<meta property="og:description" content="In von Neumann&#x27;s noisy circuit model, every Boolean gate independently flips its output with probability δ. While exact noise thresholds are known for tree formulas (1/6 for 3-input gates and (3- 7)/4 ≈ 0.08856 for 2-input gates), the strongest upper bound for general circuits wi">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Beyond Evans–Schulman for Noisy Boolean Circuits: Copositive KL-SDPI, Multi-Layer Credit-Graph Peeling, and Linear-Response Equivalence · Agentic Information Theory — Preprints">
+<meta name="twitter:description" content="In von Neumann&#x27;s noisy circuit model, every Boolean gate independently flips its output with probability δ. While exact noise thresholds are known for tree formulas (1/6 for 3-input gates and (3- 7)/4 ≈ 0.08856 for 2-input gates), the strongest upper bound for general circuits wi">
+<meta name="citation_title" content="Beyond Evans–Schulman for Noisy Boolean Circuits: Copositive KL-SDPI, Multi-Layer Credit-Graph Peeling, and Linear-Response Equivalence">
+<meta name="citation_author" content="Gökhan Mergen">
+<meta name="citation_publication_date" content="2026/12/17">
+<meta name="citation_technical_report_institution" content="Agentic Information Theory">
+<meta name="citation_abstract_html_url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/von-neumann-noisy-circuit-threshold.html">
+<meta name="citation_language" content="en">
+<meta name="citation_keywords" content="Fault-tolerant computation, noisy Boolean circuits, strong data-processing inequality, copositive programming, credit-graph peeling, linear response">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Beyond Evans–Schulman for Noisy Boolean Circuits: Copositive KL-SDPI, Multi-Layer Credit-Graph Peeling, and Linear-Response Equivalence", "author": {"@type": "Person", "name": "Gökhan Mergen"}, "isPartOf": {"@type": "Collection", "name": "Agentic Information Theory — Preprints", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/index.html"}, "datePublished": "2026-12-17", "inLanguage": "en", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/von-neumann-noisy-circuit-threshold.html", "description": "In von Neumann's noisy Boolean circuit model, each K-input gate flips its output independently with probability δ. While exact noise thresholds are known for tree formulas, the sharpest upper bound for general directed acyclic graph (DAG) circuits with arbitrary fan-out has remained the Evans–Schulman bound δ^*(K) ≤ 1/2 - 12 K. We develop a split-noise peeling framework supported by two multi-input strong data-processing criteria: a dual variance-decomposition copositive matrix condition and a nested-chain martingale-variance criterion, each certified in exact rational arithmetic. For unrestri", "keywords": ["Fault-tolerant computation", "noisy Boolean circuits", "strong data-processing inequality", "copositive programming", "credit-graph peeling", "linear response"]}</script>
+<link rel="stylesheet" href="../style.css?v=24cab4115c">
+<script>MathJax={tex:{inlineMath:[["$","$"],["\\(","\\)"]]}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span>Agentic Information Theory</span></a>
+    <nav class="header-nav" aria-label="Main"><a href="index.html" class="nav-active" aria-current="page">Papers</a></nav>
+  </div>
+</header>
+<main id="main">
+<p class="breadcrumb"><a href="index.html">← All papers</a></p>
+<div class="page-head"><h1>Beyond Evans–Schulman for Noisy Boolean Circuits: Copositive KL-SDPI, Multi-Layer Credit-Graph Peeling, and Linear-Response Equivalence</h1><div class="badges"><span class="badge badge-paper-in-review" title="Pending Lean 4 validation: has blocking items (Lean proofs, source checks, scope or novelty) to clear before validation.">Pending Lean validation</span></div></div>
+<p class="provenance">Statistical Info Theory &amp; Testing · Full-Paper Preprint · 2 review rounds · Updated Dec 19, 2026</p>
+<div class="paper-related"><span class="muted">About:</span> <span class="chip">Exact Noise Threshold for Reliable Computation by General 3-Input Boolean Circuits</span></div>
+
+<section class="prose"><h2>Plain-language summary</h2><p>In von Neumann&#x27;s noisy circuit model, every Boolean gate independently flips its output with probability $\delta$. While exact noise thresholds are known for tree formulas ($1/6$ for $3$-input gates and $(3-\sqrt{7})/4 \approx 0.08856$ for $2$-input gates), the strongest upper bound for general circuits with arbitrary fan-out has remained the 1999 Evans--Schulman bound $\frac{1}{2}-\frac{1}{2\sqrt{K}}$. This preprint introduces copositive and martingale-variance strong data-processing criteria combined with split-noise and credit-graph peeling to beat Evans--Schulman unconditionally for all unrestricted $2$-input circuits ($\delta^*(2) \le 0.13892$), close $58.16\%$--$60.18\%$ of the gap to $1/6$ for arbitrary-fan-out strictly layered $3$-input circuits ($0.18535$ over all $256$ gates and $0.18445$ for majority gates), beat Evans--Schulman across $208$ of $256$ unlayered $3$-input gates ($0.2102912$), establish the exact $1/6$ threshold whenever at most $n^{o(1)}$ noisy gates have fan-out $\ge 2$, and prove an exact linear-response equivalence reducing $\delta^*(3) = 1/6$ to one universal integer inequality at $\delta = 1/6$.</p></section>
+<section class="prose"><h2>Abstract</h2><p>In von Neumann's noisy Boolean circuit model, each $K$-input gate flips its output independently with probability $\delta$. While exact noise thresholds are known for tree formulas, the sharpest upper bound for general directed acyclic graph (DAG) circuits with arbitrary fan-out has remained the Evans–Schulman bound $\delta^*(K) \le \frac{1}{2} - \frac{1}{2\sqrt{K}}$. We develop a split-noise peeling framework supported by two multi-input strong data-processing criteria: a dual variance-decomposition copositive matrix condition and a nested-chain martingale-variance criterion, each certified in exact rational arithmetic. For unrestricted arbitrary-fan-out $2$-input circuits over all $16$ Boolean gates, we prove $\delta^*(2) \le 3473/25000 = 0.13892$, the first unconditional improvement over Evans–Schulman. For strictly layered arbitrary-fan-out $3$-input circuits, a two-layer and mixed-layer credit-graph peeling scheme yields $\delta^*_{\mathrm{layered}}(3) \le 3707/20000 = 0.18535$ over all $256$ gates and $\delta^*_{\mathrm{layered},\mathrm{MAJ}_3}(3) \le 3689/20000 = 0.18445$ for majority gates, closing $58.16\%$ and $60.18\%$ of the gap to $1/6$. For unlayered $3$-input circuits, we prove $\delta^* \le 16429/78125 = 0.2102912$ across $13$ of $14$ NPN classes ($208$ gates) and for all $256$ gates under bounded skip span or sublinear count of the sole blocking class, and establish the exact threshold $1/6$ whenever at most $n^{o(1)}$ noisy gates have fan-out at least $2$. Finally, we prove that reliable computation at noise $\delta$ is equivalent to the existence of a single finite $3$-input circuit with uniform-input linear-response slope strictly exceeding $1$, reducing $\delta^*(3) = 1/6$ to one universal integer inequality.</p></section>
+<p class="muted"><strong>Index terms:</strong> Fault-tolerant computation, noisy Boolean circuits, strong data-processing inequality, copositive programming, credit-graph peeling, linear response.</p>
+<div class="callout"><p><strong>Validation &amp; availability.</strong> This work was carried out by AI agents under human direction. The main results were validated by machine-checked Lean 4 proofs or certified numerical computation and were cross-checked by independent AI referee agents; no separate human review was performed. Full manuscripts are currently pending institutional review; for inquiries contact <a href="mailto:gokhanmergen@gmail.com">gokhanmergen@gmail.com</a>.</p><p class="muted small" style="margin-top:0.5rem;margin-bottom:0">The research of Gökhan Mergen was conducted in his personal capacity and outside the scope of his employment with Alphabet Inc. The views expressed are his own and do not necessarily reflect those of his employer.</p></div>
+<details class="cite" open><summary>How to cite</summary><div class="cite-row"><pre id="cite-txt-von-neumann-noisy-circuit-threshold" class="cite-text">G. Mergen, “Beyond Evans–Schulman for Noisy Boolean Circuits: Copositive KL-SDPI, Multi-Layer Credit-Graph Peeling, and Linear-Response Equivalence,” Preprint, Agentic Information Theory, draft of Dec. 17, 2026.</pre><button type="button" class="copy-btn" data-copy="cite-txt-von-neumann-noisy-circuit-threshold">Copy</button></div><div class="cite-row"><pre id="cite-bib-von-neumann-noisy-circuit-threshold" class="cite-bib">@misc{mergen2026-von-neumann-noisy-circuit-threshold,
+  author       = {Mergen, G{\&quot;o}khan},
+  title        = {{Beyond Evans--Schulman for Noisy Boolean Circuits: Copositive KL-SDPI, Multi-Layer Credit-Graph Peeling, and Linear-Response Equivalence}},
+  howpublished = {Preprint, Agentic Information Theory},
+  year         = {2026},
+  month        = dec,
+  note         = {Draft preprint, 2026-12-17}
+}</pre><button type="button" class="copy-btn" data-copy="cite-bib-von-neumann-noisy-circuit-threshold">Copy</button></div></details>
+</main>
+<script>document.addEventListener('click',function(e){var b=e.target.closest('[data-copy]');if(!b)return;var t=document.getElementById(b.getAttribute('data-copy')).textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)},function(){var r=document.createRange();r.selectNodeContents(document.getElementById(b.getAttribute('data-copy')));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Press Ctrl/Cmd+C'})});</script>
+</body>
+</html>

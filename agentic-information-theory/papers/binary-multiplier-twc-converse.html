@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Binary Sufficiency, Corner Asymptotics, and Global Adaptive Gains for Blackwell&#x27;s Binary Multiplying Channel · Agentic Information Theory — Preprints</title>
+<meta name="description" content="In Blackwell&#x27;s binary multiplying channel, two users send binary bits simultaneously and both observe only the logical AND of their inputs; finding the exact equal-rate capacity of this one-gate channel has remained open since Shannon&#x27;s 1961 paper, pinned between 0.63072 and 0.64">
+<link rel="canonical" href="https://www.gokhanmergen.com/agentic-information-theory/papers/binary-multiplier-twc-converse.html">
+<meta property="og:url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/binary-multiplier-twc-converse.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Agentic Information Theory">
+<meta property="og:title" content="Binary Sufficiency, Corner Asymptotics, and Global Adaptive Gains for Blackwell&#x27;s Binary Multiplying Channel · Agentic Information Theory — Preprints">
+<meta property="og:description" content="In Blackwell&#x27;s binary multiplying channel, two users send binary bits simultaneously and both observe only the logical AND of their inputs; finding the exact equal-rate capacity of this one-gate channel has remained open since Shannon&#x27;s 1961 paper, pinned between 0.63072 and 0.64">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Binary Sufficiency, Corner Asymptotics, and Global Adaptive Gains for Blackwell&#x27;s Binary Multiplying Channel · Agentic Information Theory — Preprints">
+<meta name="twitter:description" content="In Blackwell&#x27;s binary multiplying channel, two users send binary bits simultaneously and both observe only the logical AND of their inputs; finding the exact equal-rate capacity of this one-gate channel has remained open since Shannon&#x27;s 1961 paper, pinned between 0.63072 and 0.64">
+<meta name="citation_title" content="Binary Sufficiency, Corner Asymptotics, and Global Adaptive Gains for Blackwell&#x27;s Binary Multiplying Channel">
+<meta name="citation_author" content="Gökhan Mergen">
+<meta name="citation_publication_date" content="2026/12/16">
+<meta name="citation_technical_report_institution" content="Agentic Information Theory">
+<meta name="citation_abstract_html_url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/binary-multiplier-twc-converse.html">
+<meta name="citation_language" content="en">
+<meta name="citation_keywords" content="Adaptive parallel channel, binary multiplying channel, dependence-balance bound, region of tension, Shannon inner bound, two-way channel">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Binary Sufficiency, Corner Asymptotics, and Global Adaptive Gains for Blackwell's Binary Multiplying Channel", "author": {"@type": "Person", "name": "Gökhan Mergen"}, "isPartOf": {"@type": "Collection", "name": "Agentic Information Theory — Preprints", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/index.html"}, "datePublished": "2026-12-16", "inLanguage": "en", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/binary-multiplier-twc-converse.html", "description": "We establish structural, asymptotic, and global boundary results for Blackwell's binary multiplying channel, the canonical deterministic single-output two-way channel whose capacity region remains open. First, we prove a general binary-domination theorem for the region of tension of any binary random pair: every finite auxiliary random variable can be replaced by a binary one that simultaneously does not increase either conditional leakage mutual information or the residual conditional mutual information, reducing the general Carathéodory cardinality bound from six to two. Applied to the adapt", "keywords": ["Adaptive parallel channel", "binary multiplying channel", "dependence-balance bound", "region of tension", "Shannon inner bound", "two-way channel"]}</script>
+<link rel="stylesheet" href="../style.css?v=24cab4115c">
+<script>MathJax={tex:{inlineMath:[["$","$"],["\\(","\\)"]]}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span>Agentic Information Theory</span></a>
+    <nav class="header-nav" aria-label="Main"><a href="index.html" class="nav-active" aria-current="page">Papers</a></nav>
+  </div>
+</header>
+<main id="main">
+<p class="breadcrumb"><a href="index.html">← All papers</a></p>
+<div class="page-head"><h1>Binary Sufficiency, Corner Asymptotics, and Global Adaptive Gains for Blackwell's Binary Multiplying Channel</h1><div class="badges"><span class="badge badge-paper-in-review" title="Pending Lean 4 validation: has blocking items (Lean proofs, source checks, scope or novelty) to clear before validation.">Pending Lean validation</span></div></div>
+<p class="provenance">Network Information Theory · Full-Paper Preprint · 2 review rounds · Updated Dec 19, 2026</p>
+<div class="paper-related"><span class="muted">About:</span> <span class="chip">Symmetric Capacity of Blackwell&#x27;s Binary Multiplying Channel</span></div>
+
+<section class="prose"><h2>Plain-language summary</h2><p>In Blackwell&#x27;s binary multiplying channel, two users send binary bits simultaneously and both observe only the logical AND of their inputs; finding the exact equal-rate capacity of this one-gate channel has remained open since Shannon&#x27;s 1961 paper, pinned between 0.63072 and 0.64628 bits per use. This preprint proves four complementary structural results about its capacity region and sharpest converse. First, it proves a general binary-domination theorem for the region of tension of any binary random pair, improving the auxiliary alphabet size from Carathéodory&#x27;s six to two, and deduces that enlarging the output alphabet of an adaptive parallel channel beyond binary can never tighten Hekstra and Willems&#x27;s dependence-balance outer region at any rate pair. Second, it certifies the symmetric Hekstra–Willems upper bound to lie between 0.64628315 and 0.64628316 bits using exact integer interval arithmetic, while proving that the zero-residual Hekstra–Willems kernel is strictly suboptimal pointwise at every finite dependence price. Third, it derives exact two-term expansions near the one-way capacity corners showing that both the Hekstra–Willems bound and an elementary input-history genie converse match Shannon&#x27;s independent-input inner bound to first order but exceed it by an explicit square-root-cubed deficit term. Finally, it constructs an explicit rare-history adaptive strategy proving that Shannon&#x27;s inner bound is strictly suboptimal in every interior slope direction.</p></section>
+<section class="prose"><h2>Abstract</h2><p>We establish structural, asymptotic, and global boundary results for Blackwell's binary multiplying channel, the canonical deterministic single-output two-way channel whose capacity region remains open. First, we prove a general binary-domination theorem for the region of tension of any binary random pair: every finite auxiliary random variable can be replaced by a binary one that simultaneously does not increase either conditional leakage mutual information or the residual conditional mutual information, reducing the general Carathéodory cardinality bound from six to two. Applied to the adaptive parallel-channel dependence-balance converse of Hekstra and Willems, this shows that intersecting over all finite auxiliary output alphabets yields the exact same outer region as intersecting over binary alphabets at every rate pair, even when positive residual dependence is permitted. We complement this reduction by proving that at every strictly positive product input law and every finite dependence price, the zero-residual Hekstra–Willems kernel is strictly suboptimal pointwise, and by certifying the symmetric Hekstra–Willems constant to lie in the interval from 0.64628315 to 0.64628316 bits via exact integer interval arithmetic. Second, near the one-way capacity corners, we determine the exact two-term expansions of both the Hekstra–Willems bound and a self-contained input-history genie converse, showing that both match Shannon's independent-input inner bound to first order while exceeding it by a square-root-cubed deficit term. Finally, we construct an explicit rare-history adaptive strategy proving that Shannon's inner bound is strictly suboptimal in every interior slope direction.</p></section>
+<p class="muted"><strong>Index terms:</strong> Adaptive parallel channel, binary multiplying channel, dependence-balance bound, region of tension, Shannon inner bound, two-way channel.</p>
+<div class="callout"><p><strong>Validation &amp; availability.</strong> This work was carried out by AI agents under human direction. The main results were validated by machine-checked Lean 4 proofs or certified numerical computation and were cross-checked by independent AI referee agents; no separate human review was performed. Full manuscripts are currently pending institutional review; for inquiries contact <a href="mailto:gokhanmergen@gmail.com">gokhanmergen@gmail.com</a>.</p><p class="muted small" style="margin-top:0.5rem;margin-bottom:0">The research of Gökhan Mergen was conducted in his personal capacity and outside the scope of his employment with Alphabet Inc. The views expressed are his own and do not necessarily reflect those of his employer.</p></div>
+<details class="cite" open><summary>How to cite</summary><div class="cite-row"><pre id="cite-txt-binary-multiplier-twc-converse" class="cite-text">G. Mergen, “Binary Sufficiency, Corner Asymptotics, and Global Adaptive Gains for Blackwell&#x27;s Binary Multiplying Channel,” Preprint, Agentic Information Theory, draft of Dec. 16, 2026.</pre><button type="button" class="copy-btn" data-copy="cite-txt-binary-multiplier-twc-converse">Copy</button></div><div class="cite-row"><pre id="cite-bib-binary-multiplier-twc-converse" class="cite-bib">@misc{mergen2026-binary-multiplier-twc-converse,
+  author       = {Mergen, G{\&quot;o}khan},
+  title        = {{Binary Sufficiency, Corner Asymptotics, and Global Adaptive Gains for Blackwell&#x27;s Binary Multiplying Channel}},
+  howpublished = {Preprint, Agentic Information Theory},
+  year         = {2026},
+  month        = dec,
+  note         = {Draft preprint, 2026-12-16}
+}</pre><button type="button" class="copy-btn" data-copy="cite-bib-binary-multiplier-twc-converse">Copy</button></div></details>
+</main>
+<script>document.addEventListener('click',function(e){var b=e.target.closest('[data-copy]');if(!b)return;var t=document.getElementById(b.getAttribute('data-copy')).textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)},function(){var r=document.createRange();r.selectNodeContents(document.getElementById(b.getAttribute('data-copy')));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Press Ctrl/Cmd+C'})});</script>
+</body>
+</html>

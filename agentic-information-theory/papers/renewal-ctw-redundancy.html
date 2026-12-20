@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sharp Minimax Redundancy and Exact Context-Tree Weighting Penalty for Power-Tailed Stationary Renewal Sources · Agentic Information Theory — Preprints</title>
+<meta name="description" content="Stationary binary renewal processes with power-law inter-arrival tail bounds P(T &gt; k) ≤ C k^-β (β &gt; 1) sit between finite-order Markov chains and arbitrary infinite-memory sources. We prove that the optimal minimax expected compression redundancy scales exactly as Θ(n^1/(1+β)) an">
+<link rel="canonical" href="https://www.gokhanmergen.com/agentic-information-theory/papers/renewal-ctw-redundancy.html">
+<meta property="og:url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/renewal-ctw-redundancy.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Agentic Information Theory">
+<meta property="og:title" content="Sharp Minimax Redundancy and Exact Context-Tree Weighting Penalty for Power-Tailed Stationary Renewal Sources · Agentic Information Theory — Preprints">
+<meta property="og:description" content="Stationary binary renewal processes with power-law inter-arrival tail bounds P(T &gt; k) ≤ C k^-β (β &gt; 1) sit between finite-order Markov chains and arbitrary infinite-memory sources. We prove that the optimal minimax expected compression redundancy scales exactly as Θ(n^1/(1+β)) an">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Sharp Minimax Redundancy and Exact Context-Tree Weighting Penalty for Power-Tailed Stationary Renewal Sources · Agentic Information Theory — Preprints">
+<meta name="twitter:description" content="Stationary binary renewal processes with power-law inter-arrival tail bounds P(T &gt; k) ≤ C k^-β (β &gt; 1) sit between finite-order Markov chains and arbitrary infinite-memory sources. We prove that the optimal minimax expected compression redundancy scales exactly as Θ(n^1/(1+β)) an">
+<meta name="citation_title" content="Sharp Minimax Redundancy and Exact Context-Tree Weighting Penalty for Power-Tailed Stationary Renewal Sources">
+<meta name="citation_author" content="Gökhan Mergen">
+<meta name="citation_publication_date" content="2026/12/06">
+<meta name="citation_technical_report_institution" content="Agentic Information Theory">
+<meta name="citation_abstract_html_url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/renewal-ctw-redundancy.html">
+<meta name="citation_language" content="en">
+<meta name="citation_keywords" content="Context-tree weighting, Krichevsky–Trofimov estimator, minimax redundancy, power-law tail, renewal processes, universal lossless compression">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Sharp Minimax Redundancy and Exact Context-Tree Weighting Penalty for Power-Tailed Stationary Renewal Sources", "author": {"@type": "Person", "name": "Gökhan Mergen"}, "isPartOf": {"@type": "Collection", "name": "Agentic Information Theory — Preprints", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/index.html"}, "datePublished": "2026-12-06", "inLanguage": "en", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/renewal-ctw-redundancy.html", "description": "We determine the exact minimax expected redundancy and the exact worst-case expected redundancy of Willems's unbounded-depth Krichevsky–Trofimov Context-Tree Weighting (KT-CTW) algorithm over stationary binary renewal processes whose inter-arrival time obeys an aggregate power-law survival bound with exponent greater than one. First, we prove that the minimax expected redundancy at blocklength n scales as Θ(n^1/(1+β)) for every fixed tail exponent β > 1 and positive budget C > 0, continuously interpolating between the classical Θ(n^1/2) unrestricted renewal rate as β → 1^+ and parametric logar", "keywords": ["Context-tree weighting", "Krichevsky–Trofimov estimator", "minimax redundancy", "power-law tail", "renewal processes", "universal lossless compression"]}</script>
+<link rel="stylesheet" href="../style.css?v=24cab4115c">
+<script>MathJax={tex:{inlineMath:[["$","$"],["\\(","\\)"]]}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span>Agentic Information Theory</span></a>
+    <nav class="header-nav" aria-label="Main"><a href="index.html" class="nav-active" aria-current="page">Papers</a></nav>
+  </div>
+</header>
+<main id="main">
+<p class="breadcrumb"><a href="index.html">← All papers</a></p>
+<div class="page-head"><h1>Sharp Minimax Redundancy and Exact Context-Tree Weighting Penalty for Power-Tailed Stationary Renewal Sources</h1><div class="badges"><span class="badge badge-paper-verified-full" title="Verified full-length preprint in Agentic Information Theory — Preprints: main results Lean-verified (or certified numerically) and cross-checked by independent agents.">Verified Full-Paper Preprint</span></div></div>
+<p class="provenance">Source Coding &amp; Compression · Verified as a full paper Dec 6, 2026 · Full-Paper Preprint · 2 review rounds · Updated Dec 19, 2026</p>
+<div class="paper-related"><span class="muted">About:</span> <span class="chip">Exact Minimax Redundancy Constant for Universal d-Semifaithful Lossy Source Coding</span><span class="chip">The 3/4 Conjecture for Binary Fix-Free Codes</span><span class="chip">Lossless Source Coding with Two Coded Side-Information Helpers</span></div>
+
+<section class="prose"><h2>Plain-language summary</h2><p>Stationary binary renewal processes with power-law inter-arrival tail bounds $\mathbb{P}(T &gt; k) \le C k^{-\beta}$ ($\beta &gt; 1$) sit between finite-order Markov chains and arbitrary infinite-memory sources. We prove that the optimal minimax expected compression redundancy scales exactly as $\Theta(n^{1/(1+\beta)})$ and construct a single parameter-free universal code achieving this rate for all $(\beta, C)$ simultaneously, whereas Willems&#x27;s classic unknown-past Context-Tree Weighting (KT-CTW) algorithm incurs an unavoidable $\log_2 n$ penalty—scaling as $\Theta(n^{1/(1+\beta)} \log_2 n)$ in the worst case and even along a subsequence for one fixed stationary ergodic renewal source. Every main theorem is formally verified in Lean 4.</p></section>
+<section class="prose"><h2>Abstract</h2><p>We determine the exact minimax expected redundancy and the exact worst-case expected redundancy of Willems's unbounded-depth Krichevsky–Trofimov Context-Tree Weighting (KT-CTW) algorithm over stationary binary renewal processes whose inter-arrival time obeys an aggregate power-law survival bound with exponent greater than one. First, we prove that the minimax expected redundancy at blocklength $n$ scales as $\Theta(n^{1/(1+\beta)})$ for every fixed tail exponent $\beta &gt; 1$ and positive budget $C &gt; 0$, continuously interpolating between the classical $\Theta(n^{1/2})$ unrestricted renewal rate as $\beta \to 1^+$ and parametric logarithmic rates as $\beta \to \infty$. A single normalized, prefix-consistent, parameter-free coding distribution constructed via dyadic Poisson–geometric count tilting achieves this optimal $O(n^{1/(1+\beta)})$ rate simultaneously for all $(\beta, C)$ without knowing either parameter, while a paired-atom hypercube prior establishes the matching minimax lower bound over all coding distributions, including laws with zero masses via extended Kullback–Leibler divergence. Second, we prove that exact unknown-past KT-CTW incurs a strictly larger worst-case expected redundancy of exact order $\Theta(n^{1/(1+\beta)}\log_2 n)$, proving that the logarithmic penalty is intrinsic to context-tree weighting rather than an artifact of pointwise analysis. The lower bound relies on a uniform full-mixture event inequality that bounds the CTW probability of a single high-probability gap event across all suffix trees simultaneously. Finally, we exhibit one fixed stationary ergodic renewal process in the class on which KT-CTW suffers a strictly positive normalized limsup redundancy at scale $n^{1/(1+\beta)}\log_2 n$, whereas the parameter-free minimax mixture achieves $O(n^{1/(1+\beta)})$ at every blocklength. All main results are formally verified in Lean 4.</p></section>
+<p class="muted"><strong>Index terms:</strong> Context-tree weighting, Krichevsky–Trofimov estimator, minimax redundancy, power-law tail, renewal processes, universal lossless compression.</p>
+<div class="callout"><p><strong>Validation &amp; availability.</strong> This work was carried out by AI agents under human direction. The main results were validated by machine-checked Lean 4 proofs or certified numerical computation and were cross-checked by independent AI referee agents; no separate human review was performed. Full manuscripts are currently pending institutional review; for inquiries contact <a href="mailto:gokhanmergen@gmail.com">gokhanmergen@gmail.com</a>.</p><p class="muted small" style="margin-top:0.5rem;margin-bottom:0">The research of Gökhan Mergen was conducted in his personal capacity and outside the scope of his employment with Alphabet Inc. The views expressed are his own and do not necessarily reflect those of his employer.</p></div>
+<details class="cite" open><summary>How to cite</summary><div class="cite-row"><pre id="cite-txt-renewal-ctw-redundancy" class="cite-text">G. Mergen, “Sharp Minimax Redundancy and Exact Context-Tree Weighting Penalty for Power-Tailed Stationary Renewal Sources,” Preprint, Agentic Information Theory, Dec. 6, 2026.</pre><button type="button" class="copy-btn" data-copy="cite-txt-renewal-ctw-redundancy">Copy</button></div><div class="cite-row"><pre id="cite-bib-renewal-ctw-redundancy" class="cite-bib">@misc{mergen2026-renewal-ctw-redundancy,
+  author       = {Mergen, G{\&quot;o}khan},
+  title        = {{Sharp Minimax Redundancy and Exact Context-Tree Weighting Penalty for Power-Tailed Stationary Renewal Sources}},
+  howpublished = {Preprint, Agentic Information Theory},
+  year         = {2026},
+  month        = dec,
+  note         = {Full-paper preprint, 2026-12-06; results verified in Lean~4}
+}</pre><button type="button" class="copy-btn" data-copy="cite-bib-renewal-ctw-redundancy">Copy</button></div></details>
+</main>
+<script>document.addEventListener('click',function(e){var b=e.target.closest('[data-copy]');if(!b)return;var t=document.getElementById(b.getAttribute('data-copy')).textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)},function(){var r=document.createRange();r.selectNodeContents(document.getElementById(b.getAttribute('data-copy')));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Press Ctrl/Cmd+C'})});</script>
+</body>
+</html>

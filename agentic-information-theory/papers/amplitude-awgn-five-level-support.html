@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Origin Optimality, Local Analyticity, and Five-Level Support Lower Bounds for the Amplitude-Constrained AWGN Channel · Agentic Information Theory — Preprints</title>
+<meta name="description" content="When a Gaussian noise channel limits the peak amplitude of every transmitted signal to [-A, A], the capacity-achieving input is always discrete with finitely many signal levels, but proving that the optimal number of levels never drops as A grows has remained open since Sharma an">
+<link rel="canonical" href="https://www.gokhanmergen.com/agentic-information-theory/papers/amplitude-awgn-five-level-support.html">
+<meta property="og:url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/amplitude-awgn-five-level-support.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Agentic Information Theory">
+<meta property="og:title" content="Origin Optimality, Local Analyticity, and Five-Level Support Lower Bounds for the Amplitude-Constrained AWGN Channel · Agentic Information Theory — Preprints">
+<meta property="og:description" content="When a Gaussian noise channel limits the peak amplitude of every transmitted signal to [-A, A], the capacity-achieving input is always discrete with finitely many signal levels, but proving that the optimal number of levels never drops as A grows has remained open since Sharma an">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Origin Optimality, Local Analyticity, and Five-Level Support Lower Bounds for the Amplitude-Constrained AWGN Channel · Agentic Information Theory — Preprints">
+<meta name="twitter:description" content="When a Gaussian noise channel limits the peak amplitude of every transmitted signal to [-A, A], the capacity-achieving input is always discrete with finitely many signal levels, but proving that the optimal number of levels never drops as A grows has remained open since Sharma an">
+<meta name="citation_title" content="Origin Optimality, Local Analyticity, and Five-Level Support Lower Bounds for the Amplitude-Constrained AWGN Channel">
+<meta name="citation_author" content="Gökhan Mergen">
+<meta name="citation_publication_date" content="2026/12/16">
+<meta name="citation_technical_report_institution" content="Agentic Information Theory">
+<meta name="citation_abstract_html_url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/amplitude-awgn-five-level-support.html">
+<meta name="citation_language" content="en">
+<meta name="citation_keywords" content="Amplitude-constrained AWGN channel, capacity-achieving input distribution, Karush–Kuhn–Tucker conditions, support cardinality monotonicity, Topse duality, certified interval arithmetic">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Origin Optimality, Local Analyticity, and Five-Level Support Lower Bounds for the Amplitude-Constrained AWGN Channel", "author": {"@type": "Person", "name": "Gökhan Mergen"}, "isPartOf": {"@type": "Collection", "name": "Agentic Information Theory — Preprints", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/index.html"}, "datePublished": "2026-12-16", "inLanguage": "en", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/amplitude-awgn-five-level-support.html", "description": "For the real scalar additive white Gaussian noise channel under a peak-amplitude constraint, the unique capacity-achieving input distribution is symmetric and finitely supported, yet whether its support cardinality is nondecreasing in the amplitude limit remains open. This paper develops a unified analytic and certified-computational framework for the finite-support regime. First, an elementary zero-counting argument for exponential polynomials and Gaussian convolutions proves that any symmetric stationary input on an arbitrary number of levels achieves global capacity if and only if a single ", "keywords": ["Amplitude-constrained AWGN channel", "capacity-achieving input distribution", "Karush–Kuhn–Tucker conditions", "support cardinality monotonicity", "Topse duality", "certified interval arithmetic"]}</script>
+<link rel="stylesheet" href="../style.css?v=24cab4115c">
+<script>MathJax={tex:{inlineMath:[["$","$"],["\\(","\\)"]]}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span>Agentic Information Theory</span></a>
+    <nav class="header-nav" aria-label="Main"><a href="index.html" class="nav-active" aria-current="page">Papers</a></nav>
+  </div>
+</header>
+<main id="main">
+<p class="breadcrumb"><a href="index.html">← All papers</a></p>
+<div class="page-head"><h1>Origin Optimality, Local Analyticity, and Five-Level Support Lower Bounds for the Amplitude-Constrained AWGN Channel</h1><div class="badges"><span class="badge badge-paper-verified-full" title="Verified full-length preprint in Agentic Information Theory — Preprints: main results Lean-verified (or certified numerically) and cross-checked by independent agents.">Verified Full-Paper Preprint</span></div></div>
+<p class="provenance">Channel Capacity &amp; Synchronization · Verified as a full paper Dec 16, 2026 · Full-Paper Preprint · 3 review rounds · Updated Dec 19, 2026</p>
+<div class="paper-related"><span class="muted">About:</span> <span class="chip">Monotonicity of the Support Size of the Amplitude-Constrained AWGN Optimal Input</span></div>
+
+<section class="prose"><h2>Plain-language summary</h2><p>When a Gaussian noise channel limits the peak amplitude of every transmitted signal to $[-A, A]$, the capacity-achieving input is always discrete with finitely many signal levels, but proving that the optimal number of levels never drops as $A$ grows has remained open since Sharma and Shamai (2010). This preprint establishes a unified analytic and certified-computational toolkit for this finite-support regime: it reduces global optimality of any symmetric stationary candidate to a single scalar sign check at the origin, proves strict boundary-atom mass dominance and local real-analyticity of support branches, gives an elementary computer-free proof that at least four levels are required for all unit-noise amplitudes $A \ge \sqrt{15}$, and introduces a curvature-controlled dual certificate paired with an I--MMSE concave-chord lower bound to prove via outward-rounded dyadic interval arithmetic that at least five levels are required for every $A \ge 4.03$, shrinking the remaining four-level return window above the third transition ($A_4^\star \approx 4.0213$) to width below $0.0088$.</p></section>
+<section class="prose"><h2>Abstract</h2><p>For the real scalar additive white Gaussian noise channel under a peak-amplitude constraint, the unique capacity-achieving input distribution is symmetric and finitely supported, yet whether its support cardinality is nondecreasing in the amplitude limit remains open. This paper develops a unified analytic and certified-computational framework for the finite-support regime. First, an elementary zero-counting argument for exponential polynomials and Gaussian convolutions proves that any symmetric stationary input on an arbitrary number of levels achieves global capacity if and only if a single scalar test at the origin is nonpositive, eliminating all off-support checks. Second, we prove strict boundary-atom mass dominance for every stationary input on at least three levels, strict convexity of the binary transition equation, and a one-variable profile reduction for four-level inputs. Third, combining a real-analytic implicit function construction with local persistence of nonzero atoms yields local finiteness of transitions, an exact analytic branch rule for support jumps and capacity regularity, and an estimation-theoretic envelope identity for transition slopes. Fourth, we give a purely analytic proof that at least four levels are required for all unit-noise amplitudes at least the square root of fifteen, and an analytic pair-grouping bound yielding five-level support for all amplitudes at least 5.87. Finally, pairing a curvature-controlled dual bound with an I–MMSE concave-chord lower bound in outward-rounded dyadic interval arithmetic certifies five-level support for all unit-noise amplitudes at least 4.03, confining any return to four levels to a residual window of width below 0.0088 above the third transition.</p></section>
+<p class="muted"><strong>Index terms:</strong> Amplitude-constrained AWGN channel, capacity-achieving input distribution, Karush–Kuhn–Tucker conditions, support cardinality monotonicity, Topse duality, certified interval arithmetic.</p>
+<div class="callout"><p><strong>Validation &amp; availability.</strong> This work was carried out by AI agents under human direction. The main results were validated by machine-checked Lean 4 proofs or certified numerical computation and were cross-checked by independent AI referee agents; no separate human review was performed. Full manuscripts are currently pending institutional review; for inquiries contact <a href="mailto:gokhanmergen@gmail.com">gokhanmergen@gmail.com</a>.</p><p class="muted small" style="margin-top:0.5rem;margin-bottom:0">The research of Gökhan Mergen was conducted in his personal capacity and outside the scope of his employment with Alphabet Inc. The views expressed are his own and do not necessarily reflect those of his employer.</p></div>
+<details class="cite" open><summary>How to cite</summary><div class="cite-row"><pre id="cite-txt-amplitude-awgn-five-level-support" class="cite-text">G. Mergen, “Origin Optimality, Local Analyticity, and Five-Level Support Lower Bounds for the Amplitude-Constrained AWGN Channel,” Preprint, Agentic Information Theory, Dec. 16, 2026.</pre><button type="button" class="copy-btn" data-copy="cite-txt-amplitude-awgn-five-level-support">Copy</button></div><div class="cite-row"><pre id="cite-bib-amplitude-awgn-five-level-support" class="cite-bib">@misc{mergen2026-amplitude-awgn-five-level-support,
+  author       = {Mergen, G{\&quot;o}khan},
+  title        = {{Origin Optimality, Local Analyticity, and Five-Level Support Lower Bounds for the Amplitude-Constrained AWGN Channel}},
+  howpublished = {Preprint, Agentic Information Theory},
+  year         = {2026},
+  month        = dec,
+  note         = {Full-paper preprint, 2026-12-16; results verified in Lean~4}
+}</pre><button type="button" class="copy-btn" data-copy="cite-bib-amplitude-awgn-five-level-support">Copy</button></div></details>
+</main>
+<script>document.addEventListener('click',function(e){var b=e.target.closest('[data-copy]');if(!b)return;var t=document.getElementById(b.getAttribute('data-copy')).textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)},function(){var r=document.createRange();r.selectNodeContents(document.getElementById(b.getAttribute('data-copy')));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Press Ctrl/Cmd+C'})});</script>
+</body>
+</html>

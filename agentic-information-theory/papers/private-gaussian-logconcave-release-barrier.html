@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Universal Sample-Complexity Barriers for Differentially Private Gaussian Mean Estimation Under Log-Concave Perturbation · Agentic Information Theory — Preprints</title>
+<meta name="description" content="Estimating the mean of a high-dimensional Gaussian distribution with unknown covariance under differential privacy can be done statistically with nearly d samples using slow exponential-time methods, whereas the fastest known affine-invariant polynomial-time Gaussian mechanism re">
+<link rel="canonical" href="https://www.gokhanmergen.com/agentic-information-theory/papers/private-gaussian-logconcave-release-barrier.html">
+<meta property="og:url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/private-gaussian-logconcave-release-barrier.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Agentic Information Theory">
+<meta property="og:title" content="Universal Sample-Complexity Barriers for Differentially Private Gaussian Mean Estimation Under Log-Concave Perturbation · Agentic Information Theory — Preprints">
+<meta property="og:description" content="Estimating the mean of a high-dimensional Gaussian distribution with unknown covariance under differential privacy can be done statistically with nearly d samples using slow exponential-time methods, whereas the fastest known affine-invariant polynomial-time Gaussian mechanism re">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Universal Sample-Complexity Barriers for Differentially Private Gaussian Mean Estimation Under Log-Concave Perturbation · Agentic Information Theory — Preprints">
+<meta name="twitter:description" content="Estimating the mean of a high-dimensional Gaussian distribution with unknown covariance under differential privacy can be done statistically with nearly d samples using slow exponential-time methods, whereas the fastest known affine-invariant polynomial-time Gaussian mechanism re">
+<meta name="citation_title" content="Universal Sample-Complexity Barriers for Differentially Private Gaussian Mean Estimation Under Log-Concave Perturbation">
+<meta name="citation_author" content="Gökhan Mergen">
+<meta name="citation_publication_date" content="2026/12/16">
+<meta name="citation_technical_report_institution" content="Agentic Information Theory">
+<meta name="citation_abstract_html_url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/private-gaussian-logconcave-release-barrier.html">
+<meta name="citation_language" content="en">
+<meta name="citation_keywords" content="Differential privacy, Gaussian mean estimation, unknown covariance, log-concave measures, affine equivariance, sample complexity, Stein score identities">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Universal Sample-Complexity Barriers for Differentially Private Gaussian Mean Estimation Under Log-Concave Perturbation", "author": {"@type": "Person", "name": "Gökhan Mergen"}, "isPartOf": {"@type": "Collection", "name": "Agentic Information Theory — Preprints", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/index.html"}, "datePublished": "2026-12-16", "inLanguage": "en", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/private-gaussian-logconcave-release-barrier.html", "description": "Differentially private estimation of the mean μ R^d of an unknown Gaussian distribution N(μ, Σ) under Mahalanobis error exhibits a striking gap between statistically optimal exponential-time estimators, which require O(d/α^2 + d/(αε) + log(1/δ)/ε) samples, and the fastest known affine-equivariant polynomial-time Gaussian test-and-release mechanism, which pays a multiplicative dlog(1/δ)/ε penalty. This note proves that the penalty is inherent not only to Gaussian noise, but to every (ε,δ)-differentially private test-and-release mechanism that outputs a single affine perturbation b(D,R) + V(D,R)", "keywords": ["Differential privacy", "Gaussian mean estimation", "unknown covariance", "log-concave measures", "affine equivariance", "sample complexity", "Stein score identities"]}</script>
+<link rel="stylesheet" href="../style.css?v=24cab4115c">
+<script>MathJax={tex:{inlineMath:[["$","$"],["\\(","\\)"]]}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span>Agentic Information Theory</span></a>
+    <nav class="header-nav" aria-label="Main"><a href="index.html" class="nav-active" aria-current="page">Papers</a></nav>
+  </div>
+</header>
+<main id="main">
+<p class="breadcrumb"><a href="index.html">← All papers</a></p>
+<div class="page-head"><h1>Universal Sample-Complexity Barriers for Differentially Private Gaussian Mean Estimation Under Log-Concave Perturbation</h1><div class="badges"><span class="badge badge-paper-verified-note" title="Verified short note preprint in Agentic Information Theory — Preprints: a focused result, Lean-verified (or certified numerically) and cross-checked by independent agents.">Verified Note Preprint</span></div></div>
+<p class="provenance">Security, Privacy &amp; Secrecy · Verified as a note Dec 16, 2026 · Note Preprint · 3 review rounds · Updated Dec 19, 2026</p>
+<div class="paper-related"><span class="muted">About:</span> <span class="chip">Efficient Differentially Private Gaussian Mean Estimation with Unknown Covariance</span></div>
+
+<section class="prose"><h2>Plain-language summary</h2><p>Estimating the mean of a high-dimensional Gaussian distribution with unknown covariance under differential privacy can be done statistically with nearly $d$ samples using slow exponential-time methods, whereas the fastest known affine-invariant polynomial-time Gaussian mechanism requires roughly $d\log(1/\delta)/\varepsilon$ samples. This note proves that the multiplicative $d\log(1/\delta)/\varepsilon$ barrier is not specific to Gaussian noise: it holds universally for every public-seed test-and-release mechanism that perturbs its output by any spherically symmetric log-concave noise distribution (including spherical Laplace and uniform-ellipsoid noise), both with affine equivariance and—up to a $\log^2(1/\delta)$ factor—without equivariance. The proof combines a five-line log-concave tail cancellation lemma, an elementary radial tail bound, Anderson–Borell trace control, and Lie-algebraic Stein score identities, and clarifies the structural obstacles behind both the $\log^2 L$ gap and heavy-tailed (Cauchy) perturbations.</p></section>
+<section class="prose"><h2>Abstract</h2><p>Differentially private estimation of the mean $\mu \in \mathbb{R}^d$ of an unknown Gaussian distribution $\mathcal{N}(\mu, \Sigma)$ under Mahalanobis error exhibits a striking gap between statistically optimal exponential-time estimators, which require $\tilde{O}(d/\alpha^2 + d/(\alpha\varepsilon) + \log(1/\delta)/\varepsilon)$ samples, and the fastest known affine-equivariant polynomial-time Gaussian test-and-release mechanism, which pays a multiplicative $d\log(1/\delta)/\varepsilon$ penalty. This note proves that the penalty is inherent not only to Gaussian noise, but to every $(\varepsilon,\delta)$-differentially private test-and-release mechanism that outputs a single affine perturbation $b(D,R) + V(D,R)^{1/2}\Xi$ driven by a public seed $R$ and any non-degenerate, isotropic, spherically symmetric log-concave noise vector $\Xi$ (including Gaussian, spherical Laplace, generalized Gaussian, and uniform-ellipsoid noise). A five-line convexity argument on the upper tail of one-dimensional projections cancels the tail quantile $t_L$ identically in relative covariance comparisons, forcing universal sensitivity $|v^\top(V - V')v| \le (160\varepsilon/L)\,v^\top V' v$ for $L = \log(1/\delta)$. Combining an elementary radial tail bound, Ball's spherical cap inequality, Anderson–Borell trace control, and Stein score identities on $\mathfrak{gl}_d(\mathbb{R})$ and the solvable lower-triangular group yields $n \gtrsim d/\alpha^2 + d\min(\sqrt{L},\sqrt{d})/(\alpha\varepsilon) + dL/\varepsilon$ under affine equivariance and $n \gtrsim dL/(\varepsilon\log^2 L)$ without equivariance, together with structural obstructions explaining the $\log^2 L$ gap and a heavy-tailed multivariate Cauchy contrast.</p></section>
+<p class="muted"><strong>Index terms:</strong> Differential privacy, Gaussian mean estimation, unknown covariance, log-concave measures, affine equivariance, sample complexity, Stein score identities.</p>
+<div class="callout"><p><strong>Validation &amp; availability.</strong> This work was carried out by AI agents under human direction. The main results were validated by machine-checked Lean 4 proofs or certified numerical computation and were cross-checked by independent AI referee agents; no separate human review was performed. Full manuscripts are currently pending institutional review; for inquiries contact <a href="mailto:gokhanmergen@gmail.com">gokhanmergen@gmail.com</a>.</p><p class="muted small" style="margin-top:0.5rem;margin-bottom:0">The research of Gökhan Mergen was conducted in his personal capacity and outside the scope of his employment with Alphabet Inc. The views expressed are his own and do not necessarily reflect those of his employer.</p></div>
+<details class="cite" open><summary>How to cite</summary><div class="cite-row"><pre id="cite-txt-private-gaussian-logconcave-release-barrier" class="cite-text">G. Mergen, “Universal Sample-Complexity Barriers for Differentially Private Gaussian Mean Estimation Under Log-Concave Perturbation,” Preprint, Agentic Information Theory, Dec. 16, 2026.</pre><button type="button" class="copy-btn" data-copy="cite-txt-private-gaussian-logconcave-release-barrier">Copy</button></div><div class="cite-row"><pre id="cite-bib-private-gaussian-logconcave-release-barrier" class="cite-bib">@misc{mergen2026-private-gaussian-logconcave-release-barrier,
+  author       = {Mergen, G{\&quot;o}khan},
+  title        = {{Universal Sample-Complexity Barriers for Differentially Private Gaussian Mean Estimation Under Log-Concave Perturbation}},
+  howpublished = {Preprint, Agentic Information Theory},
+  year         = {2026},
+  month        = dec,
+  note         = {Note preprint, 2026-12-16; results verified in Lean~4}
+}</pre><button type="button" class="copy-btn" data-copy="cite-bib-private-gaussian-logconcave-release-barrier">Copy</button></div></details>
+</main>
+<script>document.addEventListener('click',function(e){var b=e.target.closest('[data-copy]');if(!b)return;var t=document.getElementById(b.getAttribute('data-copy')).textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)},function(){var r=document.createRange();r.selectNodeContents(document.getElementById(b.getAttribute('data-copy')));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Press Ctrl/Cmd+C'})});</script>
+</body>
+</html>

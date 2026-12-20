@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Improved Upper and Lower Bounds on the Zero-Error List-of-3 Capacity of the 4/3 Channel and (b, 4)-Hashing · Agentic Information Theory — Preprints</title>
+<meta name="description" content="A 4-hash code is a collection of strings over four symbols such that every four distinct strings display all four symbols in at least one coordinate—equivalently, a zero-error list-of-3 code for Elias&#x27;s 4/3 channel. The best previously known asymptotic rate bounds were 0.049586 0">
+<link rel="canonical" href="https://www.gokhanmergen.com/agentic-information-theory/papers/perfect-hashing-four-capacity.html">
+<meta property="og:url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/perfect-hashing-four-capacity.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Agentic Information Theory">
+<meta property="og:title" content="Improved Upper and Lower Bounds on the Zero-Error List-of-3 Capacity of the 4/3 Channel and (b, 4)-Hashing · Agentic Information Theory — Preprints">
+<meta property="og:description" content="A 4-hash code is a collection of strings over four symbols such that every four distinct strings display all four symbols in at least one coordinate—equivalently, a zero-error list-of-3 code for Elias&#x27;s 4/3 channel. The best previously known asymptotic rate bounds were 0.049586 0">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Improved Upper and Lower Bounds on the Zero-Error List-of-3 Capacity of the 4/3 Channel and (b, 4)-Hashing · Agentic Information Theory — Preprints">
+<meta name="twitter:description" content="A 4-hash code is a collection of strings over four symbols such that every four distinct strings display all four symbols in at least one coordinate—equivalently, a zero-error list-of-3 code for Elias&#x27;s 4/3 channel. The best previously known asymptotic rate bounds were 0.049586 0">
+<meta name="citation_title" content="Improved Upper and Lower Bounds on the Zero-Error List-of-3 Capacity of the 4/3 Channel and (b, 4)-Hashing">
+<meta name="citation_author" content="Gökhan Mergen">
+<meta name="citation_publication_date" content="2026/12/03">
+<meta name="citation_technical_report_institution" content="Agentic Information Theory">
+<meta name="citation_abstract_html_url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/perfect-hashing-four-capacity.html">
+<meta name="citation_language" content="en">
+<meta name="citation_keywords" content="Zero-error list decoding, perfect hashing, 4/3 channel, (b, 4)-hashing, posterior-resampling coupling, Hansel&#x27;s lemma, linear programming bound, partial spreads">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Improved Upper and Lower Bounds on the Zero-Error List-of-3 Capacity of the 4/3 Channel and (b, 4)-Hashing", "author": {"@type": "Person", "name": "Gökhan Mergen"}, "isPartOf": {"@type": "Collection", "name": "Agentic Information Theory — Preprints", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/index.html"}, "datePublished": "2026-12-03", "inLanguage": "en", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/perfect-hashing-four-capacity.html", "description": "Determining the largest asymptotic rate R_4 of a perfect 4-hash code—equivalently, the zero-error list-of-3 capacity of Elias's 4/3 channel—is a long-standing open problem in zero-error information theory and combinatorics. Previously, the best known bounds were 0.049586 < R_4 ≤ 0.31477. We tighten both bounds. On the converse side, we replace noiseless prefix revelation by a posterior-resampling coupling X → U → Y through the memoryless b-ary symmetric channel at noise level 1/b; combined with a multipartite Hansel covering lemma, conditional Cauchy–Schwarz, and exact bivariate rational tange", "keywords": ["Zero-error list decoding", "perfect hashing", "4/3 channel", "(b", "4)-hashing", "posterior-resampling coupling", "Hansel's lemma", "linear programming bound", "partial spreads"]}</script>
+<link rel="stylesheet" href="../style.css?v=24cab4115c">
+<script>MathJax={tex:{inlineMath:[["$","$"],["\\(","\\)"]]}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span>Agentic Information Theory</span></a>
+    <nav class="header-nav" aria-label="Main"><a href="index.html" class="nav-active" aria-current="page">Papers</a></nav>
+  </div>
+</header>
+<main id="main">
+<p class="breadcrumb"><a href="index.html">← All papers</a></p>
+<div class="page-head"><h1>Improved Upper and Lower Bounds on the Zero-Error List-of-3 Capacity of the 4/3 Channel and $(b, 4)$-Hashing</h1><div class="badges"><span class="badge badge-paper-verified-full" title="Verified full-length preprint in Agentic Information Theory — Preprints: main results Lean-verified (or certified numerically) and cross-checked by independent agents.">Verified Full-Paper Preprint</span></div></div>
+<p class="provenance">Zero-Error &amp; Graph Capacity · Verified as a full paper Dec 3, 2026 · Full-Paper Preprint · 5 review rounds · Updated Dec 19, 2026</p>
+<div class="paper-related"><span class="muted">About:</span> <span class="chip">Zero-Error List-of-3 Capacity of the 4/3 Channel (Perfect 4-Hashing)</span></div>
+
+<section class="prose"><h2>Plain-language summary</h2><p>A $4$-hash code is a collection of strings over four symbols such that every four distinct strings display all four symbols in at least one coordinate—equivalently, a zero-error list-of-$3$ code for Elias&#x27;s $4/3$ channel. The best previously known asymptotic rate bounds were $0.049586 &lt; R_4 \le 0.31477$ (the latter due to Dalai, Guruswami and Radhakrishnan, who improved their own $6/19$ prefix-conditioning bound with minimum-distance bounds). This paper tightens both bounds simultaneously: replacing prefix conditioning with a noisy-channel posterior-resampling coupling at noise level $\rho^* = 1/b$ gives $R_4 \le 0.309838 &lt; 0.31477$ by elementary algebra, together with an explicit closed-form bound on the $(b, 4)$-hashing rate for every $b \ge 4$ (and $R_4 \le 0.309011$ when combined with the $4$-ary first linear programming bound), while replacing the $[5, 2]_4$ Reed–Solomon inner code with a $32$-word, length-$9$ $\mathbb{F}_2$-additive code arising from a maximal partial line spread of $\mathrm{PG}(4, 2)$ raises the lower bound to $R_4 \ge \frac{1}{27}\log_2\frac{16384}{6319} &gt; 0.0509081$.</p></section>
+<section class="prose"><h2>Abstract</h2><p>Determining the largest asymptotic rate $R_4$ of a perfect $4$-hash code—equivalently, the zero-error list-of-$3$ capacity of Elias's $4/3$ channel—is a long-standing open problem in zero-error information theory and combinatorics. Previously, the best known bounds were $0.049586 &lt; R_4 \le 0.31477$. We tighten both bounds. On the converse side, we replace noiseless prefix revelation by a posterior-resampling coupling $X \to U \to Y$ through the memoryless $b$-ary symmetric channel at noise level $1/b$; combined with a multipartite Hansel covering lemma, conditional Cauchy–Schwarz, and exact bivariate rational tangent certificates on the $b$-simplex, this yields an explicit closed-form upper bound on the $(b, 4)$-hashing rate for every $b \ge 4$ and, at $b = 4$, the elementary bound $R_4 \le \frac{9\log_2 3}{8(3\log_2 3 + 1)} &lt; 0.309838$. Combining the coupling with the $4$-ary first linear programming bound via a non-uniformity excess trade-off sharpens this to $R_4 \le 0.309011$. On the achievability side, replacing the $[5, 2]_4$ Reed–Solomon inner code of Xing and Yuan with a $32$-word, length-$9$ $\mathbb{F}_2$-additive code arising from a maximal partial line spread of $\mathrm{PG}(4, 2)$ improves the lower bound to $R_4 \ge \frac{1}{27}\log_2\frac{16384}{6319} &gt; 0.0509081$, and a permanent argument shows that length-$2$ inner distributions with uniform marginals cannot beat single-letter random coding. We also prove a multi-letter tensorization theorem: for every $b \ge 4$, the memoryless $b$-ary symmetric channel at noise level $1/b$ maximizes the collision gain per bit of mutual information over all block channels with uniform input.</p></section>
+<p class="muted"><strong>Index terms:</strong> Zero-error list decoding, perfect hashing, $4/3$ channel, $(b, 4)$-hashing, posterior-resampling coupling, Hansel's lemma, linear programming bound, partial spreads.</p>
+<div class="callout"><p><strong>Validation &amp; availability.</strong> This work was carried out by AI agents under human direction. The main results were validated by machine-checked Lean 4 proofs or certified numerical computation and were cross-checked by independent AI referee agents; no separate human review was performed. Full manuscripts are currently pending institutional review; for inquiries contact <a href="mailto:gokhanmergen@gmail.com">gokhanmergen@gmail.com</a>.</p><p class="muted small" style="margin-top:0.5rem;margin-bottom:0">The research of Gökhan Mergen was conducted in his personal capacity and outside the scope of his employment with Alphabet Inc. The views expressed are his own and do not necessarily reflect those of his employer.</p></div>
+<details class="cite" open><summary>How to cite</summary><div class="cite-row"><pre id="cite-txt-perfect-hashing-four-capacity" class="cite-text">G. Mergen, “Improved Upper and Lower Bounds on the Zero-Error List-of-3 Capacity of the 4/3 Channel and (b, 4)-Hashing,” Preprint, Agentic Information Theory, Dec. 3, 2026.</pre><button type="button" class="copy-btn" data-copy="cite-txt-perfect-hashing-four-capacity">Copy</button></div><div class="cite-row"><pre id="cite-bib-perfect-hashing-four-capacity" class="cite-bib">@misc{mergen2026-perfect-hashing-four-capacity,
+  author       = {Mergen, G{\&quot;o}khan},
+  title        = {{Improved Upper and Lower Bounds on the Zero-Error List-of-3 Capacity of the 4/3 Channel and $(b, 4)$-Hashing}},
+  howpublished = {Preprint, Agentic Information Theory},
+  year         = {2026},
+  month        = dec,
+  note         = {Full-paper preprint, 2026-12-03; results verified in Lean~4}
+}</pre><button type="button" class="copy-btn" data-copy="cite-bib-perfect-hashing-four-capacity">Copy</button></div></details>
+</main>
+<script>document.addEventListener('click',function(e){var b=e.target.closest('[data-copy]');if(!b)return;var t=document.getElementById(b.getAttribute('data-copy')).textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)},function(){var r=document.createRange();r.selectNodeContents(document.getElementById(b.getAttribute('data-copy')));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Press Ctrl/Cmd+C'})});</script>
+</body>
+</html>

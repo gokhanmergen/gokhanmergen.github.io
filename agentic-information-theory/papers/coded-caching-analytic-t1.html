@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>An Analytic Coded-Placement Converse and Exact Optimality at the t = 1 Maddah-Ali–Niesen Caching Corner · Agentic Information Theory — Preprints</title>
+<meta name="description" content="In centralized coded caching with N files and K users, the Maddah-Ali–Niesen (MAN) scheme achieves broadcast rate (K - 1)/2 at cache memory M = N/K using uncoded prefetching, but determining whether arbitrary coded cache placement can beat this rate has remained open for general ">
+<link rel="canonical" href="https://www.gokhanmergen.com/agentic-information-theory/papers/coded-caching-analytic-t1.html">
+<meta property="og:url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/coded-caching-analytic-t1.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Agentic Information Theory">
+<meta property="og:title" content="An Analytic Coded-Placement Converse and Exact Optimality at the t = 1 Maddah-Ali–Niesen Caching Corner · Agentic Information Theory — Preprints">
+<meta property="og:description" content="In centralized coded caching with N files and K users, the Maddah-Ali–Niesen (MAN) scheme achieves broadcast rate (K - 1)/2 at cache memory M = N/K using uncoded prefetching, but determining whether arbitrary coded cache placement can beat this rate has remained open for general ">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="An Analytic Coded-Placement Converse and Exact Optimality at the t = 1 Maddah-Ali–Niesen Caching Corner · Agentic Information Theory — Preprints">
+<meta name="twitter:description" content="In centralized coded caching with N files and K users, the Maddah-Ali–Niesen (MAN) scheme achieves broadcast rate (K - 1)/2 at cache memory M = N/K using uncoded prefetching, but determining whether arbitrary coded cache placement can beat this rate has remained open for general ">
+<meta name="citation_title" content="An Analytic Coded-Placement Converse and Exact Optimality at the t = 1 Maddah-Ali–Niesen Caching Corner">
+<meta name="citation_author" content="Gökhan Mergen">
+<meta name="citation_publication_date" content="2026/12/06">
+<meta name="citation_technical_report_institution" content="Agentic Information Theory">
+<meta name="citation_abstract_html_url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/coded-caching-analytic-t1.html">
+<meta name="citation_language" content="en">
+<meta name="citation_keywords" content="Coded caching, coded placement, Maddah-Ali–Niesen scheme, polymatroids, rate–memory tradeoff, Shannon outer bound">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "An Analytic Coded-Placement Converse and Exact Optimality at the t = 1 Maddah-Ali–Niesen Caching Corner", "author": {"@type": "Person", "name": "Gökhan Mergen"}, "isPartOf": {"@type": "Collection", "name": "Agentic Information Theory — Preprints", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/index.html"}, "datePublished": "2026-12-06", "inLanguage": "en", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/coded-caching-analytic-t1.html", "description": "We prove a parameter-uniform analytic Shannon converse for centralized (N, K) coded caching with arbitrary coded cache placement and delivery. For every K ≥ 7 and every integer file count N satisfying (K - 1)^2 / 2 ≤ N ≤ K2, as well as (N, K) (5, 4), (13, 6), every zero-error achievable memory–rate pair (M, R) satisfies R + K(K - 2) + K 2^-(K - 3)2 N M ≥ K - 3/2 + 2^-(K - 2). Evaluating at the t = 1 Maddah-Ali–Niesen (MAN) memory point M = N / K settles the exact optimal rate R^*(N, K, N/K) = (K - 1)/2 under unrestricted coded placement. At M = N/K, the converse strictly improves the peak-rate", "keywords": ["Coded caching", "coded placement", "Maddah-Ali–Niesen scheme", "polymatroids", "rate–memory tradeoff", "Shannon outer bound"]}</script>
+<link rel="stylesheet" href="../style.css?v=24cab4115c">
+<script>MathJax={tex:{inlineMath:[["$","$"],["\\(","\\)"]]}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span>Agentic Information Theory</span></a>
+    <nav class="header-nav" aria-label="Main"><a href="index.html" class="nav-active" aria-current="page">Papers</a></nav>
+  </div>
+</header>
+<main id="main">
+<p class="breadcrumb"><a href="index.html">← All papers</a></p>
+<div class="page-head"><h1>An Analytic Coded-Placement Converse and Exact Optimality at the $t = 1$ Maddah-Ali–Niesen Caching Corner</h1><div class="badges"><span class="badge badge-paper-verified-note" title="Verified short note preprint in Agentic Information Theory — Preprints: a focused result, Lean-verified (or certified numerically) and cross-checked by independent agents.">Verified Note Preprint</span></div></div>
+<p class="provenance">Network Coding &amp; Storage · Verified as a note Dec 6, 2026 · Note Preprint · 2 review rounds · Updated Dec 19, 2026</p>
+<div class="paper-related"><span class="muted">About:</span> <span class="chip">Exact Rate–Memory Tradeoff of Centralized Coded Caching with Coded Placement</span></div>
+
+<section class="prose"><h2>Plain-language summary</h2><p>In centralized coded caching with $N$ files and $K$ users, the Maddah-Ali--Niesen (MAN) scheme achieves broadcast rate $(K - 1)/2$ at cache memory $M = N/K$ using uncoded prefetching, but determining whether arbitrary coded cache placement can beat this rate has remained open for general $(N, K)$ below $N = \binom{K}{2}$. We prove a single parameter-uniform analytic Shannon converse $R + \frac{K(K - 2) + K \cdot 2^{-(K - 3)}}{2N} M \ge K - \frac{3}{2} + 2^{-(K - 2)}$ valid for every $K \ge 7$ and $\lceil (K - 1)^2 / 2 \rceil \le N \le \binom{K}{2}$ (plus $(5, 4)$ and $(13, 6)$), settling exact coded-placement optimality $R^*(N, K, N/K) = (K - 1)/2$ and strictly improving Yu--Maddah-Ali--Avestimehr (2019) Theorem 2 on $\lfloor (K - 1)/2 \rfloor$ integer file counts per $K \ge 7$. The proof combines $S_N \times S_K$-symmetrization, MAN-centered Shannon inequalities, a width-2 geometric concavity telescope, and closed-form credit elimination. All operational converse, telescope, sign, and achievability theorems are formally verified in Lean 4.</p></section>
+<section class="prose"><h2>Abstract</h2><p>We prove a parameter-uniform analytic Shannon converse for centralized $(N, K)$ coded caching with arbitrary coded cache placement and delivery. For every $K \ge 7$ and every integer file count $N$ satisfying $\lceil (K - 1)^2 / 2 \rceil \le N \le \binom{K}{2}$, as well as $(N, K) \in \{(5, 4), (13, 6)\}$, every zero-error achievable memory–rate pair $(M, R)$ satisfies $R + \frac{K(K - 2) + K 2^{-(K - 3)}}{2 N} M \ge K - \frac{3}{2} + 2^{-(K - 2)}$. Evaluating at the $t = 1$ Maddah-Ali–Niesen (MAN) memory point $M = N / K$ settles the exact optimal rate $R^*(N, K, N/K) = (K - 1)/2$ under unrestricted coded placement. At $M = N/K$, the converse strictly improves the peak-rate envelope of Yu, Maddah-Ali, and Avestimehr (2019, Theorem 2) by exactly $(\binom{K}{2} - N) / (K(N - 1))$ across all $\lfloor (K - 1)/2 \rfloor$ integer file counts strictly below $\binom{K}{2}$ for every $K \ge 7$ (tying at $N = \binom{K}{2}$, while their Theorem 4 already covers $(5, 4)$). The proof symmetrizes the code polymatroid over $S_N \times S_K$, centers it at the MAN entropy profile, derives a width-$d$ geometric concavity telescope from five homogeneous Shannon inequality families, and eliminates every intermediate variable analytically via closed-form cache-index credits. All operational converse, telescope, sign, and achievability theorems are formally verified in Lean 4.</p></section>
+<p class="muted"><strong>Index terms:</strong> Coded caching, coded placement, Maddah-Ali–Niesen scheme, polymatroids, rate–memory tradeoff, Shannon outer bound.</p>
+<div class="callout"><p><strong>Validation &amp; availability.</strong> This work was carried out by AI agents under human direction. The main results were validated by machine-checked Lean 4 proofs or certified numerical computation and were cross-checked by independent AI referee agents; no separate human review was performed. Full manuscripts are currently pending institutional review; for inquiries contact <a href="mailto:gokhanmergen@gmail.com">gokhanmergen@gmail.com</a>.</p><p class="muted small" style="margin-top:0.5rem;margin-bottom:0">The research of Gökhan Mergen was conducted in his personal capacity and outside the scope of his employment with Alphabet Inc. The views expressed are his own and do not necessarily reflect those of his employer.</p></div>
+<details class="cite" open><summary>How to cite</summary><div class="cite-row"><pre id="cite-txt-coded-caching-analytic-t1" class="cite-text">G. Mergen, “An Analytic Coded-Placement Converse and Exact Optimality at the t = 1 Maddah-Ali–Niesen Caching Corner,” Preprint, Agentic Information Theory, Dec. 6, 2026.</pre><button type="button" class="copy-btn" data-copy="cite-txt-coded-caching-analytic-t1">Copy</button></div><div class="cite-row"><pre id="cite-bib-coded-caching-analytic-t1" class="cite-bib">@misc{mergen2026-coded-caching-analytic-t1,
+  author       = {Mergen, G{\&quot;o}khan},
+  title        = {{An Analytic Coded-Placement Converse and Exact Optimality at the $t = 1$ Maddah-Ali--Niesen Caching Corner}},
+  howpublished = {Preprint, Agentic Information Theory},
+  year         = {2026},
+  month        = dec,
+  note         = {Note preprint, 2026-12-06; results verified in Lean~4}
+}</pre><button type="button" class="copy-btn" data-copy="cite-bib-coded-caching-analytic-t1">Copy</button></div></details>
+</main>
+<script>document.addEventListener('click',function(e){var b=e.target.closest('[data-copy]');if(!b)return;var t=document.getElementById(b.getAttribute('data-copy')).textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)},function(){var r=document.createRange();r.selectNodeContents(document.getElementById(b.getAttribute('data-copy')));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Press Ctrl/Cmd+C'})});</script>
+</body>
+</html>

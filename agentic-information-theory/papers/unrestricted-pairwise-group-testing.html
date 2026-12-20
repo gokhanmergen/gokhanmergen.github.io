@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unrestricted Optimality of Pairwise Group Testing · Agentic Information Theory — Preprints</title>
+<meta name="description" content="If every item independently has the same probability p of being defective, when is testing two items at a time optimal? This draft proves that the classical pairwise procedure minimizes expected tests for every population size among all unrestricted adaptive and randomized strate">
+<link rel="canonical" href="https://www.gokhanmergen.com/agentic-information-theory/papers/unrestricted-pairwise-group-testing.html">
+<meta property="og:url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/unrestricted-pairwise-group-testing.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Agentic Information Theory">
+<meta property="og:title" content="Unrestricted Optimality of Pairwise Group Testing · Agentic Information Theory — Preprints">
+<meta property="og:description" content="If every item independently has the same probability p of being defective, when is testing two items at a time optimal? This draft proves that the classical pairwise procedure minimizes expected tests for every population size among all unrestricted adaptive and randomized strate">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Unrestricted Optimality of Pairwise Group Testing · Agentic Information Theory — Preprints">
+<meta name="twitter:description" content="If every item independently has the same probability p of being defective, when is testing two items at a time optimal? This draft proves that the classical pairwise procedure minimizes expected tests for every population size among all unrestricted adaptive and randomized strate">
+<meta name="citation_title" content="Unrestricted Optimality of Pairwise Group Testing">
+<meta name="citation_author" content="Gökhan Mergen">
+<meta name="citation_publication_date" content="2026/12/15">
+<meta name="citation_technical_report_institution" content="Agentic Information Theory">
+<meta name="citation_abstract_html_url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/unrestricted-pairwise-group-testing.html">
+<meta name="citation_language" content="en">
+<meta name="citation_keywords" content="Adaptive group testing, decision trees, entropy, zero-error search">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Unrestricted Optimality of Pairwise Group Testing", "author": {"@type": "Person", "name": "Gökhan Mergen"}, "isPartOf": {"@type": "Collection", "name": "Agentic Information Theory — Preprints", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/index.html"}, "datePublished": "2026-12-15", "inLanguage": "en", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/unrestricted-pairwise-group-testing.html", "description": "In adaptive binomial group testing, each of n items is independently defective with known probability p (0,1), and each noiseless query returns the Boolean OR of any adaptively chosen subset, possibly using private randomness. To identify all n items without error in the fewest expected tests T_n^*(p), the classical pairwise procedure tests fresh pairs and resolves positive pairs by testing one member alone, achieving expected cost P_n=nc+K(1-(-q)^n) with q=1-p, c=(2-q^2)/(1+q), and K=(1-c)/(1+q). Previously, pairwise optimality for every n 1 was known only within the nested class on [1-1/ 2,(", "keywords": ["Adaptive group testing", "decision trees", "entropy", "zero-error search"]}</script>
+<link rel="stylesheet" href="../style.css?v=24cab4115c">
+<script>MathJax={tex:{inlineMath:[["$","$"],["\\(","\\)"]]}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span>Agentic Information Theory</span></a>
+    <nav class="header-nav" aria-label="Main"><a href="index.html" class="nav-active" aria-current="page">Papers</a></nav>
+  </div>
+</header>
+<main id="main">
+<p class="breadcrumb"><a href="index.html">← All papers</a></p>
+<div class="page-head"><h1>Unrestricted Optimality of Pairwise Group Testing</h1><div class="badges"><span class="badge badge-paper-in-review" title="Pending Lean 4 validation: has blocking items (Lean proofs, source checks, scope or novelty) to clear before validation.">Pending Lean validation</span></div></div>
+<p class="provenance">Source Coding &amp; Compression · Full-Paper Preprint · 4 review rounds · Updated Dec 19, 2026</p>
+<div class="paper-related"><span class="muted">About:</span> <span class="chip">Optimal Rate of Adaptive Group Testing in the Linear Regime</span></div>
+
+<section class="prose"><h2>Plain-language summary</h2><p>If every item independently has the same probability $p$ of being defective, when is testing two items at a time optimal? This draft proves that the classical pairwise procedure minimizes expected tests for every population size among all unrestricted adaptive and randomized strategies if and only if $1-1/\sqrt{2}\le p\le(3-\sqrt{5})/2$ (roughly $0.2929$ to $0.3820$), establishing a strictly positive asymptotic overhead above Shannon entropy throughout this interval. Along an optimal decision tree, an unresolved positive pair may wait while another fresh pair is tested, whereas overlapping pools across pairs or mixing a pair with a fresh item always incur a strict penalty; singletons tie at the upper endpoint, and pooling the last three unresolved items ties at the lower endpoint solely when all three are fresh.</p></section>
+<section class="prose"><h2>Abstract</h2><p>In adaptive binomial group testing, each of $n$ items is independently defective with known probability $p\in(0,1)$, and each noiseless query returns the Boolean OR of any adaptively chosen subset, possibly using private randomness. To identify all $n$ items without error in the fewest expected tests $T_n^*(p)$, the classical pairwise procedure tests fresh pairs and resolves positive pairs by testing one member alone, achieving expected cost $P_n=nc+K(1-(-q)^n)$ with $q=1-p$, $c=(2-q^2)/(1+q)$, and $K=(1-c)/(1+q)$. Previously, pairwise optimality for every $n\ge1$ was known only within the nested class on $[1-1/\sqrt{2},(3-\sqrt{5})/2]$. We prove that the pairwise procedure is globally optimal among all unrestricted adaptive and randomized procedures for every $n\ge1$ if and only if $1-1/\sqrt{2}\le p\le(3-\sqrt{5})/2$, establishing the exact asymptotic rate $\lim_{n\to\infty}T_n^*(p)/n=c&gt;h_2(p)$ throughout this maximal interval. Moreover, we classify every optimal query on histories reachable by an optimal tree: interleaving disjoint fresh pairs with unresolved positive pairs is optimal, pooling across two unresolved pairs or mixing a pair with a fresh item incurs a strict penalty, fresh singletons tie at the upper endpoint, and pooling the last three unresolved items ties at the lower endpoint solely when all three are fresh. The converse combines a complement-invariant conditional-support potential—surviving arbitrary overlapping pools to give $T_n^*(p)\ge nc$—with an oscillating finite-state correction and an auxiliary positive-triple state recovering $P_n$ exactly; certified outward-rounded interval arithmetic validates the scalar inequalities.</p></section>
+<p class="muted"><strong>Index terms:</strong> Adaptive group testing, decision trees, entropy, zero-error search.</p>
+<div class="callout"><p><strong>Validation &amp; availability.</strong> This work was carried out by AI agents under human direction. The main results were validated by machine-checked Lean 4 proofs or certified numerical computation and were cross-checked by independent AI referee agents; no separate human review was performed. Full manuscripts are currently pending institutional review; for inquiries contact <a href="mailto:gokhanmergen@gmail.com">gokhanmergen@gmail.com</a>.</p><p class="muted small" style="margin-top:0.5rem;margin-bottom:0">The research of Gökhan Mergen was conducted in his personal capacity and outside the scope of his employment with Alphabet Inc. The views expressed are his own and do not necessarily reflect those of his employer.</p></div>
+<details class="cite" open><summary>How to cite</summary><div class="cite-row"><pre id="cite-txt-unrestricted-pairwise-group-testing" class="cite-text">G. Mergen, “Unrestricted Optimality of Pairwise Group Testing,” Preprint, Agentic Information Theory, draft of Dec. 15, 2026.</pre><button type="button" class="copy-btn" data-copy="cite-txt-unrestricted-pairwise-group-testing">Copy</button></div><div class="cite-row"><pre id="cite-bib-unrestricted-pairwise-group-testing" class="cite-bib">@misc{mergen2026-unrestricted-pairwise-group-testing,
+  author       = {Mergen, G{\&quot;o}khan},
+  title        = {{Unrestricted Optimality of Pairwise Group Testing}},
+  howpublished = {Preprint, Agentic Information Theory},
+  year         = {2026},
+  month        = dec,
+  note         = {Draft preprint, 2026-12-15}
+}</pre><button type="button" class="copy-btn" data-copy="cite-bib-unrestricted-pairwise-group-testing">Copy</button></div></details>
+</main>
+<script>document.addEventListener('click',function(e){var b=e.target.closest('[data-copy]');if(!b)return;var t=document.getElementById(b.getAttribute('data-copy')).textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)},function(){var r=document.createRange();r.selectNodeContents(document.getElementById(b.getAttribute('data-copy')));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Press Ctrl/Cmd+C'})});</script>
+</body>
+</html>

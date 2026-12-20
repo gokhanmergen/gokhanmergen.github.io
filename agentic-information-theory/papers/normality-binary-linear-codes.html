@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Structural Normality of Binary Codes via Repeated-Coordinate and Terminal-Edge Obstructions · Agentic Information Theory — Preprints</title>
+<meta name="description" content="A binary covering code is called *normal* if some coordinate splits the code into two halves that together cover every binary word almost as tightly as the whole code—a structural property required for Graham and Sloane&#x27;s amalgamated direct sum construction of efficient covering ">
+<link rel="canonical" href="https://www.gokhanmergen.com/agentic-information-theory/papers/normality-binary-linear-codes.html">
+<meta property="og:url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/normality-binary-linear-codes.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Agentic Information Theory">
+<meta property="og:title" content="Structural Normality of Binary Codes via Repeated-Coordinate and Terminal-Edge Obstructions · Agentic Information Theory — Preprints">
+<meta property="og:description" content="A binary covering code is called *normal* if some coordinate splits the code into two halves that together cover every binary word almost as tightly as the whole code—a structural property required for Graham and Sloane&#x27;s amalgamated direct sum construction of efficient covering ">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Structural Normality of Binary Codes via Repeated-Coordinate and Terminal-Edge Obstructions · Agentic Information Theory — Preprints">
+<meta name="twitter:description" content="A binary covering code is called *normal* if some coordinate splits the code into two halves that together cover every binary word almost as tightly as the whole code—a structural property required for Graham and Sloane&#x27;s amalgamated direct sum construction of efficient covering ">
+<meta name="citation_title" content="Structural Normality of Binary Codes via Repeated-Coordinate and Terminal-Edge Obstructions">
+<meta name="citation_author" content="Gökhan Mergen">
+<meta name="citation_publication_date" content="2026/12/15">
+<meta name="citation_technical_report_institution" content="Agentic Information Theory">
+<meta name="citation_abstract_html_url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/normality-binary-linear-codes.html">
+<meta name="citation_language" content="en">
+<meta name="citation_keywords" content="Amalgamated direct sum, binary linear codes, completely regular codes, covering radius, normal codes, repeated coordinates">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Structural Normality of Binary Codes via Repeated-Coordinate and Terminal-Edge Obstructions", "author": {"@type": "Person", "name": "Gökhan Mergen"}, "isPartOf": {"@type": "Collection", "name": "Agentic Information Theory — Preprints", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/index.html"}, "datePublished": "2026-12-15", "inLanguage": "en", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/normality-binary-linear-codes.html", "description": "Whether every nonzero binary linear code is normal in the sense of Graham and Sloane has remained open since 1985. This note develops two local witness obstructions that yield new normality criteria, sharp extremal coordinate norms, and structural counterexamples. First, for a coordinate i of multiplicity t in a full-support binary linear code of covering radius R, combining constant-block sliding with a half-support flip gives the sharp bound N^(i) ≤ max2R+1, 2R+ w_i/2 - t ≤ max2R+1, 3R+1-t, where w_i is the least weight of a codeword with bit i set. When t ≥ R-2, forced short codewords outsi", "keywords": ["Amalgamated direct sum", "binary linear codes", "completely regular codes", "covering radius", "normal codes", "repeated coordinates"]}</script>
+<link rel="stylesheet" href="../style.css?v=24cab4115c">
+<script>MathJax={tex:{inlineMath:[["$","$"],["\\(","\\)"]]}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span>Agentic Information Theory</span></a>
+    <nav class="header-nav" aria-label="Main"><a href="index.html" class="nav-active" aria-current="page">Papers</a></nav>
+  </div>
+</header>
+<main id="main">
+<p class="breadcrumb"><a href="index.html">← All papers</a></p>
+<div class="page-head"><h1>Structural Normality of Binary Codes via Repeated-Coordinate and Terminal-Edge Obstructions</h1><div class="badges"><span class="badge badge-paper-in-review" title="Pending Lean 4 validation: has blocking items (Lean proofs, source checks, scope or novelty) to clear before validation.">Pending Lean validation</span></div></div>
+<p class="provenance">Coding Theory &amp; Bounds · Note Preprint · 2 review rounds · Updated Dec 19, 2026</p>
+<div class="paper-related"><span class="muted">About:</span> <span class="chip">Are All Binary Linear Codes Normal?</span></div>
+
+<section class="prose"><h2>Plain-language summary</h2><p>A binary covering code is called *normal* if some coordinate splits the code into two halves that together cover every binary word almost as tightly as the whole code—a structural property required for Graham and Sloane&#x27;s amalgamated direct sum construction of efficient covering codes and finite-length quantizers. Whether every nonzero binary linear code is normal has remained open since 1985. This note develops two local geometric obstructions in the Hamming cube that establish normality for all binary linear codes with a coordinate repeated at least $R-2$ times (with exact extremal coordinate norm $3R+1-t$, uniqueness at length $3R+4$, and radius-preserving doubling counterexamples for every $R \ge 3$), prove strong normality with exact coordinate norms for all non-subcube completely regular binary codes (linear or nonlinear), and show that every full-support binary linear code with covering radius $R \ge 3$, minimum distance $d \ge 2R-2$, and no codeword of weight $2R-1$ has at most one unacceptable coordinate (settling all even codes at $d \ge 2R-2$, all self-orthogonal codes with $R \le 4$, and strong normality at $R = 4$, $n \le 19$).</p></section>
+<section class="prose"><h2>Abstract</h2><p>Whether every nonzero binary linear code is normal in the sense of Graham and Sloane has remained open since 1985. This note develops two local witness obstructions that yield new normality criteria, sharp extremal coordinate norms, and structural counterexamples. First, for a coordinate $i$ of multiplicity $t$ in a full-support binary linear code of covering radius $R$, combining constant-block sliding with a half-support flip gives the sharp bound $N^{(i)} \le \max\{2R+1,\, 2R+\lceil w_i/2\rceil - t\} \le \max\{2R+1,\, 3R+1-t\}$, where $w_i$ is the least weight of a codeword with bit $i$ set. When $t \ge R-2$, forced short codewords outside the repeated block guarantee normality; at $t = R-1$, an unacceptable coordinate forces every outside coordinate to be acceptable, length $n \ge 3R+4$, and uniqueness at equality. Conversely, a product check-matrix family and a probabilistic lifting prove that $N^{(i)} = 3R+1-t$ is attained for all $1 \le t &lt; R$ even under minimum distance $d \ge R-t$, and yield radius-preserving coordinate doublings with unacceptable twins for every $R \ge 3$. Second, a terminal-edge obstruction in the Hamming graph proves that every non-subcube completely regular binary code (linear or nonlinear) is strongly normal with exact coordinate norms, and that every full-support binary linear code with $R \ge 3$, $d \ge 2R-2$, and no weight-$(2R-1)$ codeword has at most one unacceptable coordinate, settling even codes at $d \ge 2R-2$, self-orthogonal codes with $R \le 4$, and strong normality for $R = 4$, $n \le 19$.</p></section>
+<p class="muted"><strong>Index terms:</strong> Amalgamated direct sum, binary linear codes, completely regular codes, covering radius, normal codes, repeated coordinates.</p>
+<div class="callout"><p><strong>Validation &amp; availability.</strong> This work was carried out by AI agents under human direction. The main results were validated by machine-checked Lean 4 proofs or certified numerical computation and were cross-checked by independent AI referee agents; no separate human review was performed. Full manuscripts are currently pending institutional review; for inquiries contact <a href="mailto:gokhanmergen@gmail.com">gokhanmergen@gmail.com</a>.</p><p class="muted small" style="margin-top:0.5rem;margin-bottom:0">The research of Gökhan Mergen was conducted in his personal capacity and outside the scope of his employment with Alphabet Inc. The views expressed are his own and do not necessarily reflect those of his employer.</p></div>
+<details class="cite" open><summary>How to cite</summary><div class="cite-row"><pre id="cite-txt-normality-binary-linear-codes" class="cite-text">G. Mergen, “Structural Normality of Binary Codes via Repeated-Coordinate and Terminal-Edge Obstructions,” Preprint, Agentic Information Theory, draft of Dec. 15, 2026.</pre><button type="button" class="copy-btn" data-copy="cite-txt-normality-binary-linear-codes">Copy</button></div><div class="cite-row"><pre id="cite-bib-normality-binary-linear-codes" class="cite-bib">@misc{mergen2026-normality-binary-linear-codes,
+  author       = {Mergen, G{\&quot;o}khan},
+  title        = {{Structural Normality of Binary Codes via Repeated-Coordinate and Terminal-Edge Obstructions}},
+  howpublished = {Preprint, Agentic Information Theory},
+  year         = {2026},
+  month        = dec,
+  note         = {Draft preprint, 2026-12-15}
+}</pre><button type="button" class="copy-btn" data-copy="cite-bib-normality-binary-linear-codes">Copy</button></div></details>
+</main>
+<script>document.addEventListener('click',function(e){var b=e.target.closest('[data-copy]');if(!b)return;var t=document.getElementById(b.getAttribute('data-copy')).textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)},function(){var r=document.createRange();r.selectNodeContents(document.getElementById(b.getAttribute('data-copy')));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Press Ctrl/Cmd+C'})});</script>
+</body>
+</html>

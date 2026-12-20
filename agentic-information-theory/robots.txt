@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.gokhanmergen.com/agentic-information-theory/sitemap.xml

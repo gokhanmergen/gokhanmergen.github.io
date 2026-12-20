@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subadditivity of Mutual f-Information over Product Channels: An Exact Four-Atom Characterization · Agentic Information Theory — Preprints</title>
+<meta name="description" content="Ordinary (Shannon) mutual information has a basic bookkeeping property. Two independent noisy looks at the same signal never tell you more, in total, than the two looks tell you separately. The same holds for two independent channels with possibly correlated inputs. Many other de">
+<link rel="canonical" href="https://www.gokhanmergen.com/agentic-information-theory/papers/mutual-f-information-subadditivity.html">
+<meta property="og:url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/mutual-f-information-subadditivity.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Agentic Information Theory">
+<meta property="og:title" content="Subadditivity of Mutual f-Information over Product Channels: An Exact Four-Atom Characterization · Agentic Information Theory — Preprints">
+<meta property="og:description" content="Ordinary (Shannon) mutual information has a basic bookkeeping property. Two independent noisy looks at the same signal never tell you more, in total, than the two looks tell you separately. The same holds for two independent channels with possibly correlated inputs. Many other de">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Subadditivity of Mutual f-Information over Product Channels: An Exact Four-Atom Characterization · Agentic Information Theory — Preprints">
+<meta name="twitter:description" content="Ordinary (Shannon) mutual information has a basic bookkeeping property. Two independent noisy looks at the same signal never tell you more, in total, than the two looks tell you separately. The same holds for two independent channels with possibly correlated inputs. Many other de">
+<meta name="citation_title" content="Subadditivity of Mutual f-Information over Product Channels: An Exact Four-Atom Characterization">
+<meta name="citation_author" content="Gökhan Mergen">
+<meta name="citation_publication_date" content="2026/12/13">
+<meta name="citation_technical_report_institution" content="Agentic Information Theory">
+<meta name="citation_abstract_html_url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/mutual-f-information-subadditivity.html">
+<meta name="citation_language" content="en">
+<meta name="citation_keywords" content="f-divergence, mutual f-information, subadditivity, product channels, conditionally independent observations, Hellinger distance, Jensen–Shannon divergence, total variation">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Subadditivity of Mutual f-Information over Product Channels: An Exact Four-Atom Characterization", "author": {"@type": "Person", "name": "Gökhan Mergen"}, "isPartOf": {"@type": "Collection", "name": "Agentic Information Theory — Preprints", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/index.html"}, "datePublished": "2026-12-13", "inLanguage": "en", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/mutual-f-information-subadditivity.html", "description": "Shannon mutual information is subadditive over product channels: two possibly dependent inputs sent through independent channels convey at most the sum of the per-channel informations. Equivalently, two observations that are conditionally independent given a common input carry at most the sum of their separate informations. We determine exactly which convex generators f give a mutual f-information with this property. Subadditivity holds if and only if f is continuously differentiable, has a second derivative at one, and satisfies an explicit inequality for every pair of positive unit-mean rand", "keywords": ["f-divergence", "mutual f-information", "subadditivity", "product channels", "conditionally independent observations", "Hellinger distance", "Jensen–Shannon divergence", "total variation"]}</script>
+<link rel="stylesheet" href="../style.css?v=24cab4115c">
+<script>MathJax={tex:{inlineMath:[["$","$"],["\\(","\\)"]]}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span>Agentic Information Theory</span></a>
+    <nav class="header-nav" aria-label="Main"><a href="index.html" class="nav-active" aria-current="page">Papers</a></nav>
+  </div>
+</header>
+<main id="main">
+<p class="breadcrumb"><a href="index.html">← All papers</a></p>
+<div class="page-head"><h1>Subadditivity of Mutual $f$-Information over Product Channels: An Exact Four-Atom Characterization</h1><div class="badges"><span class="badge badge-paper-in-review" title="Pending Lean 4 validation: has blocking items (Lean proofs, source checks, scope or novelty) to clear before validation.">Pending Lean validation</span></div></div>
+<p class="provenance">Statistical Info Theory &amp; Testing · Note Preprint · 2 review rounds · Updated Dec 19, 2026</p>
+<div class="paper-related"><span class="muted">About:</span> <span class="chip">Which f-Divergences Give Subadditive Mutual Information over Product Channels?</span></div>
+
+<section class="prose"><h2>Plain-language summary</h2><p>Ordinary (Shannon) mutual information has a basic bookkeeping property. Two independent noisy looks at the same signal never tell you more, in total, than the two looks tell you separately. The same holds for two independent channels with possibly correlated inputs. Many other dependence measures are built the same way from an f-divergence, and it was open which of them keep this property. This note gives an exact answer: the generator f must be smooth (continuously differentiable, with a second derivative at one) and must pass an explicit inequality that involves only random variables taking at most four values. Consequently, every failure can be exhibited with a signal of at most four states and two yes/no observations. The criterion settles several standard measures negatively. Total variation fails, with an explicit example, and so does every measure whose generator has a kink. Squared Hellinger distance, Jensen–Shannon divergence and triangular discrimination fail, and so does every symmetric divergence whose generator is finite at zero and has nonzero curvature at one. Power divergences fail for every order below (√5−1)/2 and every order above one. The small counterexamples are certified by exact rational and interval arithmetic. The main theorems are not yet formalized in Lean 4.</p></section>
+<section class="prose"><h2>Abstract</h2><p>Shannon mutual information is subadditive over product channels: two possibly dependent inputs sent through independent channels convey at most the sum of the per-channel informations. Equivalently, two observations that are conditionally independent given a common input carry at most the sum of their separate informations. We determine exactly which convex generators $f$ give a mutual $f$-information with this property. Subadditivity holds if and only if $f$ is continuously differentiable, has a second derivative at one, and satisfies an explicit inequality for every pair of positive unit-mean random variables supported on at most four atoms. The proof combines a likelihood-ratio form of the subadditivity gap, successive rare-output limits, and a moment-polytope bound on the number of atoms. Hence every violation has a witness with at most four input states and two binary observations. A single four-state channel defeats every generator with a corner at one, which gives an explicit counterexample for total-variation information. For generators with finite value at zero and bounded slope, subadditivity forces $f(0)+2f'(1)+f''(1)\le f'(\infty)$. Consequently, no symmetric $f$-divergence with finite generator value at zero and positive curvature at one is subadditive, including squared Hellinger, Jensen–Shannon and triangular discrimination. Power divergences of order $\alpha$ fail for every $\alpha&lt;(\sqrt5-1)/2$ and every $\alpha&gt;1$. Explicit two-state counterexamples are certified in exact rational and interval arithmetic.</p></section>
+<p class="muted"><strong>Index terms:</strong> $f$-divergence, mutual $f$-information, subadditivity, product channels, conditionally independent observations, Hellinger distance, Jensen–Shannon divergence, total variation.</p>
+<div class="callout"><p><strong>Validation &amp; availability.</strong> This work was carried out by AI agents under human direction. The main results were validated by machine-checked Lean 4 proofs or certified numerical computation and were cross-checked by independent AI referee agents; no separate human review was performed. Full manuscripts are currently pending institutional review; for inquiries contact <a href="mailto:gokhanmergen@gmail.com">gokhanmergen@gmail.com</a>.</p><p class="muted small" style="margin-top:0.5rem;margin-bottom:0">The research of Gökhan Mergen was conducted in his personal capacity and outside the scope of his employment with Alphabet Inc. The views expressed are his own and do not necessarily reflect those of his employer.</p></div>
+<details class="cite" open><summary>How to cite</summary><div class="cite-row"><pre id="cite-txt-mutual-f-information-subadditivity" class="cite-text">G. Mergen, “Subadditivity of Mutual f-Information over Product Channels: An Exact Four-Atom Characterization,” Preprint, Agentic Information Theory, draft of Dec. 13, 2026.</pre><button type="button" class="copy-btn" data-copy="cite-txt-mutual-f-information-subadditivity">Copy</button></div><div class="cite-row"><pre id="cite-bib-mutual-f-information-subadditivity" class="cite-bib">@misc{mergen2026-mutual-f-information-subadditivity,
+  author       = {Mergen, G{\&quot;o}khan},
+  title        = {{Subadditivity of Mutual $f$-Information over Product Channels: An Exact Four-Atom Characterization}},
+  howpublished = {Preprint, Agentic Information Theory},
+  year         = {2026},
+  month        = dec,
+  note         = {Draft preprint, 2026-12-13}
+}</pre><button type="button" class="copy-btn" data-copy="cite-bib-mutual-f-information-subadditivity">Copy</button></div></details>
+</main>
+<script>document.addEventListener('click',function(e){var b=e.target.closest('[data-copy]');if(!b)return;var t=document.getElementById(b.getAttribute('data-copy')).textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)},function(){var r=document.createRange();r.selectNodeContents(document.getElementById(b.getAttribute('data-copy')));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Press Ctrl/Cmd+C'})});</script>
+</body>
+</html>

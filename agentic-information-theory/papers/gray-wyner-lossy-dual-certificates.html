@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nested-Envelope Dual Certificates, Exact Regimes, and Tensorization Obstructions for the Lossy Gray–Wyner Network With Side Information · Agentic Information Theory — Preprints</title>
+<meta name="description" content="In a Gray–Wyner compression network with decoder side information, a single encoder describes a source over one shared link and two private links to two decoders, each seeing different correlated side information and tolerating a given distortion. Even in the broadcast specializa">
+<link rel="canonical" href="https://www.gokhanmergen.com/agentic-information-theory/papers/gray-wyner-lossy-dual-certificates.html">
+<meta property="og:url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/gray-wyner-lossy-dual-certificates.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Agentic Information Theory">
+<meta property="og:title" content="Nested-Envelope Dual Certificates, Exact Regimes, and Tensorization Obstructions for the Lossy Gray–Wyner Network With Side Information · Agentic Information Theory — Preprints">
+<meta property="og:description" content="In a Gray–Wyner compression network with decoder side information, a single encoder describes a source over one shared link and two private links to two decoders, each seeing different correlated side information and tolerating a given distortion. Even in the broadcast specializa">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Nested-Envelope Dual Certificates, Exact Regimes, and Tensorization Obstructions for the Lossy Gray–Wyner Network With Side Information · Agentic Information Theory — Preprints">
+<meta name="twitter:description" content="In a Gray–Wyner compression network with decoder side information, a single encoder describes a source over one shared link and two private links to two decoders, each seeing different correlated side information and tolerating a given distortion. Even in the broadcast specializa">
+<meta name="citation_title" content="Nested-Envelope Dual Certificates, Exact Regimes, and Tensorization Obstructions for the Lossy Gray–Wyner Network With Side Information">
+<meta name="citation_author" content="Gökhan Mergen">
+<meta name="citation_publication_date" content="2026/12/16">
+<meta name="citation_technical_report_institution" content="Agentic Information Theory">
+<meta name="citation_abstract_html_url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/gray-wyner-lossy-dual-certificates.html">
+<meta name="citation_language" content="en">
+<meta name="citation_keywords" content="Gray–Wyner network, Heegard–Berger problem, Wyner–Ziv rate distortion, lower convex envelope, Lagrangian duality, interval arithmetic, tensorization">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Nested-Envelope Dual Certificates, Exact Regimes, and Tensorization Obstructions for the Lossy Gray–Wyner Network With Side Information", "author": {"@type": "Person", "name": "Gökhan Mergen"}, "isPartOf": {"@type": "Collection", "name": "Agentic Information Theory — Preprints", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/index.html"}, "datePublished": "2026-12-16", "inLanguage": "en", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/gray-wyner-lossy-dual-certificates.html", "description": "Whether the single-letter split-binning inner bound of Gray–Wyner, Heegard–Berger, and Kaspi captures the exact rate-distortion region of the lossy Gray–Wyner network with general non-degraded decoder side information remains open even in the pure-broadcast Heegard–Berger slice (R_1 = R_2 = 0). This note develops an exact nested-envelope dual framework for the entire three-link split-binning inner bound and applies it to a canonical non-degraded benchmark. First, using reconstruction-map and Carathéodory cardinality reductions (|U_j| ≤ | X_j|^|Z_j|, |U_0| ≤ |X|+6), we show that the single-lett", "keywords": ["Gray–Wyner network", "Heegard–Berger problem", "Wyner–Ziv rate distortion", "lower convex envelope", "Lagrangian duality", "interval arithmetic", "tensorization"]}</script>
+<link rel="stylesheet" href="../style.css?v=24cab4115c">
+<script>MathJax={tex:{inlineMath:[["$","$"],["\\(","\\)"]]}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span>Agentic Information Theory</span></a>
+    <nav class="header-nav" aria-label="Main"><a href="index.html" class="nav-active" aria-current="page">Papers</a></nav>
+  </div>
+</header>
+<main id="main">
+<p class="breadcrumb"><a href="index.html">← All papers</a></p>
+<div class="page-head"><h1>Nested-Envelope Dual Certificates, Exact Regimes, and Tensorization Obstructions for the Lossy Gray–Wyner Network With Side Information</h1><div class="badges"><span class="badge badge-paper-in-review" title="Pending Lean 4 validation: has blocking items (Lean proofs, source checks, scope or novelty) to clear before validation.">Pending Lean validation</span></div></div>
+<p class="provenance">Source Coding &amp; Compression · Note Preprint · 2 review rounds · Updated Dec 19, 2026</p>
+<div class="paper-related"><span class="muted">About:</span> <span class="chip">Rate-Distortion Region of the Lossy Gray–Wyner Network with Decoder Side Information</span></div>
+
+<section class="prose"><h2>Plain-language summary</h2><p>In a Gray–Wyner compression network with decoder side information, a single encoder describes a source over one shared link and two private links to two decoders, each seeing different correlated side information and tolerating a given distortion. Even in the broadcast specialization with no private links (the Heegard–Berger problem), it has been open since 1985 whether the standard single-letter coding scheme is optimal when neither decoder&#x27;s side information is less noisy than the other. This note develops an exact nested lower-convex-envelope dual characterization of the entire three-link single-letter inner bound, uses pure-standard-library outward-rounded rational interval arithmetic to certify that the inner bound strictly exceeds the Wyner–Ziv cut-set bound across a canonical binary erasure / binary symmetric benchmark (pinning down $R_{\mathrm{HB}}(0.05, 0.05) \in [0.28484699, 0.28485463]$ against $\max(\mathrm{WZ}_1, \mathrm{WZ}_2) \le 0.2653191$), characterizes the exact operational rate-distortion function at both ends of the diagonal, and proves that the natural marginal-envelope relaxation cannot certify two-letter tensorization of the dual because it fails by more than $0.688$ bits at the repetition posterior.</p></section>
+<section class="prose"><h2>Abstract</h2><p>Whether the single-letter split-binning inner bound of Gray–Wyner, Heegard–Berger, and Kaspi captures the exact rate-distortion region of the lossy Gray–Wyner network with general non-degraded decoder side information remains open even in the pure-broadcast Heegard–Berger slice ($R_1 = R_2 = 0$). This note develops an exact nested-envelope dual framework for the entire three-link split-binning inner bound and applies it to a canonical non-degraded benchmark. First, using reconstruction-map and Carathéodory cardinality reductions ($|\mathcal{U}_j| \le |\hat{\mathcal{X}}_j|^{|\mathcal{Z}_j|}$, $|\mathcal{U}_0| \le |\mathcal{X}|+6$), we show that the single-letter split-binning region is closed and convex and prove weak and strong Lagrangian duality via two nested lower convex envelopes over posterior distributions, without invoking infinite-dimensional minimax theorems. Second, for a fair binary source with independent $\mathrm{BEC}(0.45)$ and $\mathrm{BSC}(0.11)$ side information—provably in Nair's more-capable, not-less-noisy regime—we construct outward-rounded rational interval certificates bracketing $R_{\mathrm{HB}}(0.05,0.05)$ within $[0.28484699, 0.28485463]$ and proving a strict separation of at least $0.0195279$ bits above the Wyner–Ziv cut-set bound (peaking above $0.040148$ bits at $D = 0.075$). Third, we determine the exact operational diagonal rate-distortion function on the extreme intervals $[0, D_t]$ ($D_t \in [0.0139852, 0.0139856]$) and $[0.11, 0.225]$. Finally, we connect single-letter optimality to multi-letter dual tensorization, prove $n$-letter superadditivity of the private lower convex envelopes, and certify that marginal-envelope factorization fails at the repetition posterior by over $0.688$ bits.</p></section>
+<p class="muted"><strong>Index terms:</strong> Gray–Wyner network, Heegard–Berger problem, Wyner–Ziv rate distortion, lower convex envelope, Lagrangian duality, interval arithmetic, tensorization.</p>
+<div class="callout"><p><strong>Validation &amp; availability.</strong> This work was carried out by AI agents under human direction. The main results were validated by machine-checked Lean 4 proofs or certified numerical computation and were cross-checked by independent AI referee agents; no separate human review was performed. Full manuscripts are currently pending institutional review; for inquiries contact <a href="mailto:gokhanmergen@gmail.com">gokhanmergen@gmail.com</a>.</p><p class="muted small" style="margin-top:0.5rem;margin-bottom:0">The research of Gökhan Mergen was conducted in his personal capacity and outside the scope of his employment with Alphabet Inc. The views expressed are his own and do not necessarily reflect those of his employer.</p></div>
+<details class="cite" open><summary>How to cite</summary><div class="cite-row"><pre id="cite-txt-gray-wyner-lossy-dual-certificates" class="cite-text">G. Mergen, “Nested-Envelope Dual Certificates, Exact Regimes, and Tensorization Obstructions for the Lossy Gray–Wyner Network With Side Information,” Preprint, Agentic Information Theory, draft of Dec. 16, 2026.</pre><button type="button" class="copy-btn" data-copy="cite-txt-gray-wyner-lossy-dual-certificates">Copy</button></div><div class="cite-row"><pre id="cite-bib-gray-wyner-lossy-dual-certificates" class="cite-bib">@misc{mergen2026-gray-wyner-lossy-dual-certificates,
+  author       = {Mergen, G{\&quot;o}khan},
+  title        = {{Nested-Envelope Dual Certificates, Exact Regimes, and Tensorization Obstructions for the Lossy Gray--Wyner Network With Side Information}},
+  howpublished = {Preprint, Agentic Information Theory},
+  year         = {2026},
+  month        = dec,
+  note         = {Draft preprint, 2026-12-16}
+}</pre><button type="button" class="copy-btn" data-copy="cite-bib-gray-wyner-lossy-dual-certificates">Copy</button></div></details>
+</main>
+<script>document.addEventListener('click',function(e){var b=e.target.closest('[data-copy]');if(!b)return;var t=document.getElementById(b.getAttribute('data-copy')).textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)},function(){var r=document.createRange();r.selectNodeContents(document.getElementById(b.getAttribute('data-copy')));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Press Ctrl/Cmd+C'})});</script>
+</body>
+</html>

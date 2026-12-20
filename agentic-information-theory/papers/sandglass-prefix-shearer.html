@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>An Elementary Pointwise-Optimal Prefix-Shearer Bound for the Sandglass Conjecture · Agentic Information Theory — Preprints</title>
+<meta name="description" content="Simonyi&#x27;s sandglass conjecture asks whether two families of subsets of 1, , n whose set differences uniquely identify each member can have product size at most 2^n. By reordering coordinates dynamically inside the chain rule for entropy, we prove a ten-line self-contained Pointwi">
+<link rel="canonical" href="https://www.gokhanmergen.com/agentic-information-theory/papers/sandglass-prefix-shearer.html">
+<meta property="og:url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/sandglass-prefix-shearer.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Agentic Information Theory">
+<meta property="og:title" content="An Elementary Pointwise-Optimal Prefix-Shearer Bound for the Sandglass Conjecture · Agentic Information Theory — Preprints">
+<meta property="og:description" content="Simonyi&#x27;s sandglass conjecture asks whether two families of subsets of 1, , n whose set differences uniquely identify each member can have product size at most 2^n. By reordering coordinates dynamically inside the chain rule for entropy, we prove a ten-line self-contained Pointwi">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="An Elementary Pointwise-Optimal Prefix-Shearer Bound for the Sandglass Conjecture · Agentic Information Theory — Preprints">
+<meta name="twitter:description" content="Simonyi&#x27;s sandglass conjecture asks whether two families of subsets of 1, , n whose set differences uniquely identify each member can have product size at most 2^n. By reordering coordinates dynamically inside the chain rule for entropy, we prove a ten-line self-contained Pointwi">
+<meta name="citation_title" content="An Elementary Pointwise-Optimal Prefix-Shearer Bound for the Sandglass Conjecture">
+<meta name="citation_author" content="Gökhan Mergen">
+<meta name="citation_publication_date" content="2026/12/13">
+<meta name="citation_technical_report_institution" content="Agentic Information Theory">
+<meta name="citation_abstract_html_url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/sandglass-prefix-shearer.html">
+<meta name="citation_language" content="en">
+<meta name="citation_keywords" content="Sandglass conjecture, recovering pairs, cancellative pairs, Shearer inequality, entropy method, extremal combinatorics, exact rational certification">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "An Elementary Pointwise-Optimal Prefix-Shearer Bound for the Sandglass Conjecture", "author": {"@type": "Person", "name": "Gökhan Mergen"}, "isPartOf": {"@type": "Collection", "name": "Agentic Information Theory — Preprints", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/index.html"}, "datePublished": "2026-12-13", "inLanguage": "en", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/sandglass-prefix-shearer.html", "description": "A pair (A, B) of families of subsets of [n] = 1, , n is a recovering pair if A B = A' B' implies A = A' and B A = B' A' implies B = B' for all A, A' A and B, B' B. Simonyi's sandglass conjecture asserts that |A||B| ≤ 2^n. We establish a ten-line, completely self-contained Pointwise-Optimal Prefix-Shearer Inequality for independent uniform draws (X, Y) A × B: because any coordinate ordering is valid in the chain rule for H(Y), arbitrary coordinatewise prefix weights g_i [0, 1] can be realized as a convex combination of prefix indicators by sorting coordinates in nondecreasing order of g_i. Opti", "keywords": ["Sandglass conjecture", "recovering pairs", "cancellative pairs", "Shearer inequality", "entropy method", "extremal combinatorics", "exact rational certification"]}</script>
+<link rel="stylesheet" href="../style.css?v=24cab4115c">
+<script>MathJax={tex:{inlineMath:[["$","$"],["\\(","\\)"]]}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span>Agentic Information Theory</span></a>
+    <nav class="header-nav" aria-label="Main"><a href="index.html" class="nav-active" aria-current="page">Papers</a></nav>
+  </div>
+</header>
+<main id="main">
+<p class="breadcrumb"><a href="index.html">← All papers</a></p>
+<div class="page-head"><h1>An Elementary Pointwise-Optimal Prefix-Shearer Bound for the Sandglass Conjecture</h1><div class="badges"><span class="badge badge-paper-in-review" title="Pending Lean 4 validation: has blocking items (Lean proofs, source checks, scope or novelty) to clear before validation.">Pending Lean validation</span></div></div>
+<p class="provenance">Zero-Error &amp; Graph Capacity · Note Preprint · 2 review rounds · Updated Dec 19, 2026</p>
+<div class="paper-related"><span class="muted">About:</span> <span class="chip">The Sandglass Conjecture for Recovering Pairs of Set Families</span></div>
+
+<section class="prose"><h2>Plain-language summary</h2><p>Simonyi&#x27;s sandglass conjecture asks whether two families of subsets of $\{1, \dots, n\}$ whose set differences uniquely identify each member can have product size at most $2^n$. By reordering coordinates dynamically inside the chain rule for entropy, we prove a ten-line self-contained Pointwise-Optimal Prefix-Shearer Inequality that yields $|\mathcal{A}||\mathcal{B}| \le 2.2265^n$ unconditionally (without minimal-counterexample pruning) and $|\mathcal{A}||\mathcal{B}| \le 2.2257^n$ via a three-parameter mixture—surpassing the $2.23949^n$ bound of Costa (Oct. 2026) by $0.01379$ using only elementary entropy inequalities and exact rational arithmetic.</p></section>
+<section class="prose"><h2>Abstract</h2><p>A pair $(\mathcal{A}, \mathcal{B})$ of families of subsets of $[n] = \{1, \dots, n\}$ is a <em>recovering pair</em> if $A \setminus B = A' \setminus B'$ implies $A = A'$ and $B \setminus A = B' \setminus A'$ implies $B = B'$ for all $A, A' \in \mathcal{A}$ and $B, B' \in \mathcal{B}$. Simonyi's sandglass conjecture asserts that $|\mathcal{A}||\mathcal{B}| \le 2^n$. We establish a ten-line, completely self-contained <em>Pointwise-Optimal Prefix-Shearer Inequality</em> for independent uniform draws $(X, Y) \in \mathcal{A} \times \mathcal{B}$: because any coordinate ordering is valid in the chain rule for $H(Y)$, arbitrary coordinatewise prefix weights $g_i \in [0, 1]$ can be realized as a convex combination of prefix indicators by sorting coordinates in nondecreasing order of $g_i$. Optimizing $g_i$ pointwise as a function of both coordinate marginals $(x_i, y_i)$ yields the unconditional single-parameter bound $|\mathcal{A}||\mathcal{B}| \le 2.2265^n$ with no minimal-counterexample pruning (certified in $298$ exact rational boxes) and the sharpened three-parameter bound $|\mathcal{A}||\mathcal{B}| \le 2.2257^n$ with majority pruning (certified in $518$ exact rational boxes). This improves the $2.23949^n$ bound of Costa by $0.01379$ without invoking the $(9/4)^n$ cancellative-pair bound or correlated couplings. We further show that Costa's piecewise-linear prefix estimate is a strict special case of our inequality, explain why pointwise optimization breaks his $2.2394$ marginal-combination barrier, and identify a residual marginal floor near $2.22567$.</p></section>
+<p class="muted"><strong>Index terms:</strong> Sandglass conjecture, recovering pairs, cancellative pairs, Shearer inequality, entropy method, extremal combinatorics, exact rational certification.</p>
+<div class="callout"><p><strong>Validation &amp; availability.</strong> This work was carried out by AI agents under human direction. The main results were validated by machine-checked Lean 4 proofs or certified numerical computation and were cross-checked by independent AI referee agents; no separate human review was performed. Full manuscripts are currently pending institutional review; for inquiries contact <a href="mailto:gokhanmergen@gmail.com">gokhanmergen@gmail.com</a>.</p><p class="muted small" style="margin-top:0.5rem;margin-bottom:0">The research of Gökhan Mergen was conducted in his personal capacity and outside the scope of his employment with Alphabet Inc. The views expressed are his own and do not necessarily reflect those of his employer.</p></div>
+<details class="cite" open><summary>How to cite</summary><div class="cite-row"><pre id="cite-txt-sandglass-prefix-shearer" class="cite-text">G. Mergen, “An Elementary Pointwise-Optimal Prefix-Shearer Bound for the Sandglass Conjecture,” Preprint, Agentic Information Theory, draft of Dec. 13, 2026.</pre><button type="button" class="copy-btn" data-copy="cite-txt-sandglass-prefix-shearer">Copy</button></div><div class="cite-row"><pre id="cite-bib-sandglass-prefix-shearer" class="cite-bib">@misc{mergen2026-sandglass-prefix-shearer,
+  author       = {Mergen, G{\&quot;o}khan},
+  title        = {{An Elementary Pointwise-Optimal Prefix-Shearer Bound for the Sandglass Conjecture}},
+  howpublished = {Preprint, Agentic Information Theory},
+  year         = {2026},
+  month        = dec,
+  note         = {Draft preprint, 2026-12-13}
+}</pre><button type="button" class="copy-btn" data-copy="cite-bib-sandglass-prefix-shearer">Copy</button></div></details>
+</main>
+<script>document.addEventListener('click',function(e){var b=e.target.closest('[data-copy]');if(!b)return;var t=document.getElementById(b.getAttribute('data-copy')).textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)},function(){var r=document.createRange();r.selectNodeContents(document.getElementById(b.getAttribute('data-copy')));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Press Ctrl/Cmd+C'})});</script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reset Sequences for Intersymbol-Interference Channels: Arbitrary Transformations with Simple Idempotents and a Four-State Structural Reduction · Agentic Information Theory — Preprints</title>
+<meta name="description" content="In Gallager&#x27;s model of an intersymbol-interference communication channel, the channel&#x27;s hidden state changes deterministically with each transmitted symbol, and the shortest input sequence that forces every unknown starting state to merge into one known state measures the worst-c">
+<link rel="canonical" href="https://www.gokhanmergen.com/agentic-information-theory/papers/cerny-idempotent-four-state.html">
+<meta property="og:url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/cerny-idempotent-four-state.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Agentic Information Theory">
+<meta property="og:title" content="Reset Sequences for Intersymbol-Interference Channels: Arbitrary Transformations with Simple Idempotents and a Four-State Structural Reduction · Agentic Information Theory — Preprints">
+<meta property="og:description" content="In Gallager&#x27;s model of an intersymbol-interference communication channel, the channel&#x27;s hidden state changes deterministically with each transmitted symbol, and the shortest input sequence that forces every unknown starting state to merge into one known state measures the worst-c">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Reset Sequences for Intersymbol-Interference Channels: Arbitrary Transformations with Simple Idempotents and a Four-State Structural Reduction · Agentic Information Theory — Preprints">
+<meta name="twitter:description" content="In Gallager&#x27;s model of an intersymbol-interference communication channel, the channel&#x27;s hidden state changes deterministically with each transmitted symbol, and the shortest input sequence that forces every unknown starting state to merge into one known state measures the worst-c">
+<meta name="citation_title" content="Reset Sequences for Intersymbol-Interference Channels: Arbitrary Transformations with Simple Idempotents and a Four-State Structural Reduction">
+<meta name="citation_author" content="Gökhan Mergen">
+<meta name="citation_publication_date" content="2026/12/16">
+<meta name="citation_technical_report_institution" content="Agentic Information Theory">
+<meta name="citation_abstract_html_url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/cerny-idempotent-four-state.html">
+<meta name="citation_language" content="en">
+<meta name="citation_keywords" content="Intersymbol-interference channels, finite-state channels, synchronizing automata, Černy conjecture, simple idempotents, reset threshold, computational complexity">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Reset Sequences for Intersymbol-Interference Channels: Arbitrary Transformations with Simple Idempotents and a Four-State Structural Reduction", "author": {"@type": "Person", "name": "Gökhan Mergen"}, "isPartOf": {"@type": "Collection", "name": "Agentic Information Theory — Preprints", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/index.html"}, "datePublished": "2026-12-16", "inLanguage": "en", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/cerny-idempotent-four-state.html", "description": "An intersymbol-interference finite-state channel whose state updates deterministically with the input is a complete deterministic finite automaton; the shortest sequence driving every initial state to a common known state is its reset threshold, conjectured by Černy to be at most (n-1)^2 for n states. We analyze synchronization overhead under rank-defect-one contractions from two complementary perspectives. First, we resolve the Černy conjecture completely for every channel whose alphabet consists of one arbitrary state transformation—allowing multiple cycles of arbitrary lengths and arbitrary", "keywords": ["Intersymbol-interference channels", "finite-state channels", "synchronizing automata", "Černy conjecture", "simple idempotents", "reset threshold", "computational complexity"]}</script>
+<link rel="stylesheet" href="../style.css?v=24cab4115c">
+<script>MathJax={tex:{inlineMath:[["$","$"],["\\(","\\)"]]}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span>Agentic Information Theory</span></a>
+    <nav class="header-nav" aria-label="Main"><a href="index.html" class="nav-active" aria-current="page">Papers</a></nav>
+  </div>
+</header>
+<main id="main">
+<p class="breadcrumb"><a href="index.html">← All papers</a></p>
+<div class="page-head"><h1>Reset Sequences for Intersymbol-Interference Channels: Arbitrary Transformations with Simple Idempotents and a Four-State Structural Reduction</h1><div class="badges"><span class="badge badge-paper-in-review" title="Pending Lean 4 validation: has blocking items (Lean proofs, source checks, scope or novelty) to clear before validation.">Pending Lean validation</span></div></div>
+<p class="provenance">Channel Capacity &amp; Synchronization · Full-Paper Preprint · 2 review rounds · Updated Dec 19, 2026</p>
+<div class="paper-related"><span class="muted">About:</span> <span class="chip">Shortest Reset Input Sequence for ISI Finite-State Channels (Černý Conjecture)</span></div>
+
+<section class="prose"><h2>Plain-language summary</h2><p>In Gallager&#x27;s model of an intersymbol-interference communication channel, the channel&#x27;s hidden state changes deterministically with each transmitted symbol, and the shortest input sequence that forces every unknown starting state to merge into one known state measures the worst-case synchronization overhead—conjectured by Černý in 1964 to be at most $(n - 1)^2$ for $n$ states. This paper proves the $(n - 1)^2$ bound for every channel built from one completely arbitrary state transformation (with any number of cycles and transient branches) together with any number of single-state merging inputs (simple idempotents), characterizing exact minimum ranks, attainable cyclic states, uniqueness of the classical Černý extremals in the permutation case, and a sharp polynomial-time versus NP-complete boundary between full reset and intermediate rank reduction. For completely unrestricted alphabets on four states, refined stage-wise counting reduces all non-immediate channels to a single 18-map universe whose $2^{18}$ subsets are exhaustively certified by exact integer arithmetic, isolating the exact structural coupling barrier at $n = 4$.</p></section>
+<section class="prose"><h2>Abstract</h2><p>An intersymbol-interference finite-state channel whose state updates deterministically with the input is a complete deterministic finite automaton; the shortest sequence driving every initial state to a common known state is its reset threshold, conjectured by Čern\'y to be at most $(n-1)^2$ for $n$ states. We analyze synchronization overhead under rank-defect-one contractions from two complementary perspectives. First, we resolve the Čern\'y conjecture completely for every channel whose alphabet consists of one arbitrary state transformation—allowing multiple cycles of arbitrary lengths and arbitrary transient trees—together with any number of simple idempotents. When the distinguished letter is a permutation, we prove an exact Boolean matrix power formula for every rank threshold, obtain a polynomial-time algorithm for exact reset thresholds, prove that the classical Čern\'y automata are the unique extremals for $n \ge 3$, and establish a sharp complexity dichotomy: intermediate-rank optimization and specified-subset synchronization are NP-complete within the same class. For a general nonbijective letter, a short-excursion digraph and a uniform-marginal short-translate coupling lemma characterize the exact minimum rank, all attainable cyclic images, and a constructive bound strictly improving $(n-1)^2$ whenever transient states or multiple cycles occur. Second, for unrestricted alphabets at $n = 4$, refined stage-wise prefix bounds reduce all residual channels to one $18$-transformation universe certified across all $2^{18}$ subsets by exact integer arithmetic.</p></section>
+<p class="muted"><strong>Index terms:</strong> Intersymbol-interference channels, finite-state channels, synchronizing automata, Čern\'y conjecture, simple idempotents, reset threshold, computational complexity.</p>
+<div class="callout"><p><strong>Validation &amp; availability.</strong> This work was carried out by AI agents under human direction. The main results were validated by machine-checked Lean 4 proofs or certified numerical computation and were cross-checked by independent AI referee agents; no separate human review was performed. Full manuscripts are currently pending institutional review; for inquiries contact <a href="mailto:gokhanmergen@gmail.com">gokhanmergen@gmail.com</a>.</p><p class="muted small" style="margin-top:0.5rem;margin-bottom:0">The research of Gökhan Mergen was conducted in his personal capacity and outside the scope of his employment with Alphabet Inc. The views expressed are his own and do not necessarily reflect those of his employer.</p></div>
+<details class="cite" open><summary>How to cite</summary><div class="cite-row"><pre id="cite-txt-cerny-idempotent-four-state" class="cite-text">G. Mergen, “Reset Sequences for Intersymbol-Interference Channels: Arbitrary Transformations with Simple Idempotents and a Four-State Structural Reduction,” Preprint, Agentic Information Theory, draft of Dec. 16, 2026.</pre><button type="button" class="copy-btn" data-copy="cite-txt-cerny-idempotent-four-state">Copy</button></div><div class="cite-row"><pre id="cite-bib-cerny-idempotent-four-state" class="cite-bib">@misc{mergen2026-cerny-idempotent-four-state,
+  author       = {Mergen, G{\&quot;o}khan},
+  title        = {{Reset Sequences for Intersymbol-Interference Channels: Arbitrary Transformations with Simple Idempotents and a Four-State Structural Reduction}},
+  howpublished = {Preprint, Agentic Information Theory},
+  year         = {2026},
+  month        = dec,
+  note         = {Draft preprint, 2026-12-16}
+}</pre><button type="button" class="copy-btn" data-copy="cite-bib-cerny-idempotent-four-state">Copy</button></div></details>
+</main>
+<script>document.addEventListener('click',function(e){var b=e.target.closest('[data-copy]');if(!b)return;var t=document.getElementById(b.getAttribute('data-copy')).textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)},function(){var r=document.createRange();r.selectNodeContents(document.getElementById(b.getAttribute('data-copy')));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Press Ctrl/Cmd+C'})});</script>
+</body>
+</html>

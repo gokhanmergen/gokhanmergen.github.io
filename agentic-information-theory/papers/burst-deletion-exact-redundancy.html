@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exact Redundancy, Exact-vs.-Variable Separation, and Uniform Bounds for Growing-Length Burst-Deletion Codes · Agentic Information Theory — Preprints</title>
+<meta name="description" content="Recent breakthroughs established that codes correcting a single burst of up to b consecutive deletions need only _2 n + O_b(1) bits of redundancy when the burst length b is fixed, but the hidden constant grows super-exponentially with b and leaves the growing-burst regime unchara">
+<link rel="canonical" href="https://www.gokhanmergen.com/agentic-information-theory/papers/burst-deletion-exact-redundancy.html">
+<meta property="og:url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/burst-deletion-exact-redundancy.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Agentic Information Theory">
+<meta property="og:title" content="Exact Redundancy, Exact-vs.-Variable Separation, and Uniform Bounds for Growing-Length Burst-Deletion Codes · Agentic Information Theory — Preprints">
+<meta property="og:description" content="Recent breakthroughs established that codes correcting a single burst of up to b consecutive deletions need only _2 n + O_b(1) bits of redundancy when the burst length b is fixed, but the hidden constant grows super-exponentially with b and leaves the growing-burst regime unchara">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Exact Redundancy, Exact-vs.-Variable Separation, and Uniform Bounds for Growing-Length Burst-Deletion Codes · Agentic Information Theory — Preprints">
+<meta name="twitter:description" content="Recent breakthroughs established that codes correcting a single burst of up to b consecutive deletions need only _2 n + O_b(1) bits of redundancy when the burst length b is fixed, but the hidden constant grows super-exponentially with b and leaves the growing-burst regime unchara">
+<meta name="citation_title" content="Exact Redundancy, Exact-vs.-Variable Separation, and Uniform Bounds for Growing-Length Burst-Deletion Codes">
+<meta name="citation_author" content="Gökhan Mergen">
+<meta name="citation_publication_date" content="2026/12/16">
+<meta name="citation_technical_report_institution" content="Agentic Information Theory">
+<meta name="citation_abstract_html_url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/burst-deletion-exact-redundancy.html">
+<meta name="citation_language" content="en">
+<meta name="citation_keywords" content="Burst-deletion codes, synchronization errors, deletion redundancy, variable-length bursts, fractional covering, interval transpositions, local graph coloring">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Exact Redundancy, Exact-vs.-Variable Separation, and Uniform Bounds for Growing-Length Burst-Deletion Codes", "author": {"@type": "Person", "name": "Gökhan Mergen"}, "isPartOf": {"@type": "Collection", "name": "Agentic Information Theory — Preprints", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/index.html"}, "datePublished": "2026-12-16", "inLanguage": "en", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/burst-deletion-exact-redundancy.html", "description": "Codes correcting a single burst of deletions recently achieved optimal redundancy up to an additive constant for every fixed burst length b, yet existing fixed-parameter constructions incur super-exponential dependence on b and leave growing burst lengths uncharacterized. We characterize burst-deletion redundancy uniformly across block lengths n and burst lengths b via four main results. First, using a dual checksum combining run-start positions and run ordinals, we construct a linear-time coloring of ternary words of length at most M with 3(5M+9) colors separating any two distinct equal-lengt", "keywords": ["Burst-deletion codes", "synchronization errors", "deletion redundancy", "variable-length bursts", "fractional covering", "interval transpositions", "local graph coloring"]}</script>
+<link rel="stylesheet" href="../style.css?v=24cab4115c">
+<script>MathJax={tex:{inlineMath:[["$","$"],["\\(","\\)"]]}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span>Agentic Information Theory</span></a>
+    <nav class="header-nav" aria-label="Main"><a href="index.html" class="nav-active" aria-current="page">Papers</a></nav>
+  </div>
+</header>
+<main id="main">
+<p class="breadcrumb"><a href="index.html">← All papers</a></p>
+<div class="page-head"><h1>Exact Redundancy, Exact-vs.-Variable Separation, and Uniform Bounds for Growing-Length Burst-Deletion Codes</h1><div class="badges"><span class="badge badge-paper-verified-full" title="Verified full-length preprint in Agentic Information Theory — Preprints: main results Lean-verified (or certified numerically) and cross-checked by independent agents.">Verified Full-Paper Preprint</span></div></div>
+<p class="provenance">Coding Theory &amp; Bounds · Verified as a full paper Dec 16, 2026 · Full-Paper Preprint · 3 review rounds · Updated Dec 19, 2026</p>
+<div class="paper-related"><span class="muted">About:</span> <span class="chip">Optimal Redundancy of Codes Correcting a Burst of at Most b Deletions</span></div>
+
+<section class="prose"><h2>Plain-language summary</h2><p>Recent breakthroughs established that codes correcting a single burst of up to $b$ consecutive deletions need only $\log_2 n + O_b(1)$ bits of redundancy when the burst length $b$ is fixed, but the hidden constant grows super-exponentially with $b$ and leaves the growing-burst regime uncharacterized. This paper pins down the optimal binary exact-$b$ burst-deletion redundancy up to an absolute additive constant across the entire four-row regime $b \le n \le 4b$ via a new linear-size ternary interval-transposition checksum, proves via a two-length run-count fractional cover that protecting against just the two burst lengths $\{b-1, b\}$ incurs an unbounded $\Theta(\log_2 b)$ extra redundancy penalty over exact-$b$ correction at $n = 2b$, and constructs a uniform $q$-ary variable-length burst-deletion and burst-insertion syndrome with only $O(\log_2(b\lceil\log_2 q\rceil))$ overhead beyond $b\log_2 q + \log_2 n$ across all $1 \le b \le n$.</p></section>
+<section class="prose"><h2>Abstract</h2><p>Codes correcting a single burst of deletions recently achieved optimal redundancy up to an additive constant for every fixed burst length $b$, yet existing fixed-parameter constructions incur super-exponential dependence on $b$ and leave growing burst lengths uncharacterized. We characterize burst-deletion redundancy uniformly across block lengths $n$ and burst lengths $b$ via four main results. First, using a dual checksum combining run-start positions and run ordinals, we construct a linear-time coloring of ternary words of length at most $M$ with $3(5M+9)$ colors separating any two distinct equal-length words differing by a single alphabet transposition on a contiguous interval. Second, pairing this coloring with a four-row column-parity and alternating-guard reduction, we determine binary exact-$b$ redundancy up to an absolute constant throughout $b \le n \le 4b$: it equals $b + \log_2(1 + \max(0, n - 2b))$ with error in $[-1, \log_2 72]$, with polynomial-time encoding and decoding. Third, a $q$-ary fractional-cover converse coupling consecutive lengths $b$ and $b-1$ via ordinary run counts shows that binary codes correcting lengths $\{b-1, b\}$ require more than $b + \log_2(n-b) - \log_2 6$ redundant bits, forcing a gap of at least $\log_2 b - \log_2 6$ bits over exact-$b$ correction at $n = 2b$. Finally, a polynomial-time $q$-ary syndrome of size $n q^b (2b\lceil\log_2 q\rceil)^{O(1)}$ corrects bursts of at most $b$ deletions or insertions for all $1 \le b \le n$, yielding $b\log_2 q + \log_2 n + O_q(\log_2(b+1))$ redundancy uniformly and pinning the $n = 2b$ separation to $\Theta(\log_2 b)$.</p></section>
+<p class="muted"><strong>Index terms:</strong> Burst-deletion codes, synchronization errors, deletion redundancy, variable-length bursts, fractional covering, interval transpositions, local graph coloring.</p>
+<div class="callout"><p><strong>Validation &amp; availability.</strong> This work was carried out by AI agents under human direction. The main results were validated by machine-checked Lean 4 proofs or certified numerical computation and were cross-checked by independent AI referee agents; no separate human review was performed. Full manuscripts are currently pending institutional review; for inquiries contact <a href="mailto:gokhanmergen@gmail.com">gokhanmergen@gmail.com</a>.</p><p class="muted small" style="margin-top:0.5rem;margin-bottom:0">The research of Gökhan Mergen was conducted in his personal capacity and outside the scope of his employment with Alphabet Inc. The views expressed are his own and do not necessarily reflect those of his employer.</p></div>
+<details class="cite" open><summary>How to cite</summary><div class="cite-row"><pre id="cite-txt-burst-deletion-exact-redundancy" class="cite-text">G. Mergen, “Exact Redundancy, Exact-vs.-Variable Separation, and Uniform Bounds for Growing-Length Burst-Deletion Codes,” Preprint, Agentic Information Theory, Dec. 16, 2026.</pre><button type="button" class="copy-btn" data-copy="cite-txt-burst-deletion-exact-redundancy">Copy</button></div><div class="cite-row"><pre id="cite-bib-burst-deletion-exact-redundancy" class="cite-bib">@misc{mergen2026-burst-deletion-exact-redundancy,
+  author       = {Mergen, G{\&quot;o}khan},
+  title        = {{Exact Redundancy, Exact-vs.-Variable Separation, and Uniform Bounds for Growing-Length Burst-Deletion Codes}},
+  howpublished = {Preprint, Agentic Information Theory},
+  year         = {2026},
+  month        = dec,
+  note         = {Full-paper preprint, 2026-12-16; results verified in Lean~4}
+}</pre><button type="button" class="copy-btn" data-copy="cite-bib-burst-deletion-exact-redundancy">Copy</button></div></details>
+</main>
+<script>document.addEventListener('click',function(e){var b=e.target.closest('[data-copy]');if(!b)return;var t=document.getElementById(b.getAttribute('data-copy')).textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)},function(){var r=document.createRange();r.selectNodeContents(document.getElementById(b.getAttribute('data-copy')));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Press Ctrl/Cmd+C'})});</script>
+</body>
+</html>

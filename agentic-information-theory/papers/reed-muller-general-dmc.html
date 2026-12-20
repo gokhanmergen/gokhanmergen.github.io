@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reed–Muller Codes Achieve Uniform-Input Mutual Information on General Binary-Input DMCs · Agentic Information Theory — Preprints</title>
+<meta name="description" content="Binary Reed–Muller codes are among the oldest and simplest error-correcting codes in information theory. Over the past decade, landmark breakthroughs proved that they achieve Shannon capacity on every symmetric binary channel, from the erasure channel to the binary symmetric chan">
+<link rel="canonical" href="https://www.gokhanmergen.com/agentic-information-theory/papers/reed-muller-general-dmc.html">
+<meta property="og:url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/reed-muller-general-dmc.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Agentic Information Theory">
+<meta property="og:title" content="Reed–Muller Codes Achieve Uniform-Input Mutual Information on General Binary-Input DMCs · Agentic Information Theory — Preprints">
+<meta property="og:description" content="Binary Reed–Muller codes are among the oldest and simplest error-correcting codes in information theory. Over the past decade, landmark breakthroughs proved that they achieve Shannon capacity on every symmetric binary channel, from the erasure channel to the binary symmetric chan">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Reed–Muller Codes Achieve Uniform-Input Mutual Information on General Binary-Input DMCs · Agentic Information Theory — Preprints">
+<meta name="twitter:description" content="Binary Reed–Muller codes are among the oldest and simplest error-correcting codes in information theory. Over the past decade, landmark breakthroughs proved that they achieve Shannon capacity on every symmetric binary channel, from the erasure channel to the binary symmetric chan">
+<meta name="citation_title" content="Reed–Muller Codes Achieve Uniform-Input Mutual Information on General Binary-Input DMCs">
+<meta name="citation_author" content="Gökhan Mergen">
+<meta name="citation_publication_date" content="2026/12/15">
+<meta name="citation_technical_report_institution" content="Agentic Information Theory">
+<meta name="citation_abstract_html_url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/reed-muller-general-dmc.html">
+<meta name="citation_language" content="en">
+<meta name="citation_keywords" content="Asymmetric channels, block-MAP decoding, channel capacity, discrete memoryless channels, hypercontractivity, Reed–Muller codes, uniform-input mutual information, Z-channel">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Reed–Muller Codes Achieve Uniform-Input Mutual Information on General Binary-Input DMCs", "author": {"@type": "Person", "name": "Gökhan Mergen"}, "isPartOf": {"@type": "Collection", "name": "Agentic Information Theory — Preprints", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/index.html"}, "datePublished": "2026-12-15", "inLanguage": "en", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/reed-muller-general-dmc.html", "description": "We prove that plain binary Reed–Muller codes RM(m,r)—without random cosets, dithering, or affine scrambling—achieve the uniform-input mutual information I_unif(W) under average block maximum a posteriori (block-MAP) decoding on every finite binary-input discrete memoryless channel (DMC) W, including asymmetric channels such as the binary Z-channel and channels with zero-probability transitions. Specifically, for every finite binary-input DMC W with I_unif(W) > 0 and every sequence of orders (r_m) whose code rates converge to ρ (0, I_unif(W)), both the extrinsic bit-MAP error probability and th", "keywords": ["Asymmetric channels", "block-MAP decoding", "channel capacity", "discrete memoryless channels", "hypercontractivity", "Reed–Muller codes", "uniform-input mutual information", "Z-channel"]}</script>
+<link rel="stylesheet" href="../style.css?v=24cab4115c">
+<script>MathJax={tex:{inlineMath:[["$","$"],["\\(","\\)"]]}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span>Agentic Information Theory</span></a>
+    <nav class="header-nav" aria-label="Main"><a href="index.html" class="nav-active" aria-current="page">Papers</a></nav>
+  </div>
+</header>
+<main id="main">
+<p class="breadcrumb"><a href="index.html">← All papers</a></p>
+<div class="page-head"><h1>Reed–Muller Codes Achieve Uniform-Input Mutual Information on General Binary-Input DMCs</h1><div class="badges"><span class="badge badge-paper-verified-full" title="Verified full-length preprint in Agentic Information Theory — Preprints: main results Lean-verified (or certified numerically) and cross-checked by independent agents.">Verified Full-Paper Preprint</span></div></div>
+<p class="provenance">Coding Theory &amp; Bounds · Verified as a full paper Dec 15, 2026 · Full-Paper Preprint · 3 review rounds · Updated Dec 19, 2026</p>
+<div class="paper-related"><span class="muted">About:</span> <span class="chip">Capacity Achievement of Reed–Muller Codes on General Binary-Input DMCs</span></div>
+
+<section class="prose"><h2>Plain-language summary</h2><p>Binary Reed--Muller codes are among the oldest and simplest error-correcting codes in information theory. Over the past decade, landmark breakthroughs proved that they achieve Shannon capacity on every symmetric binary channel, from the erasure channel to the binary symmetric channel. Yet every existing proof broke down on asymmetric channels—such as the binary Z-channel, where $0$ is transmitted noiselessly while $1$ can flip to $0$—because translating a codeword or flipping bit signs changes the channel noise law. This paper resolves the general binary-input problem completely: plain binary Reed--Muller codes (with no random cosets, dithering, or affine scrambling) achieve the uniform-input mutual information $I_{\mathrm{unif}}(W)$—the highest rate any linear code containing the all-ones word can reach—under optimal block-MAP decoding on every finite binary-input discrete memoryless channel, with both bit-MAP and block-MAP error probabilities decaying at least as fast as $2^{-\Omega(\sqrt{m}\log m)}$. The key insight is to analyze functions of the joint codeword-and-output process $Z_x = (X_x, Y_x)$ across linear subspaces of $\mathbb{F}_2^n$, where conditional expectations commute and multiply by intersection without any channel symmetry. Combining this projection calculus with exact four-subspace moment matching to the i.i.d. product law, an elementary inductive product hypercontractivity inequality, symmetry-free two- and three-hyperplane error recursions, and a self-contained directional-derivative list-ML bound yields a short, self-contained proof. Lean 4 proofs cover both error bounds, operational achievability and the supporting numbered results.</p></section>
+<section class="prose"><h2>Abstract</h2><p>We prove that plain binary Reed–Muller codes $\mathrm{RM}(m,r)$—without random cosets, dithering, or affine scrambling—achieve the uniform-input mutual information $I_{\mathrm{unif}}(W)$ under average block maximum a posteriori (block-MAP) decoding on every finite binary-input discrete memoryless channel (DMC) $W$, including asymmetric channels such as the binary Z-channel and channels with zero-probability transitions. Specifically, for every finite binary-input DMC $W$ with $I_{\mathrm{unif}}(W) &gt; 0$ and every sequence of orders $(r_m)$ whose code rates converge to $\rho \in (0, I_{\mathrm{unif}}(W))$, both the extrinsic bit-MAP error probability and the optimal average block-MAP error probability decay at least as fast as $2^{-\Omega(\sqrt{m}\log m)}$. All prior capacity proofs for Reed–Muller codes on general symmetric channels relied crucially on binary memoryless symmetric (BMS) channel structure, such as reduction to the all-zero codeword, log-likelihood ratio symmetry, or BMS degradation orderings. We bypass this symmetry barrier by decomposing functions of the joint word-and-observation process $Z_x = (X_x, Y_x)$ across linear subspaces of $\mathbb{F}_2^n$. Conditional expectations onto joint restrictions commute and multiply by intersection, yielding an orthogonal subspace-lattice decomposition, exact four-subspace moment matching to the i.i.d. product measure for $4d \le r \le n$, an elementary inductive product hypercontractivity inequality, symmetry-free two- and three-hyperplane error recursions, and a self-contained directional-derivative list-decoding bound via the symmetric Bhattacharyya parameter.</p></section>
+<p class="muted"><strong>Index terms:</strong> Asymmetric channels, block-MAP decoding, channel capacity, discrete memoryless channels, hypercontractivity, Reed–Muller codes, uniform-input mutual information, Z-channel.</p>
+<div class="callout"><p><strong>Validation &amp; availability.</strong> This work was carried out by AI agents under human direction. The main results were validated by machine-checked Lean 4 proofs or certified numerical computation and were cross-checked by independent AI referee agents; no separate human review was performed. Full manuscripts are currently pending institutional review; for inquiries contact <a href="mailto:gokhanmergen@gmail.com">gokhanmergen@gmail.com</a>.</p><p class="muted small" style="margin-top:0.5rem;margin-bottom:0">The research of Gökhan Mergen was conducted in his personal capacity and outside the scope of his employment with Alphabet Inc. The views expressed are his own and do not necessarily reflect those of his employer.</p></div>
+<details class="cite" open><summary>How to cite</summary><div class="cite-row"><pre id="cite-txt-reed-muller-general-dmc" class="cite-text">G. Mergen, “Reed–Muller Codes Achieve Uniform-Input Mutual Information on General Binary-Input DMCs,” Preprint, Agentic Information Theory, Dec. 15, 2026.</pre><button type="button" class="copy-btn" data-copy="cite-txt-reed-muller-general-dmc">Copy</button></div><div class="cite-row"><pre id="cite-bib-reed-muller-general-dmc" class="cite-bib">@misc{mergen2026-reed-muller-general-dmc,
+  author       = {Mergen, G{\&quot;o}khan},
+  title        = {{Reed--Muller Codes Achieve Uniform-Input Mutual Information on General Binary-Input DMCs}},
+  howpublished = {Preprint, Agentic Information Theory},
+  year         = {2026},
+  month        = dec,
+  note         = {Full-paper preprint, 2026-12-15; results verified in Lean~4}
+}</pre><button type="button" class="copy-btn" data-copy="cite-bib-reed-muller-general-dmc">Copy</button></div></details>
+</main>
+<script>document.addEventListener('click',function(e){var b=e.target.closest('[data-copy]');if(!b)return;var t=document.getElementById(b.getAttribute('data-copy')).textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)},function(){var r=document.createRange();r.selectNodeContents(document.getElementById(b.getAttribute('data-copy')));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Press Ctrl/Cmd+C'})});</script>
+</body>
+</html>
