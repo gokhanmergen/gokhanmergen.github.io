@@ -1,5 +1,6 @@
 ---
 slug: last-interface
+private: true
 date: 2026-11-15
 time: 19:00
 category: Work / AI

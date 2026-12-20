@@ -1,5 +1,6 @@
 ---
 slug: immigration-scorecard
+private: true
 date: 2026-10-20
 time: 18:09
 category: Immigration / Policy

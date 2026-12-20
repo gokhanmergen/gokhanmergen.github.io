@@ -1,5 +1,6 @@
 ---
 slug: after-coding
+private: true
 date: 2026-09-23
 category: Agents / Economy
 read_time: 9 min read

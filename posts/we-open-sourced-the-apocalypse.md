@@ -1,5 +1,6 @@
 ---
 slug: we-open-sourced-the-apocalypse
+private: true
 date: 2026-10-25
 time: 14:50
 category: AI / Safety

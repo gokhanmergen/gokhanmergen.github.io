@@ -1,5 +1,6 @@
 ---
 slug: ai-watch
+private: true
 date: 2026-10-31
 time: 17:30
 category: Economy / AI

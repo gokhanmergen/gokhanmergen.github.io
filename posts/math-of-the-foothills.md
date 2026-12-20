@@ -1,5 +1,6 @@
 ---
 slug: math-of-the-foothills
+private: true
 date: 2026-12-11
 category: Futures / AI
 read_time: 13 min read

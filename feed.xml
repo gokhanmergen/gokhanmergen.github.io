@@ -53,20 +53,6 @@ Manual changes will be overwritten.
 &lt;p&gt;Recall the calculator. Once it was everywhere, spending an hour on multi-digit arithmetic by hand lost its point. Students still had to understand arithmetic; they just stopped grinding it out. Math didn&amp;#x27;t die. The floor moved up.&lt;/p&gt;</content:encoded>
     </item>
     <item>
-      <title>The Math of the Foothills: Unpacking Anthropic&#x27;s Model of Recursive Self-Improvement</title>
-      <link>https://www.gokhanmergen.com/blog-math-of-the-foothills.html</link>
-      <guid isPermaLink="true">https://www.gokhanmergen.com/blog-math-of-the-foothills.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Futures / AI</category>
-      <description>A heavyweight team of growth economists just plugged the last two years of AI acceleration into an R&amp;D model.</description>
-      <blog:readTime>13 min read</blog:readTime>
-      <content:encoded>&lt;p&gt;If you have been paying attention to frontier AI over the last few months, it has been hard to shake the feeling that the slope of the curve changed.&lt;/p&gt;
-&lt;p&gt;Two years ago, the best models on earth famously failed to count the &lt;em&gt;r&lt;/em&gt;&amp;#x27;s in &amp;quot;strawberry&amp;quot; or read an analog clock. By late 2026, Claude is writing more than 90% of the code added to Anthropic&amp;#x27;s own codebase, frontier models are helping make fundamental advances in biology, and—as I &lt;a href=&quot;https://www.gokhanmergen.com/blog-math-is-so-back.html&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;recently wrote about&lt;/a&gt;—AI is now solving Millennium Prize–level math problems, including the Riemann Hypothesis.&lt;/p&gt;
-&lt;p&gt;In Silicon Valley, people describe this moment in dramatic prose. Demis Hassabis calls it the &amp;quot;foothills of the singularity.&amp;quot; Dario Amodei warns that progress could soon become &amp;quot;staggeringly fast&amp;quot; unless labs deliberately &amp;quot;pace the frontier.&amp;quot; Skeptics, meanwhile, point to historical hype cycles and ask a fair question: &lt;em&gt;Is this actually recursive self-improvement, or are we just watching the predictable payoff of throwing 5× more compute and 2× more researchers at the problem every year?&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;On December 10, 2026, The Anthropic Institute released a working paper that tries to answer that question with the tools of formal macroeconomics: &lt;a href=&quot;https://www.anthropic.com/research/working-papers/2026-04&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;&lt;em&gt;Recursive Self-Improvement and the Pace of AI Progress&lt;/em&gt;&lt;/a&gt; (Working Paper 2026-04). What makes this paper unusual is its author list: Anthropic&amp;#x27;s Johannes Hermle and Peter McCrory, plus four economists best known from academia—Charles I. Jones, Benjamin F. Jones, and Anton Korinek, all now at Anthropic on leave from their universities, and Stanford&amp;#x27;s Christopher Tonetti. If you know modern growth theory, those names carry weight. Chad Jones literally wrote the canonical 1995 paper on semi-endogenous growth and co-authored &lt;em&gt;&amp;quot;Are Ideas Getting Harder to Find?&amp;quot;&lt;/em&gt;—the classic empirical argument &lt;em&gt;against&lt;/em&gt; effortless exponential acceleration.&lt;/p&gt;
-&lt;p&gt;When the economists most famous for showing that ideas get harder to find sit down to model AI progress and conclude that, absent efforts to pace it, there is a &amp;quot;better than even chance&amp;quot; of broadly superhuman cognitive AI by the end of 2028, it is worth opening the hood and checking the math.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
       <title>Change Happens Slowly, Then All at Once: The Future of Work in 2027</title>
       <link>https://www.gokhanmergen.com/blog-change-happens-slowly.html</link>
       <guid isPermaLink="true">https://www.gokhanmergen.com/blog-change-happens-slowly.html</guid>
@@ -84,22 +70,6 @@ Manual changes will be overwritten.
 &lt;p&gt;For the first time, AI stopped merely advising us from a chat sidebar and started touching the keyboard. Over the past twelve months, we moved well past tiny, one-shot prompts. Today, you can hand an agent a &lt;a href=&quot;https://metr.org/blog/2026-11-20-q4-2026-capability-update/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;substantial, scoped ticket&lt;/a&gt;—refactor a feature pipeline, prototype a new ranking signal from a design doc, reconcile two conflicting click-through dashboards, investigate a failing training run—and watch it run commands, read errors, iterate, and return a finished pull request or report.&lt;/p&gt;</content:encoded>
     </item>
     <item>
-      <title>Futures for AI in 2027</title>
-      <link>https://www.gokhanmergen.com/blog-futures-for-ai-in-2027.html</link>
-      <guid isPermaLink="true">https://www.gokhanmergen.com/blog-futures-for-ai-in-2027.html</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Futures / AI</category>
-      <description>Wall Street thinks the AI boom is cracking. Silicon Valley thinks it is about to explode. A field guide to the potential futures of AI in 2027.</description>
-      <blog:readTime>50 min read</blog:readTime>
-      <content:encoded>&lt;p&gt;&lt;strong&gt;The short version.&lt;/strong&gt; In the final week of November 2026, two groups of very smart, well-informed people are looking at the artificial intelligence industry and drawing opposite conclusions about 2027. Inside San Francisco&amp;#x27;s frontier labs, researchers see AI systems beginning to automate AI research itself—putting 2027 on track for three years of historical progress in a single twelve-month stretch and pushing lab revenue toward $1 trillion. On Wall Street, credit and equity analysts see a multi-trillion-dollar data-center build-out financed with high-risk leverage on investment-grade assumptions, alongside swollen hardware profits that investors no longer believe. Both stories sound impossible to hold at once—until you realize they operate on different layers of the economy and run on different clocks. The most likely 2027 is not a total triumph or a total collapse, but a sharp split: AI capabilities keep surging while the weakest, most leveraged middlemen in the infrastructure boom still crack, concentrating the future of computing in a handful of fortress balance sheets.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;A formatted 47-page print edition is also available as a &lt;a href=&quot;/pubs/futures-for-ai-in-2027/futures-for-ai-in-2027.pdf&quot;&gt;companion PDF&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
-&lt;h2&gt;Executive summary&lt;/h2&gt;
-&lt;p&gt;In late November 2026, three widely read documents arrived within five days of each other. Together, they capture the widest disagreement in modern financial history.&lt;/p&gt;
-&lt;p&gt;This report brings all three perspectives together—translating the financial plumbing and technical benchmarks into plain English, stress-testing each camp&amp;#x27;s blind spots, and mapping out the four realistic futures for 2027. Five core conclusions stand out:&lt;/p&gt;
-&lt;h2&gt;1. Two rooms, one year&lt;/h2&gt;
-&lt;p&gt;Leopold Aschenbrenner begins his November 2026 investor letter with a vivid scene. Half of his day, he writes, is spent talking to Wall Street finance professionals who are convinced the AI boom is winding down. The other half is spent with San Francisco AI researchers who believe they have roughly twelve months left before software agents can perform their own jobs. &lt;em&gt;&amp;quot;Both expect the trend to break in 2027,&amp;quot;&lt;/em&gt; he writes, &lt;em&gt;&amp;quot;just in different directions. I can&amp;#x27;t begin to tell you how strange that is.&amp;quot;&lt;/em&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
       <title>Is AI Eating Jobs? Testing the Missing Millions</title>
       <link>https://www.gokhanmergen.com/blog-is-ai-eating-jobs.html</link>
       <guid isPermaLink="true">https://www.gokhanmergen.com/blog-is-ai-eating-jobs.html</guid>
@@ -115,20 +85,6 @@ Manual changes will be overwritten.
 &lt;h2&gt;1. The replication: the decoupling is real&lt;/h2&gt;
 &lt;p&gt;How do you estimate jobs that never materialized? Shapiro&amp;#x27;s model links quarterly payroll growth to real GDP growth over 1990–2019—including GDP in the current quarter and the two quarters before it, because hiring lags output—and then projects that relationship forward from 2022 Q4 using actual GDP.&lt;/p&gt;
 &lt;p&gt;Rebuilding the model on BLS payrolls and BEA real GDP reproduces both his fit and his headline gaps. The two lags do real work: with them, GDP explains two-thirds of the quarterly variation in payroll growth (\(R^2 = 0.66\) for all private payrolls, matching Shapiro&amp;#x27;s chart, and \(0.68\) for white-collar jobs); without them, \(R^2\) falls by half. Historically, each 1% of GDP growth has gone with about 1.2% more white-collar jobs, offset by a slow downward drift of 1.3% a year when GDP is flat. With GDP expanding at 2.7% a year since late 2022—slightly faster than the 2.5% pace of 1990–2019—the model expects white-collar payrolls to grow 1.9% a year. Instead, they fell 0.5% a year.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>Is AI a Bubble?</title>
-      <link>https://www.gokhanmergen.com/blog-is-ai-a-bubble.html</link>
-      <guid isPermaLink="true">https://www.gokhanmergen.com/blog-is-ai-a-bubble.html</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Markets / AI</category>
-      <description>The technology is real and the demand is real. Whether today&#x27;s trillion-dollar build-out turns out to be a bubble depends on future revenue we cannot yet see.</description>
-      <blog:readTime>10 min read</blog:readTime>
-      <content:encoded>&lt;p&gt;&amp;quot;Is AI a bubble?&amp;quot; may be the most asked question in finance this year. It rarely gets a straight answer, for two reasons. First, &amp;quot;bubble&amp;quot; means different things to different people: high stock prices, building more capacity than anyone will use, or funding it with too much debt. Second, as I argued in &lt;a href=&quot;https://www.gokhanmergen.com/blog-what-is-a-bubble.html&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;my previous post&lt;/a&gt;, you can never &lt;em&gt;prove&lt;/em&gt; a bubble in real time—a massive capital build-out is only a bubble in hindsight if the future revenue fails to materialize.&lt;/p&gt;
-&lt;p&gt;A technology can also be real and still hurt its investors. Britain&amp;#x27;s railways in the 1840s and America&amp;#x27;s fiber-optic networks in the late 1990s changed their economies for good, yet much of the money that built them was lost when demand arrived more slowly than debt came due. So the useful question is not whether AI works—it clearly does. The question is whether the trillions being spent on it will earn their keep, and where fragility is building if growth slows or macro conditions tighten.&lt;/p&gt;
-&lt;p&gt;Prices alone tell only half the story: the Nasdaq sits roughly 30% above its 55-year trend—overvalued and vulnerable to a macro shock, but nowhere near the mania of 2000. Here I look under the hood, at the money going in and the money coming out. The capex and revenue pool figures come from a longer analysis I finished at the end of October 2026, built mostly from company filings, updated for major November developments including Nvidia&amp;#x27;s third-quarter earnings and Anthropic&amp;#x27;s stock-market debut. Every number, formula and source is documented in the companion &lt;a href=&quot;/pubs/is-ai-a-bubble/methods-and-data.pdf&quot;&gt;Methods, Data, and Sources PDF&lt;/a&gt;.&lt;/p&gt;
-&lt;h2&gt;Spending has outrun current revenue&lt;/h2&gt;
-&lt;p&gt;Start with what the AI build-out is for. The chips and data centers that Microsoft, Alphabet, Amazon (AWS), Meta, Oracle and newer players such as CoreWeave, Nebius and xAI are buying serve three businesses: Google&amp;#x27;s and Meta&amp;#x27;s advertising (their ranking and recommendation systems run on the same AI hardware), cloud computing, and the AI labs such as OpenAI and Anthropic. Together that revenue pool comes to about $1.06 trillion in 2026.&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>What Is a Bubble? (And Why Panic Often Wears Its Mask)</title>
@@ -184,19 +140,6 @@ Manual changes will be overwritten.
 &lt;h2&gt;Math Is So Over!&lt;/h2&gt;
 &lt;p&gt;Let&amp;#x27;s be honest about the vertigo first. Something real just ended.&lt;/p&gt;
 &lt;p&gt;For centuries, mathematics was the last great artisanal cathedral of the human mind. It moved at the speed of human thought, coffee, and chalk. A proof wasn&amp;#x27;t just a certificate of truth; it was a social contract. One brilliant mind forged a path through the wilderness, wrote it down in prose, and spent years convincing a handful of peers that every stepping stone held weight.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>Inside the Lean 4 Proof of the Generalized Riemann Hypothesis: A Reader&#x27;s Guide</title>
-      <link>https://www.gokhanmergen.com/blog-grh-reader-guide.html</link>
-      <guid isPermaLink="true">https://www.gokhanmergen.com/blog-grh-reader-guide.html</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Mathematics / AI</category>
-      <description>Levent Alpöge and Claude released a machine-checkable proof of the Riemann Hypothesis with no paper to read. I asked an AI to read the code and explain it.</description>
-      <blog:readTime>2 min read + 43-page guide</blog:readTime>
-      <content:encoded>&lt;p&gt;In November 2026, the mathematician &lt;a href=&quot;https://alpo.ge/&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Levent Alpöge&lt;/a&gt;, who now works at Anthropic, announced that working with Claude he had found a proof of the Riemann Hypothesis, and that the same method resolves the Generalized Riemann Hypothesis for Dirichlet L-functions. In a short companion note, he describes steering the work toward a descendant of Stepanov&amp;#x27;s argument for curves over finite fields, while Claude supplied much of the technical machinery, including the idea of chaining roughly √X theta lifts to imitate the &amp;quot;multiplicity&amp;quot; that the function-field proof relies on. Rather than post what he called a massive unreadable document, he released only the formal proof: a Lean 4 archive of 175,187 files and 17.37 million lines.&lt;/p&gt;
-&lt;p&gt;That left those of us who are curious with a proof no human can read. So I downloaded the archive and the note and asked Google&amp;#x27;s Antigravity agent, running Gemini Neon, to read the Lean source and explain it. The result is the 43-page guide below. It reconstructs the argument&amp;#x27;s architecture from static inspection of the code, starting each section in plain English with analogies and small worked examples before giving the exact statements and inequalities found in the Lean files. It was not written, reviewed or endorsed by Alpöge.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;/pubs/grh-reader-guide/GRH_Reader_Friendly_Guide.pdf&quot;&gt;Read the guide (PDF, 43 pages)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;The guide has been triple checked by AIs (Gemini Neon High x 2, Claude Opus High) for rigor and correctness.&lt;/em&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>What Comes After Chat and Coding? Solving Digital Work.</title>
@@ -262,22 +205,6 @@ Manual changes will be overwritten.
 &lt;p&gt;Two developed late-stage cancer. Another was diagnosed with multiple sclerosis.&lt;/p&gt;
 &lt;p&gt;These are very different illnesses, with different trajectories and prognoses. But watching people confront serious health challenges in public has made something very clear to me: life can change dramatically, without warning.&lt;/p&gt;
 &lt;p&gt;There&amp;#x27;s something particularly powerful about following someone online for years.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>The Last User Interface</title>
-      <link>https://www.gokhanmergen.com/blog-last-interface.html</link>
-      <guid isPermaLink="true">https://www.gokhanmergen.com/blog-last-interface.html</guid>
-      <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
-      <category>Work / AI</category>
-      <description>How AI is becoming the operating system of human intent.</description>
-      <blog:readTime>7 min read</blog:readTime>
-      <content:encoded>&lt;p&gt;Imagine arriving at work on a Monday morning in 2028 (or 2026?). You don&amp;#x27;t open your email. You don&amp;#x27;t launch Salesforce, Excel, Slack, or your project management dashboard. Instead, you ask a simple question: &lt;em&gt;&amp;quot;Good morning. What needs my attention today?&amp;quot;&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;Your AI already has a briefing waiting. Three customer accounts are showing early signs of churn. Last week&amp;#x27;s sales figures have diverged from the forecast. An engineering decision made six months ago is creating a risk for next quarter&amp;#x27;s launch. The AI has already assembled the evidence, modeled possible responses, and prepared an action plan. You challenge an assumption, adjust the priorities, and approve. In seconds, it updates the records, drafts the communications, assigns follow-up tasks, and revises the timeline—without you opening a single application.&lt;/p&gt;
-&lt;p&gt;This is not merely a more sophisticated chatbot. &lt;strong&gt;It represents a fundamental inversion of the relationship between humans and computers.&lt;/strong&gt; For decades, humans have adapted themselves to the rigid logic of software. Now, software is beginning to adapt itself to human intent. And the companies that control this new relationship may become some of the most powerful businesses in the digital economy.&lt;/p&gt;
-&lt;h2&gt;The Human Was Always the Connector&lt;/h2&gt;
-&lt;p&gt;From command lines to smartphones, one dynamic of personal computing has remained unchanged: &lt;strong&gt;the human was still the central coordinator of the computer.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;To understand a market trend, you open a browser. To estimate the financial implications, you switch to a spreadsheet. To discuss the findings, you jump into a messaging app; to organize execution, a project tracker; to communicate the strategy, a slide deck. You spend your day ferrying information between specialized systems—copying, pasting, reformatting, reconciling. In effect, &lt;strong&gt;the human has been the biological API connecting the modern enterprise.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Artificial intelligence challenges that arrangement at its root. A person can increasingly describe the outcome they want and let an intelligent system decide which tools to use, what information to retrieve, and how to assemble the results. The fundamental unit of computing is shifting from the application to the objective.&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>The Reality Distortion Field of Elon Musk</title>
@@ -462,22 +389,6 @@ Manual changes will be overwritten.
 &lt;p&gt;Perhaps consciousness isn&amp;#x27;t something that suddenly switches on at a particular level of intelligence. Perhaps there are countless degrees and forms of subjective experience, from something extraordinarily primitive to the rich inner worlds that humans experience.&lt;/p&gt;</content:encoded>
     </item>
     <item>
-      <title>AI Watch: Economic Indicators</title>
-      <link>https://www.gokhanmergen.com/blog-ai-watch.html</link>
-      <guid isPermaLink="true">https://www.gokhanmergen.com/blog-ai-watch.html</guid>
-      <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Economy / AI</category>
-      <description>What do economic indicators say about AI&#x27;s effect on jobs and the economy?</description>
-      <blog:readTime>6 min read</blog:readTime>
-      <content:encoded>&lt;p&gt;&lt;em&gt;Data through October 23, 2026 for job postings, September 2026 for employment and pay, and 2026 Q2 for output and the labor share.&lt;/em&gt;&lt;/p&gt;
-&lt;h2&gt;1. Job postings&lt;/h2&gt;
-&lt;p&gt;Software postings are 32% above their May 2025 low but 65% below their February 2022 peak; all postings are 36% below theirs. Human resources is back to its pre-pandemic level (+17% over the year); healthcare is flat. The same data reproduce &lt;a href=&quot;https://www.a16z.news/p/charts-of-the-week-job-fud-fades&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;a16z&amp;#x27;s&lt;/a&gt; figures exactly: engineering +29.5%, software +25.7% and manufacturing +13.3% since October 1, 2025.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Tax law.&lt;/strong&gt; The &lt;a href=&quot;https://www.congress.gov/bill/115th-congress/house-bill/1&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Tax Cuts and Jobs Act&lt;/a&gt; of 2017 required firms, from January 2022, to deduct the cost of software development over five years (fifteen for work abroad) instead of at once; US software postings peaked at the end of February. The &lt;a href=&quot;https://www.congress.gov/bill/119th-congress/house-bill/1&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;One Big Beautiful Bill Act&lt;/a&gt;, signed on July 4, 2025, restored immediate deduction for domestic research from 2025, and back to 2022 for small businesses. Both laws were signed by President Trump, the first in his first term and the second in his second, so the 2025 rebound can be read as one law undoing the other&amp;#x27;s drag rather than as a verdict on AI.&lt;/p&gt;
-&lt;p&gt;Other countries, where neither law applies to local firms, separate the two years:&lt;/p&gt;
-&lt;h2&gt;5. Evidence not rebuilt here&lt;/h2&gt;
-&lt;p&gt;&lt;em&gt;Definitions, sources and limits: &lt;a href=&quot;/pubs/ai-watch/methods-and-data.pdf&quot;&gt;Methods and Data&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
       <title>Polarization and Its Discontents</title>
       <link>https://www.gokhanmergen.com/blog-the-great-rotation.html</link>
       <guid isPermaLink="true">https://www.gokhanmergen.com/blog-the-great-rotation.html</guid>
@@ -555,24 +466,6 @@ Manual changes will be overwritten.
 &lt;p&gt;This is not a one-party story. George Soros ($102 million), Mike Bloomberg ($84 million) and Reid Hoffman ($41 million) are on the list, along with Democratic dark-money groups. But the scale is lopsided, and the biggest checkbook in modern American politics points one way.&lt;/p&gt;</content:encoded>
     </item>
     <item>
-      <title>We May Have Just Open-Sourced the Digital Apocalypse</title>
-      <link>https://www.gokhanmergen.com/blog-we-open-sourced-the-apocalypse.html</link>
-      <guid isPermaLink="true">https://www.gokhanmergen.com/blog-we-open-sourced-the-apocalypse.html</guid>
-      <pubDate>Sun, 25 Oct 2026 00:00:00 +0000</pubDate>
-      <category>AI / Safety</category>
-      <description>Recent open-source AI broke the bargain that kept the internet safe.</description>
-      <blog:readTime>12 min read</blog:readTime>
-      <blog:email>send</blog:email>
-      <content:encoded>&lt;p&gt;For years, whenever artificial intelligence came up, I gave the same warning to anyone who would listen: &lt;strong&gt;open-sourcing human-level—or superhuman—AI is utterly, unforgivably irresponsible.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;To me, the logic was painfully obvious. AI is a dual-use technology. You do not open-source the enrichment protocols for nuclear weapons. You do not upload plug-and-play synthesis instructions for weaponized smallpox to GitHub. Open-source AI is one step removed from free, unrestricted AI, and unrestricted AI is unacceptable because it&amp;#x27;s as capable at causing harm as doing good.&lt;/p&gt;
-&lt;p&gt;I made the case in public, too. &lt;a href=&quot;https://www.gokhanmergen.com/blog-machine-economy.html&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;In February, I argued&lt;/a&gt; that &lt;a href=&quot;https://www.gokhanmergen.com/blog-autonomous-ai.html&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;the real threshold is not intelligence, but autonomy&lt;/a&gt;, and that every AI needs an off switch. In October, I tried to be constructive, sketching how &lt;a href=&quot;https://www.gokhanmergen.com/blog-billion-local-ais.html&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;a world of a billion local AIs&lt;/a&gt; might be made survivable: capability ceilings scaled to each class of device, weights locked read-only in hardware, finite operating leases, permissions granted per task rather than per user, and a &amp;quot;police AI&amp;quot; running at all times alongside local agents.&lt;/p&gt;
-&lt;p&gt;Put simply, three properties, in combination, make open frontier weights particularly risky:&lt;/p&gt;
-&lt;p&gt;The &amp;quot;open-source at all costs&amp;quot; crowd brushed these warnings off as alarmist gatekeeping. Open weights, they argued, empower defenders just as much as attackers, and safety guardrails are enough. The first point deserves a real answer: defenders do need frontier models, and need them unrestricted. There is real evidence behind that, and I take it up below rather than waving it away.&lt;/p&gt;
-&lt;p&gt;I would much rather be arguing about safeguards than watching the alternative arrive. But it is October 2026. The bill has come due, and the argument just stopped being hypothetical.&lt;/p&gt;
-&lt;h2&gt;Incident 1: The Internet Breaks&lt;/h2&gt;
-&lt;p&gt;On October 21, the PHP project shipped emergency fixes for two critical flaws that allowed an unauthenticated attacker to execute remote code on a web server. Every version released in the past decade was affected, all the way back to PHP 5.4—and PHP underpins an estimated 70% of the world&amp;#x27;s websites.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
       <title>The Great Temper Tantrum: Why Life Has Felt Broken Since 2020</title>
       <link>https://www.gokhanmergen.com/blog-great-temper-tantrum.html</link>
       <guid isPermaLink="true">https://www.gokhanmergen.com/blog-great-temper-tantrum.html</guid>
@@ -606,22 +499,6 @@ Manual changes will be overwritten.
 &lt;p&gt;Three decades later, Sagan&amp;#x27;s grandchildren are adults, and the passage goes viral every few months, shared by millions of people scrolling ten-second clips on feeds built by a handful of trillion-dollar companies. The medium has become part of the evidence.&lt;/p&gt;
 &lt;p&gt;But recognition is not proof. Sagan&amp;#x27;s passage is a set of testable claims about jobs, power, media, belief and cognition, and thirty years of data can now grade them.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;The short answer:&lt;/strong&gt; Sagan was right about the factories and the concentration of power, right but early about the media, and mostly right about superstition, which now travels through feeds rather than horoscopes. On his central charge, declining critical faculties, he was wrong for seventeen years after he wrote and has been increasingly right since 2012. And the decline is not uniform. It is an hourglass: the most skilled Americans are holding or gaining, the least skilled are falling fast, and the middle is thinning. A rich, technically fluent few above a swelling base that cannot judge what it reads is not a detour from Sagan&amp;#x27;s nightmare. It is how it arrives.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>Who Built the American Engine?</title>
-      <link>https://www.gokhanmergen.com/blog-immigration-scorecard.html</link>
-      <guid isPermaLink="true">https://www.gokhanmergen.com/blog-immigration-scorecard.html</guid>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
-      <category>Immigration / Policy</category>
-      <description>Listen to cable news and immigration looks like a zero-sum drain on American workers. Count the businesses founded, the deficits reduced, and the medals won, then the track record strongly favors immigration.</description>
-      <blog:readTime>9 min read</blog:readTime>
-      <content:encoded>&lt;p&gt;On October 8, 2026, President Donald Trump awarded the nation&amp;#x27;s highest science and technology honors—the National Medal of Science and the National Medal of Technology and Innovation—to six technology leaders: Elon Musk, Sergey Brin, Jensen Huang, Lisa Su, Satya Nadella, and Michael Dell. Five were born abroad, and the companies they founded or lead are worth more than 25% of the S&amp;amp;P 500. That same day, the Department of Labor suspended Microsoft and seven other employers from PERM, the program companies use to sponsor foreign workers for green cards. It also opened visa-fraud investigations into nine top research universities over J-1 visas, the exchange visas many foreign researchers hold. Six weeks earlier, the Department of Homeland Security had proposed a $103,265 fee on petitions for H-1B skilled-worker visas.&lt;/p&gt;
-&lt;p&gt;The usual political story is that immigration is zero-sum: every foreign-born worker takes a native-born worker&amp;#x27;s slot, drains the budget, and dilutes domestic talent. Judge immigration by an unmanaged border and both parties look negligent. Judge it by who starts America&amp;#x27;s companies, who pays down its deficits, who wins its Nobel and Presidential medals, and whose children sweep its Science Olympiads. The verdict is clear: &lt;strong&gt;America&amp;#x27;s superpower status runs on an immigrant talent engine that Washington is actively trying to dismantle.&lt;/strong&gt;&lt;/p&gt;
-&lt;h2&gt;The short version&lt;/h2&gt;
-&lt;p&gt;Every figure in the main text is documented, with sources and methodology, in the appendices.&lt;/p&gt;
-&lt;h2&gt;1. Who we are by the numbers: The 15.4% share&lt;/h2&gt;
-&lt;p&gt;The foreign-born share peaked at &lt;strong&gt;14.8%&lt;/strong&gt; in 1890. Under the 1924 national-origins quotas, it collapsed to &lt;strong&gt;4.7%&lt;/strong&gt; in 1970. The 1965 Hart-Celler Act abolished those quotas, and the share rebuilt: 7.9% in 1990, 12.9% in 2010, a record &lt;strong&gt;15.8% (53.3 million)&lt;/strong&gt; in January 2025, and &lt;strong&gt;15.4% (51.9 million)&lt;/strong&gt; by June 2025. Counting their U.S.-born children, first- and second-generation Americans are 28% of the country.&lt;/p&gt;
-&lt;p&gt;The higher the skill level, the larger the immigrant share: immigrants are overrepresented in the workforce and most overrepresented at the doctoral frontier.&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>Blue or Red?</title>
@@ -854,22 +731,6 @@ Manual changes will be overwritten.
 &lt;p&gt;When anyone can summon a passable answer to a standard question in three seconds, surface-level knowledge loses all market value. Information retrieval is a solved problem. &lt;strong&gt;Synthesis is the new scarcity.&lt;/strong&gt;&lt;/p&gt;</content:encoded>
     </item>
     <item>
-      <title>The Frontier Keeps Moving: What Comes After Coding?</title>
-      <link>https://www.gokhanmergen.com/blog-after-coding.html</link>
-      <guid isPermaLink="true">https://www.gokhanmergen.com/blog-after-coding.html</guid>
-      <pubDate>Wed, 23 Sep 2026 00:00:00 +0000</pubDate>
-      <category>Agents / Economy</category>
-      <description>Intelligence is getting cheap fast, and each capability it saturates stops being the frontier. What comes next after chat and coding?</description>
-      <blog:readTime>9 min read</blog:readTime>
-      <content:encoded>&lt;p&gt;The least useful way to read the AI industry is to look at whoever sits atop the benchmarks this month and assume they will own the future. The more important trend points the other way: intelligence is getting cheap, fast.&lt;/p&gt;
-&lt;p&gt;Epoch AI&amp;#x27;s &lt;em&gt;The Plunging Price of Thought&lt;/em&gt; makes the dynamic explicit. The cost of reaching a fixed level of model performance has been collapsing, often by an order of magnitude or more per year. What only a frontier model could do at a premium price becomes, a short time later, something a smaller and cheaper model does routinely.&lt;/p&gt;
-&lt;p&gt;The implication matters more than any single leaderboard: &lt;strong&gt;intelligence is becoming a commodity.&lt;/strong&gt; What is scarce today is abundant tomorrow, and once a capability becomes abundant, the frontier moves somewhere else.&lt;/p&gt;
-&lt;p&gt;We have already watched this happen with chat. We are watching it happen now with coding. The interesting question is where the frontier goes next. My answer is that it moves in two steps. First to &lt;strong&gt;agency&lt;/strong&gt;: systems that do things rather than explain how to do them. Then to &lt;strong&gt;organization&lt;/strong&gt;: large groups of specialized agents that coordinate like a team, a department, and eventually a company.&lt;/p&gt;
-&lt;h2&gt;What saturation looks like&lt;/h2&gt;
-&lt;p&gt;General-purpose chat is close to saturated for ordinary users. That does not mean progress has stopped. Models still differ in mathematics, writing, research, and multimodal reasoning. But for summarizing a document, drafting an email, explaining a concept, or translating a paragraph, several models are simply good enough.&lt;/p&gt;
-&lt;p&gt;Once five systems can all produce an acceptable answer, being 10% better on a benchmark matters far less commercially than it did when only one or two could do the task at all. Saturation does not mean improvement ends. It means marginal improvement becomes less visible and less valuable to the typical customer, and competition moves up a level.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
       <title>Are Humans Birds, or Are Humans Horses?</title>
       <link>https://www.gokhanmergen.com/blog-birds-or-horses.html</link>
       <guid isPermaLink="true">https://www.gokhanmergen.com/blog-birds-or-horses.html</guid>
@@ -981,24 +842,6 @@ Manual changes will be overwritten.
 &lt;p&gt;&lt;em&gt;“Use Richard Wright’s Minimoog sound from ‘Shine On You Crazy Diamond’ in this section.”&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;The AI could then automatically generate the keyboard parts.&lt;/p&gt;
 &lt;p&gt;What makes this revolutionary is the &lt;strong&gt;transfer of the skill of “playing an instrument” to AI&lt;/strong&gt;. You would no longer need to be an exceptional guitarist, pianist, or drummer. What you would need instead is &lt;em&gt;taste&lt;/em&gt;—the ability to act as a curator.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>The Signal Changes Form</title>
-      <link>https://www.gokhanmergen.com/blog-signal-changes-form.html</link>
-      <guid isPermaLink="true">https://www.gokhanmergen.com/blog-signal-changes-form.html</guid>
-      <pubDate>Tue, 21 Jan 2025 00:00:00 +0000</pubDate>
-      <category>Career / AI</category>
-      <description>A record for my sons and for any young person unsure which door to open: METU, Cornell, Qualcomm, a trading firm, Apple and Google, the evenings of study behind every turn, the mistakes, and the few principles that persisted.</description>
-      <blog:readTime>19 min read</blog:readTime>
-      <content:encoded>&lt;h2&gt;&lt;strong&gt;Prologue: Two Years Early&lt;/strong&gt;&lt;/h2&gt;
-&lt;p&gt;I was riding in a car on the highway, watching a World Cup match on my laptop.&lt;/p&gt;
-&lt;p&gt;Today that sentence sounds ordinary. At the time, almost no one could have said it. There was no iPhone yet, no real mobile browser, almost no YouTube. People sent texts and a little email from tiny screens. The match was streaming over a phone we had built ourselves at Qualcomm, and nothing like it was in anyone&amp;#x27;s hands yet.&lt;/p&gt;
-&lt;p&gt;Inside the team, we had been asking one another, honestly, who would ever need this. In that car, I had my answer.&lt;/p&gt;
-&lt;p&gt;I had that experience about two years before everyone else, and it changed my sense of what was coming. The future stopped being an equation and became something I had lived. A technology can look unnecessary right up until it becomes inevitable.&lt;/p&gt;
-&lt;p&gt;Moments like that are rare. At almost every turn of my life, I could see only a few steps ahead.&lt;/p&gt;
-&lt;p&gt;Roughly every five years, the work I do for a living has changed shape. I began as an academic researcher, became a signal-processing engineer, then a quantitative trader, then a data scientist. Today I lead a machine learning team at Google.&lt;/p&gt;
-&lt;p&gt;From the outside, the path looks planned: METU, Cornell, Qualcomm, a trading firm, Apple, Google, each name handing off neatly to the next. From the inside it never felt that way. What carried me was not a plan. It was curiosity, a habit of studying in the evenings, people who knew more than I did, and a willingness to stop being the person I had been five years earlier.&lt;/p&gt;
-&lt;p&gt;Only looking back do I see that these were not separate careers. They were one thread. In every job I was looking for the same thing: a faint, meaningful pattern buried in a great deal of noise. The signal never went away. It only changed form.&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>The Awakening of Artificial Intelligence: A New Era of Unparalleled Creativity and Discovery</title>

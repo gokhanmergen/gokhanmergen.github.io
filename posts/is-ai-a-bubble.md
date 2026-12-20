@@ -1,5 +1,6 @@
 ---
 slug: is-ai-a-bubble
+private: true
 date: 2026-11-25
 time: 21:00
 category: Markets / AI

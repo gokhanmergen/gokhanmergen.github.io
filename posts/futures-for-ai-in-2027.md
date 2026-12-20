@@ -1,5 +1,6 @@
 ---
 slug: futures-for-ai-in-2027
+private: true
 date: 2026-11-28
 time: 14:50
 category: Futures / AI

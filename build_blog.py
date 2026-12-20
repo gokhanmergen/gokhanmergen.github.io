@@ -135,6 +135,8 @@ class Post:
     published_time: time = time(0)
     # Email subscribers get the post only once its front matter says "email: send".
     email: bool = False
+    # Private posts stay in posts/ but are skipped from blog.html, feed.xml, and HTML output.
+    private: bool = False
     # Words of the title shown in color on the article page, with their hex
     # colors, from "title_colors: Blue #1D5BC4, Red #C1302B".
     title_colors: Tuple[Tuple[str, str], ...] = ()
@@ -229,12 +231,15 @@ def parse_post(path: Path) -> Post:
         translation_of=fields.get("translation_of"),
         published_time=time.fromisoformat(fields.get("time", "00:00")),
         email=fields.get("email") == "send",
+        private=fields.get("private", "false").lower() == "true",
         title_colors=parse_title_colors(path, fields),
         title_markup=fields["title"],
         archive_title_markup=fields.get("archive_title", fields["title"]),
     )
     if fields.get("email", "send") != "send":
         raise ValueError(f"{path.name}: email must be 'send' or left out, not {fields['email']}")
+    if fields.get("private", "false").lower() not in ("true", "false"):
+        raise ValueError(f"{path.name}: private must be 'true' or 'false', not {fields['private']}")
     if post.lang not in UI_TEXT:
         raise ValueError(f"Unsupported lang for {post.slug}: {post.lang}")
     return post
@@ -810,10 +815,24 @@ def render_post(post: Post, number: int, next_post: Optional[Post], versions: Li
 
 def build() -> None:
     all_posts = load_posts()
-    posts = [post for post in all_posts if post.translation_of is None]
+    private_originals = {post.slug for post in all_posts if post.translation_of is None and post.private}
+    private_posts = [
+        post for post in all_posts
+        if post.private or (post.translation_of in private_originals)
+    ]
+    for post in private_posts:
+        stale = ROOT / post.filename
+        if stale.exists():
+            stale.unlink()
+
+    public_posts = [
+        post for post in all_posts
+        if not post.private and post.translation_of not in private_originals
+    ]
+    posts = [post for post in public_posts if post.translation_of is None]
     original_slugs = {post.slug for post in posts}
     translations: Dict[str, List[Post]] = {}
-    for post in all_posts:
+    for post in public_posts:
         if post.translation_of is None:
             continue
         if post.translation_of not in original_slugs:
@@ -835,7 +854,8 @@ def build() -> None:
             )
 
     translation_count = sum(len(items) for items in translations.values())
-    print(f"Built {len(posts)} posts and {translation_count} translations from {POSTS_DIR.name}/")
+    private_note = f" ({len(private_posts)} private skipped)" if private_posts else ""
+    print(f"Built {len(posts)} posts and {translation_count} translations from {POSTS_DIR.name}/{private_note}")
 
 
 if __name__ == "__main__":

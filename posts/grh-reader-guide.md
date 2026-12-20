@@ -1,5 +1,6 @@
 ---
 slug: grh-reader-guide
+private: true
 date: 2026-11-20
 time: 22:00
 category: Mathematics / AI
