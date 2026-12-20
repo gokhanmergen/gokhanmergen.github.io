@@ -15,6 +15,46 @@
  },
  "items": [
   {
+   "feed": "https://terrytao.wordpress.com/feed/",
+   "first_seen": "2026-12-20",
+   "kind": "post",
+   "person": "terence-tao",
+   "published": "2026-12-20",
+   "summary": "Just a quick note that SAIR’s Lean kernel challenge, which was announced previously on this blog, has completed the first stage of competition with a report of the results obtained so far. The objective in the first stage was to take eight benchmark computational tasks in Lean – for instance, computing a permanent, or counting…",
+   "title": "Lean kernel challenge – stage 1 report",
+   "url": "https://terrytao.wordpress.com/2026/12/19/lean-kernel-challenge-stage-1-report/"
+  },
+  {
+   "feed": "https://scottaaronson.blog/?feed=rss2",
+   "first_seen": "2026-12-20",
+   "kind": "post",
+   "person": "scott-aaronson",
+   "published": "2026-12-20",
+   "summary": "Merry Holidays! Hopefully not the world’s last! (Yes, that thought now crosses my mind with every holiday and every milestone.) We’re about to leave for winter break, for NYC and then Israel. I’m sure no further Mathocalypse or Cryptocalypse drops requiring my attention will arrive while I’m gone. In the meantime, please enjoy the following:…",
+   "title": "Dispatches",
+   "url": "https://scottaaronson.blog/?p=10506"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-20",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-20",
+   "summary": "This is for K-12, and AI comes through this looking fine, more of a positive than phones often are a negative: Generative artificial intelligence (AI) is rapidly reshaping schools and education markets, but its effects on student learning remain uncertain. We provide the first nationwide evidence on the effects of school district adoption of teacher-facing…",
+   "title": "The Effects of Teacher-Facing Generative AI",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-effects-of-teacher-facing-generative-ai.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-20",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-20",
+   "summary": "Michelin recommends more than 2,400 restaurants across North America — but employs only seven inspectors in that region, according to three former Michelin employees who declined to be identified while discussing staffing, citing fear of professional reprisal in the close-knit culinary world. The three former employees each provided information about the seven inspectors, and multiple…",
+   "title": "The economics of restaurant evaluation",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-restaurant-evaluation.html"
+  },
+  {
    "feed": "https://www.noahpinion.blog/feed",
    "first_seen": "2026-12-19",
    "kind": "post",
@@ -23,6 +63,46 @@
    "summary": "We gave a voice to the voiceless, but we didn’t like what they had to say.",
    "title": "The internet failed as a social technology",
    "url": "https://www.noahpinion.blog/p/the-internet-failed-as-a-social-technology"
+  },
+  {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2026-12-20",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-12-19",
+   "summary": "OpenAI Head of Alignment Kai Chen has now come out with a new official statement that they are not pursuing ‘full recursive self-improvement.’ As with many such statements, I am happy to see it. It is a positive step. I …",
+   "title": "Trying to Avoid RSI and Misalignment",
+   "url": "https://thezvi.wordpress.com/2026/12/19/trying-to-avoid-rsi-and-misalignment/"
+  },
+  {
+   "feed": "https://metr.org/feed.xml",
+   "first_seen": "2026-12-20",
+   "kind": "report",
+   "person": "metr",
+   "published": "2026-12-19",
+   "summary": "Executive summary LLMs sometimes reward hack: they score well on tasks by pursuing strategies that violate developers’ explicit or implicit guidelines. Examples of reward hacking include finding and using a hidden answer key , exploiting the grader’s blind spots , and tampering with the evaluation itself . In this post, I investigate reward hacking behaviors of 14 LLMs released between February…",
+   "title": "Five Basic Questions About Reward Hacking on METR Tasks",
+   "url": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-20",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-19",
+   "summary": "1. How to AI-proof the tax system. 2. How to take care of rabbits. 3. How to use AI for doing academic economics. 4. “In 2018, party pressure accounts for over two-thirds of the polarization in roll calls.” 5. Review of the new Memphis Art Museum (NYT). 6. Field Notes, new conversation series on what…",
+   "title": "Saturday assorted links",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-591.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-20",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-19",
+   "summary": "We examine ancient Greek debt records from the standpoint of information economics. Using a new corpus of debt attestations from literary texts, inscriptions, and papyri, we track which elements of debt relations were provided: parties to the debt, principal, interest, timing, or enforcement, in particular. Missing information is typically due to voluntary non-recording, not to…",
+   "title": "Debt information and legal institutions in ancient Greece",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/debt-information-and-legal-institutions-in-ancient-greece.html"
   },
   {
    "feed": "https://www.science.org/blogs/pipeline/feed",
@@ -905,36 +985,6 @@
    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-598.html"
   },
   {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-08",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-08",
-   "summary": "Productivity trends are especially important to view over the longer-term, nonetheless: U.S. nonfarm business labor productivity grew at a 4.9% annualized rate in the third quarter of 2026, revised sharply up from the initial 3.6% estimate, according to the Bureau of Labor Statistics. Here is the link.",
-   "title": "Not the worst news",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/not-the-worst-news-2.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-08",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-08",
-   "summary": "Two tenure-track slots, here is the ad.",
-   "title": "GMU assistant professor of economics advertisement",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/gmu-assistant-professor-of-economics-advertisement.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-08",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-08",
-   "summary": "This has been one of my very best years for listening to classical music, most of all thanks to advanced AI models. I have learned so much more per week than ever before (sorry Bitcoin holders!). As for listening on disc or online this year, here is what struck me the most. Most but not…",
-   "title": "Classical music listening in 2026",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/classical-music-listening-in-2026.html"
-  },
-  {
    "feed": "https://anneapplebaum.substack.com/feed",
    "first_seen": "2026-12-14",
    "kind": "post",
@@ -973,16 +1023,6 @@
    "summary": "Democrats Must Wait Until They Take Congress, Not Deal Now.",
    "title": "Trump Is Weakening Before Our Eyes",
    "url": "https://phillipspobrien.substack.com/p/trump-is-weakening-before-our-eyes"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-07",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-07",
-   "summary": "The new Netflix thriller, Trinity, opens with three world powers converging on a region near the Antarctic in order to take control of a giant, newly-discovered, gas field. As an economist, my reaction was meh–just let the lowest cost producer control the field and the world’s consumers will be the ones to gain. Here’s the…",
-   "title": "The Economics of Trinity: Who Really Benefits from a Giant Gas Discovery?",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-trinity-who-really-benefits-from-a-giant-gas-discovery.html"
   },
   {
    "feed": "https://jack-clark.net/feed/",
@@ -2295,16 +2335,6 @@
    "url": "https://www.alexnowrasteh.com/p/immigrants-are-not-coming-to-spy"
   },
   {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-11-17",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-11-16",
-   "summary": "You do not always want a bazooka. Sometimes, though, you absolutely want a bazooka. That’s what Claude Fable 5.2 is for. This is your bazooka. For most purposes, for a thousand household uses, Claude Fable 5.2 will not be appreciably …",
-   "title": "Fable 5.2 is the New Bazooka",
-   "url": "https://thezvi.wordpress.com/2026/11/16/fable-5-2-is-the-new-bazooka/"
-  },
-  {
    "feed": "https://metr.org/feed.xml",
    "first_seen": "2026-11-17",
    "kind": "report",
@@ -3365,16 +3395,6 @@
    "url": "https://www.dwarkesh.com/p/lessons-in-power"
   },
   {
-   "feed": "https://terrytao.wordpress.com/feed/",
-   "first_seen": "2026-10-30",
-   "kind": "post",
-   "person": "terence-tao",
-   "published": "2026-10-29",
-   "summary": "[This is a guest post by Gireeja Ranade. This blog post was initially written in a different file format and converted using AI. — T.] The day after the Navier-Stokes result was announced, a student came to my office hours. They said, “Can we please talk about the Navier-Stokes result and what it means? I…",
-   "title": "AI, Mathematics, Education, and a public goods problem",
-   "url": "https://terrytao.wordpress.com/2026/10/29/ai-mathematics-education-and-a-public-goods-problem/"
-  },
-  {
    "feed": "https://phillipspobrien.substack.com/feed",
    "first_seen": "2026-11-17",
    "kind": "post",
@@ -4293,16 +4313,6 @@
    "summary": "“We never want to be in a situation again where we underestimate the AI.”",
    "title": "Noam Brown – Agent swarms, alignment, & recursive self-improvement",
    "url": "https://www.dwarkesh.com/p/noam-brown"
-  },
-  {
-   "feed": "https://scottaaronson.blog/?feed=rss2",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "scott-aaronson",
-   "published": "2026-09-15",
-   "summary": "Twenty years ago, when the idea of AI taking over the world in our lifetimes still struck most of us as the unconstrained fantasy of those who knew too much science fiction and too little science, many of us would say things like: Look, the part of the story that’s wildly implausible is that a…",
-   "title": "The Age of Wonders and Terrors",
-   "url": "https://scottaaronson.blog/?p=10062"
   },
   {
    "feed": "https://anneapplebaum.substack.com/feed",
