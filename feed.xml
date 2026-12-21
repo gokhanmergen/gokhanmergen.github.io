@@ -14,6 +14,21 @@ Manual changes will be overwritten.
     <description>Essays by Gökhan Mergen on artificial intelligence, work, creativity, and the systems built around them.</description>
     <language>en</language>
     <item>
+      <title>The Price of the Gold Rush: AI and Unemployment in Switzerland</title>
+      <link>https://www.gokhanmergen.com/blog-price-of-the-gold-rush.html</link>
+      <guid isPermaLink="true">https://www.gokhanmergen.com/blog-price-of-the-gold-rush.html</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Work / AI</category>
+      <description>The gold-rush hypothesis holds for now. Switzerland shows what getting there costs, and who pays first.</description>
+      <blog:readTime>8 min read</blog:readTime>
+      <content:encoded>&lt;p&gt;In a series of essays, from &lt;a href=&quot;https://www.gokhanmergen.com/blog-ai-job-apocalypse.html&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Why the Upcoming AI Job-Apocalypse Predictions Will Be Proven Wrong&lt;/a&gt; to &lt;a href=&quot;https://www.gokhanmergen.com/blog-gold-rush-without-miners.html&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;A Gold Rush Without Miners?&lt;/a&gt;, I have tested a hypothesis against the data: that the AI job apocalypse is overhyped, and that AI is more likely to set off a gold rush than a wave of mass unemployment.&lt;/p&gt;
+&lt;p&gt;Until now, the data mostly pointed that way. Studies in the US, Denmark, Norway and Finland found small or no effects of generative AI on employment; the clearest signal was fewer young people hired into exposed jobs. In &lt;a href=&quot;https://www.gokhanmergen.com/blog-is-ai-eating-jobs.html&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Is AI Eating Jobs?&lt;/a&gt;, I found the US white-collar job gap real but not clearly caused by AI.&lt;/p&gt;
+&lt;p&gt;This month, five economists at the University of Zurich and ETH Zurich, among them David Dorn of China Shock fame, released &lt;a href=&quot;https://jklaeui.github.io/download/DEKMS_genai_unemployment.pdf&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;“Generative AI and Unemployment”&lt;/a&gt;. It is the first study to track flows into and out of unemployment using a whole country’s unemployment insurance records. It adds data the earlier studies lacked: in Switzerland, the authors find that AI is already raising unemployment, that the effect is still growing, and that it hits the highly educated hardest. Here is what the paper shows, what it does not, and what it adds to the picture.&lt;/p&gt;
+&lt;h2&gt;Why Switzerland Is the Canary&lt;/h2&gt;
+&lt;p&gt;If you wanted to find AI unemployment early, Switzerland is where you would look. Three things set it apart.&lt;/p&gt;
+&lt;p&gt;The design is simple. Measure each occupation’s exposure as the share of its tasks GPT-4 can do in half the time, using the well-known “GPTs are GPTs” scores. Then compare unemployment in exposed and unexposed occupations within the same industry, before and after ChatGPT’s release in November 2022. A software developer and a clerk at the same bank are compared directly, so a slump that hits the whole bank washes out. Five years of data before ChatGPT, through a full business cycle and COVID, show whether exposed jobs were already on a different path. They were not.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>The &quot;If and Only If&quot; of Intelligence: Why Continual Learning Is Everything</title>
       <link>https://www.gokhanmergen.com/blog-if-and-only-if-of-intelligence.html</link>
       <guid isPermaLink="true">https://www.gokhanmergen.com/blog-if-and-only-if-of-intelligence.html</guid>
