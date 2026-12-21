@@ -15,6 +15,36 @@
  },
  "items": [
   {
+   "feed": "https://www.noahpinion.blog/feed",
+   "first_seen": "2026-12-21",
+   "kind": "post",
+   "person": "noah-smith",
+   "published": "2026-12-21",
+   "summary": "Thinking about a future where less of us is lost.",
+   "title": "The Universe has memory now",
+   "url": "https://www.noahpinion.blog/p/the-universe-has-memory-now"
+  },
+  {
+   "feed": "https://terrytao.wordpress.com/feed/",
+   "first_seen": "2026-12-21",
+   "kind": "post",
+   "person": "terence-tao",
+   "published": "2026-12-21",
+   "summary": "[This is a guest post by Adam Larios. This blog post was initially written in a different file format and converted using AI. — T.] Monsters and robots on the beach When I heard the news that OpenAI had possibly cracked the Navier–Stokes $1,000,000 prize problem, I remembered the cold morning in the San Juan…",
+   "title": "AI and the Infinite Beach of Mathematics",
+   "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/"
+  },
+  {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2026-12-21",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-12-20",
+   "summary": "Let me state the general problem first, then move to the specific challenge. Periodically we get arguments of the form ‘you predicted before that future superintelligent AIs will do [X] in the future, but they are not doing [X] now, …",
+   "title": "Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment",
+   "url": "https://thezvi.wordpress.com/2026/12/20/lack-of-observed-active-damage-from-ai-misalignment-is-not-evidence-of-lower-future-risk-from-misalignment/"
+  },
+  {
    "feed": "https://terrytao.wordpress.com/feed/",
    "first_seen": "2026-12-20",
    "kind": "post",
@@ -53,6 +83,16 @@
    "summary": "Michelin recommends more than 2,400 restaurants across North America — but employs only seven inspectors in that region, according to three former Michelin employees who declined to be identified while discussing staffing, citing fear of professional reprisal in the close-knit culinary world. The three former employees each provided information about the seven inspectors, and multiple…",
    "title": "The economics of restaurant evaluation",
    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-restaurant-evaluation.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-21",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-20",
+   "summary": "1. Coby Lefkowitz favorite recent buildings (my picks would differ). 2. What does literature add to social science? 3. Amazon drone delivery in the Cleveland area. 4. Improving robot security. 5. Major grants to Chinese universities. 6. Andrew Batson best books he read this year list. 7. What transformative growth would look like in equities…",
+   "title": "Sunday assorted links",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-595.html"
   },
   {
    "feed": "https://www.noahpinion.blog/feed",
@@ -973,16 +1013,6 @@
    "summary": "Welcome to this rare double edition of RTFB (Read the Bill). We got two important bills on December 7 in California, AB 1 and SB 27. This post examines them both. We also got SB 11, which would impose an …",
    "title": "RTFB: California Bills AB 1 and SB 27",
    "url": "https://thezvi.wordpress.com/2026/12/08/rtfb-california-bills-ab-1-and-sb-27/"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-09",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-08",
-   "summary": "1. AI-driven growth and the change in the primary deficit? 2. A Matt Clancy scenario for semi-explosive growth. 3. Fertility and status correlations, across the American decades. 4. Latin America embraces data centers (WSJ). 5. “AURA is physical AI brought into the IVF lab, a system that perceives, reasons, and executes the 200-plus precise steps…",
-   "title": "Tuesday assorted links",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-598.html"
   },
   {
    "feed": "https://anneapplebaum.substack.com/feed",
@@ -2215,16 +2245,6 @@
    "url": "https://www.alexnowrasteh.com/p/cato-study-immigrants-are-twice-as"
   },
   {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-11-18",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-11-17",
-   "summary": "This scandal is a really big deal. Jensen Huang has resigned after multiple affairs came to light, one of them with alleged Chinese spy Alice Huang who also helped smuggle billions in Nvidia chips, and another with a direct report …",
-   "title": "Jensen Huang Really Liked Selling China Advanced AI Chips",
-   "url": "https://thezvi.wordpress.com/2026/11/17/jensen-huang-really-liked-selling-china-advanced-ai-chips/"
-  },
-  {
    "feed": "https://snyder.substack.com/feed",
    "first_seen": "2026-11-24",
    "kind": "podcast",
@@ -3345,16 +3365,6 @@
    "url": "https://www.alexnowrasteh.com/p/us-immigrant-share-growing-at-the"
   },
   {
-   "feed": "https://terrytao.wordpress.com/feed/",
-   "first_seen": "2026-10-31",
-   "kind": "post",
-   "person": "terence-tao",
-   "published": "2026-10-30",
-   "summary": "Edgar Assing, Valentin Blomer, and Farrell Brumley are organizing an event at the Hausdorff Center in Bonn on Jan 11-15 to discuss recent developments regarding the Riemann zeta function and allied functions. From the announcement: “This includes in particular the recently established proof of the quasi Riemann Hypothesis over the rational numbers as well as over general…",
-   "title": "Collaborative retreat: New developments in the theory of zeta functions",
-   "url": "https://terrytao.wordpress.com/2026/10/30/collaborative-retreat-new-developments-in-the-theory-of-zeta-functions/"
-  },
-  {
    "feed": "https://scottaaronson.blog/?feed=rss2",
    "first_seen": "2026-10-31",
    "kind": "post",
@@ -3373,16 +3383,6 @@
    "summary": "17% of biology preprints acknowledge LLM use, nearly matching specialized tools like AlphaFold. Epoch AI analyzes trends in AI acknowledgment in research.",
    "title": "LLM use is acknowledged almost as often as specialized AI tools in biology preprints",
    "url": "https://epoch.ai/data-insights/biorxiv-llms-vs-ai-tools"
-  },
-  {
-   "feed": "https://www.noahpinion.blog/feed",
-   "first_seen": "2026-10-29",
-   "kind": "post",
-   "person": "noah-smith",
-   "published": "2026-10-29",
-   "summary": "AI can do things humans researchers can’t, even in groups.",
-   "title": "A golden age of science is coming",
-   "url": "https://www.noahpinion.blog/p/a-golden-age-of-science-is-coming"
   },
   {
    "feed": "https://www.dwarkesh.com/feed",
@@ -4613,16 +4613,6 @@
    "summary": "The Sick Until Proven Healthy Trap",
    "title": "Deborah Cohen: The Wellness-Industrial Complex",
    "url": "https://erictopol.substack.com/p/deborah-cohen-the-wellness-industrial"
-  },
-  {
-   "feed": "https://www.alexnowrasteh.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "alex-nowrasteh",
-   "published": "2026-08-22",
-   "summary": "It would create a massive new power for presidents to abuse.",
-   "title": "Can Presidents Exempt People from US Law?",
-   "url": "https://www.alexnowrasteh.com/p/can-presidents-exempt-people-from"
   }
  ]
 }
