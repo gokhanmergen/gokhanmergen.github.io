@@ -14,6 +14,25 @@ Manual changes will be overwritten.
     <description>Essays by Gökhan Mergen on artificial intelligence, work, creativity, and the systems built around them.</description>
     <language>en</language>
     <item>
+      <title>The &quot;If and Only If&quot; of Intelligence: Why Continual Learning Is Everything</title>
+      <link>https://www.gokhanmergen.com/blog-if-and-only-if-of-intelligence.html</link>
+      <guid isPermaLink="true">https://www.gokhanmergen.com/blog-if-and-only-if-of-intelligence.html</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Futures / AI</category>
+      <description>The missing piece isn’t more parameters, longer context windows, or another benchmark conquered. It is continual learning.</description>
+      <blog:readTime>5 min read</blog:readTime>
+      <content:encoded>&lt;p&gt;Every few months, the AI world erupts into the same exhausted debate: &lt;em&gt;Have we reached AGI yet?&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;One camp points to models acing PhD-level exams, writing production code, and solving Olympiad math problems. The other camp points to a model that still makes baffling common-sense errors, forgets instructions from ten minutes ago, or fails to adapt to a simple change in a workflow. The goalposts keep shifting because, deep down, we know something fundamental is still missing—even if we struggle to name it.&lt;/p&gt;
+&lt;p&gt;The missing piece isn’t more parameters, longer context windows, or another benchmark conquered. It is &lt;strong&gt;continual learning&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;In fact, continual learning isn’t just another feature on the roadmap to Artificial General Intelligence. It is the exact mathematical boundary condition—the &lt;em&gt;if and only if&lt;/em&gt; (\(\iff\))—of human-like intelligence.&lt;/p&gt;
+&lt;h2&gt;Frozen Brilliance&lt;/h2&gt;
+&lt;p&gt;To see why, look at how modern AI systems actually work.&lt;/p&gt;
+&lt;p&gt;We spend months and millions of dollars training a frontier model on virtually all of human text, code, and reasoning traces. During that training phase, the model is astonishingly plastic. Its weights shift, patterns crystallize, and a staggering map of human knowledge forms inside its neural architecture.&lt;/p&gt;
+&lt;p&gt;And then we hit freeze.&lt;/p&gt;
+&lt;p&gt;Once deployed, the model is essentially locked in amber. Yes, it has &lt;em&gt;in-context learning&lt;/em&gt;—you can paste a 50-page manual into its prompt and it will follow it brilliantly. You can even bolt on external memory systems or RAG databases so it can look up notes from yesterday’s conversation.&lt;/p&gt;
+&lt;p&gt;But the model itself is not &lt;em&gt;learning&lt;/em&gt;. It is not changing. When the session ends, its weights are identical to what they were before you spoke to it. It is a genius trapped in a permanent present—an entity with the combined knowledge of a thousand PhDs, living out the plot of &lt;em&gt;Memento&lt;/em&gt;. It can read its own sticky notes, sure, but it can never actually &lt;em&gt;grow&lt;/em&gt; from an experience.&lt;/p&gt;</content:encoded>
+    </item>
+    <item>
       <title>Continual Learning: AI’s Biggest Flaw &amp; Next-level Unlock</title>
       <link>https://www.gokhanmergen.com/blog-continual-learning.html</link>
       <guid isPermaLink="true">https://www.gokhanmergen.com/blog-continual-learning.html</guid>
