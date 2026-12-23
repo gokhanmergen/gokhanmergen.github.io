@@ -15,6 +15,116 @@
  },
  "items": [
   {
+   "feed": "https://www.noahpinion.blog/feed",
+   "first_seen": "2026-12-23",
+   "kind": "post",
+   "person": "noah-smith",
+   "published": "2026-12-23",
+   "summary": "There’s no compelling ideas or vision here.",
+   "title": "What does JD Vance have to offer our country?",
+   "url": "https://www.noahpinion.blog/p/what-does-jd-vance-have-to-offer"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-23",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-23",
+   "summary": "Borrowing an approach from the economist Joel Waldfogel, I ran this for 87 cuisines, using ~280,000 restaurant listings in 25 countries and adjusting for migration and distance. Then I added three opinion-based measures: YouGov asked 25,000 people in 24 countries whether they liked the cuisines they’d tried. I dropped everyone’s verdict on their own. TasteAtlas…",
+   "title": "Matt Clifford on where the food is good and why",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/matt-clifford-on-where-the-food-is-good-and-why.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-23",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-23",
+   "summary": "Paul Bloxham, chief economist at HSBC in Australia, said successive governments had failed to face up to that challenge. He said Australia’s productivity growth had averaged just 0.3 per cent a year over the past decade, compared with 2 per cent in the US. “It’s a homegrown downturn,” Bloxham said, pointing to the need to…",
+   "title": "Australia fact of the day",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/australia-fact-of-the-day-4.html"
+  },
+  {
+   "feed": "https://www.science.org/blogs/pipeline/feed",
+   "first_seen": "2026-12-23",
+   "kind": "post",
+   "person": "derek-lowe",
+   "published": "2026-12-22",
+   "summary": "It's time to go on the holiday blogging schedule around here - work has slowed down and relatives are starting to show up, so blogging will be sporadic around here the rest of the month. But as I often do, I will try to throw in an edible lab preparation or two. This one is not exactly typical Christmas fare, but it's a recipe that I've been making for many years - the name translates directly as…",
+   "title": "Recipe Blogging Time: Khatte Chhole",
+   "url": "https://www.science.org/content/blog-post/recipe-blogging-time-khatte-chhole"
+  },
+  {
+   "feed": "https://www.jessicariedl.blog/feed",
+   "first_seen": "2026-12-23",
+   "kind": "post",
+   "person": "jessica-riedl",
+   "published": "2026-12-22",
+   "summary": "Kids and working families pay for senior benefits",
+   "title": "How Social Security and Medicare Costs Squeeze Other Spending Programs",
+   "url": "https://www.jessicariedl.blog/p/how-social-security-and-medicare"
+  },
+  {
+   "feed": "https://www.dwarkesh.com/feed",
+   "first_seen": "2026-12-23",
+   "kind": "podcast",
+   "person": "dwarkesh-patel",
+   "published": "2026-12-22",
+   "summary": "Watch now (71 mins) | The most important and neglected trend in AI.",
+   "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+   "url": "https://www.dwarkesh.com/p/sergey-levine-2"
+  },
+  {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2026-12-23",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-12-22",
+   "summary": "From the makers of Opus 5.5, Fable 5.2 and Model 7, Anthropic is proud to present Opus 5.6, formerly known as Model 6, alongside Sonnet 5.6. The headline pitch for Opus 5.6 is the standard one: Introducing the world’s most …",
+   "title": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
+   "url": "https://thezvi.wordpress.com/2026/12/22/claude-opus-5-6-and-sonnet-5-6-the-system-card/"
+  },
+  {
+   "feed": "https://metr.org/feed.xml",
+   "first_seen": "2026-12-23",
+   "kind": "report",
+   "person": "metr",
+   "published": "2026-12-22",
+   "summary": "Download PDF Primary assessment window: Mid-October – early December Scope: Anthropic agreed to a scope broader than the full scope of our monitoring and control assessment proposal ; for this report, we elected to focus on four of the five questions in that scope ( details ). Access: Anthropic provided access to most of the items listed in our proposal; we did not prioritize requesting…",
+   "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+  },
+  {
+   "feed": "https://metr.org/feed.xml",
+   "first_seen": "2026-12-23",
+   "kind": "report",
+   "person": "metr",
+   "published": "2026-12-22",
+   "summary": "Download PDF Primary assessment window: Sep 28, 2026 – early November (frontier model: Model 4) Scope: Anthropic agreed to a scope broader than the full scope of our alignment assessment proposal ; for this report, we elected to focus on the scope of our proposal ( details ). Access: Anthropic provided the access we described as necessary, most of the access we described as additionally helpful…",
+   "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+  },
+  {
+   "feed": "https://metr.org/feed.xml",
+   "first_seen": "2026-12-23",
+   "kind": "report",
+   "person": "metr",
+   "published": "2026-12-22",
+   "summary": "Note: Amazon reviewed this post prior to publication and provided feedback around our description of the engagement, which we incorporated. This did not involve redaction of any conclusions or key information. As part of a light touch, experimental engagement, Amazon provided METR with the following information relevant to loss-of-control risks from their new model, Amazon Ergo: Scores on some…",
+   "title": "Summary of METR's review of evidence regarding Amazon Ergo",
+   "url": "https://metr.org/blog/2026-12-22-amazon-ergo/"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-23",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-22",
+   "summary": "1. AI-driven cost-benefit study of sports gambling. Note it does not consider the enjoyment of gambling. 2. The Zvi, trying to save the argument. 3. Are buttons allowing dogs to talk with their humans? (Does Spinoza need buttons?) Seven-minute video. 4. Some history of LDS assimilation. 5. Updates on Fermi, and simulation. 6. Geneviève Bujold,…",
+   "title": "Tuesday assorted links",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-600.html"
+  },
+  {
    "feed": "https://marginalrevolution.com/feed",
    "first_seen": "2026-12-22",
    "kind": "post",
@@ -23,6 +133,36 @@
    "summary": "From a recent paper by Brian Curran, Bruce D. Meyer, Derek Wu: The non-employment rate of prime-aged men (ages 25-54) nearly quadrupled from 2.9% in 1965 to 11.1% in 2023. Using more than five decades of survey and Census data, we examine the nature and determinants of this rise and what it implies for welfare.…",
    "title": "The Rise of Non-Employment Among Prime-Aged Men",
    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-rise-of-non-employment-among-prime-aged-men.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-23",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-22",
+   "summary": "New work from Xavier Gabaix, one of my favorite economists: This paper proposes a tractable model of “complexity aversion.” The key ingredient is first-order complexity aversion: when people know they are making a mistake because the situation is complex, they experience dread—a utility loss proportional to the expected size of the error in their action.…",
+   "title": "A Theory of Complexity Aversion",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/a-theory-of-complexity-aversion.html"
+  },
+  {
+   "feed": "https://epoch.ai/atom.xml",
+   "first_seen": "2026-12-23",
+   "kind": "post",
+   "person": "epoch-ai",
+   "published": "2026-12-22",
+   "summary": "Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.",
+   "title": "Nvidia’s AI chips are taking up a growing share of the world’s EUV chip-printing capacity",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+  },
+  {
+   "feed": "https://epoch.ai/atom.xml",
+   "first_seen": "2026-12-23",
+   "kind": "post",
+   "person": "epoch-ai",
+   "published": "2026-12-22",
+   "summary": "Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.",
+   "title": "Frontier AI performance arrives in laptop-sized open models approximately 11 months later",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
   },
   {
    "feed": "https://www.science.org/blogs/pipeline/feed",
@@ -80,7 +220,7 @@
    "kind": "post",
    "person": "terence-tao",
    "published": "2026-12-21",
-   "summary": "[This is a guest post by Tanya Klowden, inaugurating her Substack Scenes From Cyberbia. It is not directly about mathematics, but may still be of interest to some readers of this blog. This blog post was initially written in a different file format and converted using AI. — T.] “A new species would bless me…",
+   "summary": "[This is a guest post by Tanya Klowden, inaugurating her Substack Scenes From Cyberbia, where this article is crossposted. It is not directly about mathematics, but may still be of interest to some readers of this blog. This blog post was initially written in a different file format and converted using AI. — T.] “A…",
    "title": "Frankenstein; or, What Not To Do When Creating New Gods",
    "url": "https://terrytao.wordpress.com/2026/12/21/frankenstein-or-what-not-to-do-when-creating-new-gods/"
   },
@@ -795,26 +935,6 @@
    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-internal-openai-model-has-studied-economics.html"
   },
   {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-12",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-12",
-   "summary": "1. Economics of urbanization in Kenya. 2. Matt Clancy on elasticity of substitution. And growth with incomplete automation. 3. Nicholas Boyle, third volume of Goethe biography coming soon! 4. Trends in disability accommodations in higher ed. 5. Weird Guitar Guy? You have to wonder which songs he did for them. 6. AI wealth and philanthropy,…",
-   "title": "Saturday assorted links",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-590.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-13",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-12",
-   "summary": "And Dean Ball points us to this Bach-style fugue, courtesy of Astra 6.3, not yet there but pretty impressive nonetheless. So AI-generated culture is (finally) making some real progress.",
-   "title": "Glumlot is really pretty good",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/glumlot-is-really-pretty-good.html"
-  },
-  {
    "feed": "https://www.quantamagazine.org/mathematics/feed/",
    "first_seen": "2026-12-11",
    "kind": "post",
@@ -863,26 +983,6 @@
    "summary": "Introduction Some AI takeover scenarios involve a rogue deployment 1 that is robust to high-priority human effort to shut it down. These scenarios may require agents to navigate settings very unlike those in traditional evaluations, where they face adversaries (humans and AIs) and react to dynamically changing environments. However, evidence on these settings is relatively limited, especially…",
    "title": "How do AI agents behave when facing human and AI adversaries?",
    "url": "https://metr.org/notes/2026-12-11-agents-vs-adversaries/"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-11",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-11",
-   "summary": "When I ponder the notion of disempowerment in this context, various ideas pop into my mind: 1. The AI takes over enough infrastructure that it then threatens us, and demands complete political control of everything. We accede to that demand. To be clear, I consider that scenario very bad, even if the AI is benevolent…",
-   "title": "Types of AI-driven disempowerment, good and bad",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/types-of-ai-driven-disempowerment-good-and-bad.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-11",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-11",
-   "summary": "1. Race and gender swapping in the movies. 2. Kevin Kelly China notes. 3. New Yorker on La Monte Young. 4. LDS Apostle says don’t let AI pick your spouse. 5. Can we automate everything? 6. Proxima Centauri b might have some forms of life? (NYT) 7. Michael Woodford Nobel lecture. 8. New Chad Jones…",
-   "title": "Friday assorted links",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-603.html"
   },
   {
    "feed": "https://epoch.ai/atom.xml",
@@ -2165,16 +2265,6 @@
    "url": "https://www.cbo.gov/publication/62884"
   },
   {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-11-19",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-11-19",
-   "summary": "Happy Zvi finally takes a real vacation day. I was gone until Monday. I have posts queued up for the weekend and I will see you all on Tuesday. Oh, also I hear there is some sort of IPO today? …",
-   "title": "AI #195: Opening Bell",
-   "url": "https://thezvi.wordpress.com/2026/11/19/ai-195-opening-bell/"
-  },
-  {
    "feed": "https://www.science.org/blogs/pipeline/feed",
    "first_seen": "2026-11-19",
    "kind": "post",
@@ -3325,16 +3415,6 @@
    "url": "https://phillipspobrien.substack.com/p/weekend-update-209-the-growing-slaughter"
   },
   {
-   "feed": "https://www.noahpinion.blog/feed",
-   "first_seen": "2026-10-31",
-   "kind": "post",
-   "person": "noah-smith",
-   "published": "2026-10-31",
-   "summary": "A TV character gave us a glimpse of what humanity might become.",
-   "title": "Farewell, my Captain",
-   "url": "https://www.noahpinion.blog/p/farewell-my-captain"
-  },
-  {
    "feed": "https://terrytao.wordpress.com/feed/",
    "first_seen": "2026-10-31",
    "kind": "post",
@@ -3695,16 +3775,6 @@
    "url": "https://metr.org/blog/2026-10-22-red-teaming-openai-agent-monitoring/"
   },
   {
-   "feed": "https://www.science.org/blogs/pipeline/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "derek-lowe",
-   "published": "2026-10-21",
-   "summary": "Here’s one of those disturbing-but-not-necessarily-surprising reports about the state of the literature. In this case, the preprint linked is the result of a deliberate search for papers that are working with a list of twenty cell lines that have clear genetic deletions and/or mutations. Then a search was done for Western blot experiments in these papers, with particular attention to cases where…",
-   "title": "The Case of the Should-Be-Missing Proteins",
-   "url": "https://www.science.org/content/blog-post/case-should-be-missing-proteins"
-  },
-  {
    "feed": "https://scottaaronson.blog/?feed=rss2",
    "first_seen": "2026-10-24",
    "kind": "post",
@@ -4023,26 +4093,6 @@
    "summary": "Our conversation on his new book BLOCKERS",
    "title": "Michael Lewis: The NIH “Murder Mystery,” DOGE, and Our Government Immune System",
    "url": "https://erictopol.substack.com/p/michael-lewis-the-nih-murder-mystery"
-  },
-  {
-   "feed": "https://epoch.ai/atom.xml",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "epoch-ai",
-   "published": "2026-10-06",
-   "summary": "China's six leading AI firms earn about 10% of OpenAI and Anthropic's combined AI revenue. Epoch AI examines their five revenue streams: consumer apps, model access, enterprise and government solutions, licensing fees, and indirect monetization through cloud and advertising.",
-   "title": "How do Chinese AI companies make money?",
-   "url": "https://epoch.ai/publications/how-do-chinese-ai-companies-make-money"
-  },
-  {
-   "feed": "https://epoch.ai/atom.xml",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "epoch-ai",
-   "published": "2026-10-06",
-   "summary": "China is 2.7× as exposed to semiconductor supply shocks as the US, Epoch AI estimates. Epoch traces chips through input-output tables to model the impact of a Taiwan shock and decoupling.",
-   "title": "China is more exposed to semiconductor supply-chain disruptions than the US",
-   "url": "https://epoch.ai/publications/china-us-semiconductor-supply-chain-exposure"
   },
   {
    "feed": "https://www.quantamagazine.org/mathematics/feed/",
@@ -4613,16 +4663,6 @@
    "summary": "Also: End-of-Summer books",
    "title": "Under the Volcano",
    "url": "https://anneapplebaum.substack.com/p/under-the-volcano"
-  },
-  {
-   "feed": "https://jack-clark.net/feed/",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "jack-clark",
-   "published": "2026-08-24",
-   "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now AI is accelerating some types of progress but not others:…A nice METR study lays out where acceleration is showing up…Here’s a little analysis from METR which…",
-   "title": "Import AI 470: No rights for machines; automating environment generation with SPADE; and building better GPU kernels with Hawkeye",
-   "url": "https://jack-clark.net/2026/08/24/import-ai-470-no-rights-for-machines-automating-environment-generation-with-spade-and-building-better-gpu-kernels-with-hawkeye/"
   }
  ]
 }
