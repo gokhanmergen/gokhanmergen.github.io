@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/index.html</loc><lastmod>2026-12-22T20:43:12-08:00</lastmod></url>
+  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/index.html</loc><lastmod>2026-12-23T02:39:02-08:00</lastmod></url>
+  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/causal-rd-gauss-markov.html</loc><lastmod>2026-12-23T02:39:02-08:00</lastmod></url>
+  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/cerny-idempotent-four-state.html</loc><lastmod>2026-12-23T01:09:23-08:00</lastmod></url>
+  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/gaussian-ic-weak-gain-sumrate.html</loc><lastmod>2026-12-23T00:14:15-08:00</lastmod></url>
+  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/sparse-parity-blackboard-thresholds.html</loc><lastmod>2026-12-23T02:26:53-08:00</lastmod></url>
+  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/sparse-pca-herglotz-query-bounds.html</loc><lastmod>2026-12-23T00:16:59-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/binary-mi-exact-moduli.html</loc><lastmod>2026-12-22T18:45:48-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/carbon-copying-dirty-paper.html</loc><lastmod>2026-12-22T00:55:25-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/cq-channel-low-rate-reliability.html</loc><lastmod>2026-12-22T20:43:12-08:00</lastmod></url>
@@ -105,12 +110,19 @@
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/uncoupled-ldpc-bp-capacity.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/witsenhausen-forest-subadditivity.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/zero-undetected-error-theta-converse.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
+  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/binomial-channel-capacity-second-order.html</loc><lastmod>2026-12-23T01:19:23-08:00</lastmod></url>
+  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/bsc-reliability-delsarte-lp.html</loc><lastmod>2026-12-23T01:07:04-08:00</lastmod></url>
+  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/gaussian-dht-affine-bridge.html</loc><lastmod>2026-12-23T01:10:50-08:00</lastmod></url>
+  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/linear-rank-entropy-region-n6.html</loc><lastmod>2026-12-23T01:03:50-08:00</lastmod></url>
+  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/oblivious-transfer-capacity-bsc.html</loc><lastmod>2026-12-23T01:23:45-08:00</lastmod></url>
+  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/two-way-relay-strict-converse.html</loc><lastmod>2026-12-23T01:28:54-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/asymmetric-error-code-syndrome-bounds.html</loc><lastmod>2026-12-22T10:08:39-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/binary-cyclic-codes-density-bad.html</loc><lastmod>2026-12-22T05:27:04-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/binary-multiple-descriptions-excess-rate-converse.html</loc><lastmod>2026-12-22T18:57:29-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/conditional-epi-weak-signal-threshold.html</loc><lastmod>2026-12-22T03:21:35-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/courtade-kumar-multibit-fourier.html</loc><lastmod>2026-12-22T08:57:08-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/cover-free-family-rate-bounds.html</loc><lastmod>2026-12-22T09:57:37-08:00</lastmod></url>
+  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/dm-interference-channel-bounds.html</loc><lastmod>2026-12-22T22:02:51-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/dmc-reliability-limit-distance.html</loc><lastmod>2026-12-22T04:04:23-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/gaussian-ceo-correlated-noise.html</loc><lastmod>2026-12-22T02:07:58-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/information-velocity-bsc-tandem.html</loc><lastmod>2026-12-22T01:43:42-08:00</lastmod></url>
@@ -193,7 +205,6 @@
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/communication-direct-product-duality.html</loc><lastmod>2026-12-22T05:52:17-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/compute-and-forward-mac-bounds.html</loc><lastmod>2026-12-22T18:45:48-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/covert-broadcast-square-root-region.html</loc><lastmod>2026-12-22T18:45:48-08:00</lastmod></url>
-  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/linear-rank-entropy-region-n6.html</loc><lastmod>2026-12-22T07:49:24-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/phase-retrieval-lattice-converse.html</loc><lastmod>2026-12-22T07:25:23-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/shannon-capacity-superadditivity-smallest.html</loc><lastmod>2026-12-22T18:45:48-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/qary-gv-bound-alphabet-41.html</loc><lastmod>2026-12-21T15:01:57-08:00</lastmod></url>
@@ -210,18 +221,13 @@
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/binary-markov-rate-distortion-dispersion.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/binary-multiplier-twc-converse.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/binary-skew-symmetric-bc-sumrate.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
-  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/binomial-channel-capacity-second-order.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/bivariate-gaussian-mac-hybrid-optimality.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/broadcast-channel-corner-duality.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
-  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/bsc-reliability-delsarte-lp.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
-  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/causal-rd-gauss-markov.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
-  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/cerny-idempotent-four-state.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/classical-capacity-additivity-bounds.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/collision-channel-genie-upper-bound.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/compound-bsc-z-reliability.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/correlated-sources-binary-adder-mac.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/deletion-channel-capacity-bounds.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
-  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/dm-interference-channel-bounds.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/dmc-low-rate-error-exponent.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/energy-harvesting-timing-capacity.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/envelope-universal-redundancy.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
@@ -229,9 +235,7 @@
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/four-source-entropy-binning.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/fsc-feedback-capacity-non-unifilar.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/gaussian-bc-nonlinear-feedback.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
-  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/gaussian-dht-affine-bridge.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/gaussian-erasure-fading-dispersion.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
-  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/gaussian-ic-weak-gain-sumrate.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/gaussian-primitive-relay-strict-converse.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/gaussian-source-bc-bandwidth-mismatch.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/gaussian-wiretap-helper-jammer.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
@@ -248,7 +252,6 @@
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/multiterminal-source-coding-high-res.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/nof-disjointness-collision-barriers.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/noncoherent-stationary-prelog.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
-  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/oblivious-transfer-capacity-bsc.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/one-bit-mimo-constellations.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/optical-intensity-peak-plateau.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/partially-asynchronous-mac.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
@@ -262,13 +265,10 @@
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/shannon-capacity-complement-product.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/shannon-capacity-random-graphs.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/slepian-wolf-high-rate-corner.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
-  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/sparse-parity-blackboard-thresholds.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
-  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/sparse-pca-herglotz-query-bounds.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/sperner-capacity-directed-graphs.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/spherical-code-entropy-barriers.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/switch-mac-golden-ratio-cgp.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/two-way-lossy-computability-rounds.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
-  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/two-way-relay-strict-converse.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/vector-gaussian-sum-rate-certificates.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/wiener-phase-noise-sub-bit-gap.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/zero-error-mac-adder.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
