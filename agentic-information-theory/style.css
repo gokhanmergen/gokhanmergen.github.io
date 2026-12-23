@@ -463,6 +463,9 @@ footer p { max-width: 720px; margin: 0 auto; }
 /* ---------------------------------------------------------------- how to cite */
 details.cite { margin: 0.6rem 0 0; border-top: 1px solid var(--line); padding-top: 0.45rem; }
 details.cite summary { cursor: pointer; font-size: 0.88rem; font-weight: 600; color: var(--accent); }
+.ref-list { list-style: none; margin: 0.6rem 0; padding: 0; font-size: 0.9rem; line-height: 1.5; }
+.ref-list li { margin: 0 0 0.45rem; padding-left: 2.6rem; text-indent: -2.6rem; overflow-wrap: anywhere; }
+.ref-n { display: inline-block; min-width: 2.6rem; text-indent: 0; color: var(--muted); }
 .cite-row { display: flex; gap: 0.5rem; align-items: flex-start; margin: 0.45rem 0 0; }
 .cite-row pre { flex: 1; margin: 0; padding: 0.5rem 0.6rem; font-size: 0.8rem; line-height: 1.45; background: var(--surface);
   border: 1px solid var(--line); border-radius: 8px; white-space: pre-wrap; overflow-wrap: anywhere; }
