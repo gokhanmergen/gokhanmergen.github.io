@@ -16,6 +16,36 @@
  "items": [
   {
    "feed": "https://www.noahpinion.blog/feed",
+   "first_seen": "2026-12-24",
+   "kind": "podcast",
+   "person": "noah-smith",
+   "published": "2026-12-24",
+   "summary": "How is the world’s largest country doing? We check in.",
+   "title": "Noah and Arvind Subramanian talk about India",
+   "url": "https://www.noahpinion.blog/p/noah-smith-and-arvind-subramanian"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-24",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-24",
+   "summary": "This new working paper seems to be one of the more important papers of this year: A consensus has emerged that many labor markets are not perfectly competitive. What assumption replaces perfect competition? We develop a scalable framework for testing which labor market conduct best fits the data. Our approach distinguishes among perfect competition, monopsonistic…",
+   "title": "Conduct in U.S. Labor Markets",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/conduct-in-u-s-labor-markets.html"
+  },
+  {
+   "feed": "https://www.quantamagazine.org/mathematics/feed/",
+   "first_seen": "2026-12-24",
+   "kind": "post",
+   "person": "quanta",
+   "published": "2026-12-23",
+   "summary": "This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs.",
+   "title": "The Year Mathematics Changed Forever",
+   "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/"
+  },
+  {
+   "feed": "https://www.noahpinion.blog/feed",
    "first_seen": "2026-12-23",
    "kind": "post",
    "person": "noah-smith",
@@ -23,6 +53,36 @@
    "summary": "There’s no compelling ideas or vision here.",
    "title": "What does JD Vance have to offer our country?",
    "url": "https://www.noahpinion.blog/p/what-does-jd-vance-have-to-offer"
+  },
+  {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2026-12-24",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-12-23",
+   "summary": "There are many debates going on about how to approach alignment, in various senses. Several of them came together the week before Christmas. I believe you should treat the models well, and 1a3orn explores some reasons one might want to …",
+   "title": "How Not To Torture Minds",
+   "url": "https://thezvi.wordpress.com/2026/12/23/how-not-to-torture-minds/"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-24",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-23",
+   "summary": "1. Does using AI in recruitment favor women? 2. Progress with respect to U.S. clinical trials. 3. Tariffs and the missing trade collapse? 4. From Engelsberg Ideas, a very good books of the year set of lists. Truly excellent, I am now subscribed (for free). Here is GPT on them, sounds great! 5. There is…",
+   "title": "Wednesday assorted links",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-585.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-24",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-23",
+   "summary": "Life sciences equipment companies added almost $270bn to their valuations in 2026, as investors bet on the makers of genetic sequencers and lab supplies becoming the picks and shovels of an AI drug discovery boom. A basket of 115 global life sciences technology companies added 33 per cent to their market values between the start…",
+   "title": "The market is pricing AI for drug discovery",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-market-is-pricing-ai-for-drug-discovery.html"
   },
   {
    "feed": "https://marginalrevolution.com/feed",
@@ -43,6 +103,26 @@
    "summary": "Paul Bloxham, chief economist at HSBC in Australia, said successive governments had failed to face up to that challenge. He said Australia’s productivity growth had averaged just 0.3 per cent a year over the past decade, compared with 2 per cent in the US. “It’s a homegrown downturn,” Bloxham said, pointing to the need to…",
    "title": "Australia fact of the day",
    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/australia-fact-of-the-day-4.html"
+  },
+  {
+   "feed": "https://epoch.ai/atom.xml",
+   "first_seen": "2026-12-24",
+   "kind": "post",
+   "person": "epoch-ai",
+   "published": "2026-12-23",
+   "summary": "Half of voters who used AI to research the 2026 midterms say it likely changed how they voted, per a new Epoch AI/PF Global survey of 2,114 US adults.",
+   "title": "How US adults used AI for the 2026 midterms",
+   "url": "https://epoch.ai/publications/how-us-adults-used-ai-2026-midterms"
+  },
+  {
+   "feed": "https://epoch.ai/atom.xml",
+   "first_seen": "2026-12-24",
+   "kind": "post",
+   "person": "epoch-ai",
+   "published": "2026-12-23",
+   "summary": "Epoch AI estimates Nvidia shipped around 200,000 Rubin GPUs in its first quarter on sale through October 2026, worth almost 1.8 million H100 equivalents, though benchmarks suggest Rubin could fall short of its on-paper edge over the GB300.",
+   "title": "Will Nvidia’s Rubin accelerate the AI compute buildout?",
+   "url": "https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout"
   },
   {
    "feed": "https://www.science.org/blogs/pipeline/feed",
@@ -323,6 +403,16 @@
    "summary": "We gave a voice to the voiceless, but we didn’t like what they had to say.",
    "title": "The internet failed as a social technology",
    "url": "https://www.noahpinion.blog/p/the-internet-failed-as-a-social-technology"
+  },
+  {
+   "feed": "https://www.jessicariedl.blog/feed",
+   "first_seen": "2026-12-24",
+   "kind": "post",
+   "person": "jessica-riedl",
+   "published": "2026-12-19",
+   "summary": "Good news allows opportunity to rethink large benefits for wealthy",
+   "title": "Senior Incomes and Wealth are Soaring",
+   "url": "https://www.jessicariedl.blog/p/senior-incomes-and-wealth-are-soaring"
   },
   {
    "feed": "https://thezvi.wordpress.com/feed/",
@@ -895,26 +985,6 @@
    "url": "https://phillipspobrien.substack.com/p/weekend-update-215-trumps-desperation"
   },
   {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-13",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-13",
-   "summary": "If misalignment is AI safety’s main problem, why are millions of superintelligent agents doing so little damage? By Joshua Saxe, read the whole piece. Excerpt: Per hour of work, even counting headline incidents, agents do less damage than people; when they fail to follow instructions, it’s not to pursue malevolent plans. I have not seen…",
-   "title": "Questions that are increasingly asked",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-increasingly-asked.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-13",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-13",
-   "summary": "I was thinking about this recently with robotics. I think that as more robots appear, we will have to start thinking about how do we stay secure in a world full of them. And not just from the perspective of the robots going out of control, but also people using robots for nefarious purposes (e.g.…",
-   "title": "Dealing with robots and existential risk (from the comments)",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/dealing-with-robots-and-existential-risk-from-the-comments.html"
-  },
-  {
    "feed": "https://thezvi.wordpress.com/feed/",
    "first_seen": "2026-12-12",
    "kind": "post",
@@ -923,16 +993,6 @@
    "summary": "A common concern for many alignment researchers is that AIs might be aware they are being trained or evaluated, and that those AIs might then change their behaviors. Google DeepMind has a new post out about eval awareness. A particular …",
    "title": "Alignment: Fake It Until You Make It",
    "url": "https://thezvi.wordpress.com/2026/12/12/alignment-fake-it-until-you-make-it/"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-12",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-12",
-   "summary": "New alignment blog post on update-aware reasoning! We’ve found that an internal OpenAI model sometimes reasons about how its actions during training will shape the behavior of future models, and appears to choose its actions accordingly. Some examples: – The model stumbled across a git commit it suspected contained the solution. It decided against reading…",
-   "title": "The internal OpenAI model has studied economics",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-internal-openai-model-has-studied-economics.html"
   },
   {
    "feed": "https://www.quantamagazine.org/mathematics/feed/",
@@ -2103,16 +2163,6 @@
    "summary": "The Kerch Bridge Goes Down--What Is The Bigger Picture?; Ukraine Continues To Show Greater Resilience And Adaptability In The Land War",
    "title": "Weekend Update #212: The Clock Is Ticking",
    "url": "https://phillipspobrien.substack.com/p/weekend-update-212-the-clock-is-ticking"
-  },
-  {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-11-22",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-11-21",
-   "summary": "We have to stop meeting like this. Alas, we will keep meeting like this. It is time, once again, to do the reading. As per usual, I will focus on things to the extent they are new and important. There …",
-   "title": "GPT-6.2 Astra and Sol: The System Card",
-   "url": "https://thezvi.wordpress.com/2026/11/21/gpt-6-2-astra-and-sol-the-system-card/"
   },
   {
    "feed": "https://snyder.substack.com/feed",
@@ -3315,16 +3365,6 @@
    "url": "https://www.science.org/content/blog-post/chemotherapy-actually-helps-immunotherapy-cancer"
   },
   {
-   "feed": "https://www.noahpinion.blog/feed",
-   "first_seen": "2026-11-02",
-   "kind": "post",
-   "person": "noah-smith",
-   "published": "2026-11-02",
-   "summary": "The bull case for Anthropic’s IPO.",
-   "title": "Anthropic’s moat is Claude",
-   "url": "https://www.noahpinion.blog/p/anthropics-moat-is-claude"
-  },
-  {
    "feed": "https://www.alexnowrasteh.com/feed",
    "first_seen": "2026-11-02",
    "kind": "post",
@@ -4045,26 +4085,6 @@
    "url": "https://epoch.ai/publications/innovationeval"
   },
   {
-   "feed": "https://epoch.ai/atom.xml",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "epoch-ai",
-   "published": "2026-10-07",
-   "summary": "Updates on EBR-bench, Epoch AI’s benchmark that tests models’ ability to learn from experience. GPT-6 Astra hit a perfect score on over half its EBR-bench attempts by exploiting one overpowered card, which we now ban. Plus multi-agent scaffold results.",
-   "title": "EBR-bench update",
-   "url": "https://epoch.ai/publications/ebr-bench-update"
-  },
-  {
-   "feed": "https://epoch.ai/atom.xml",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "epoch-ai",
-   "published": "2026-10-07",
-   "summary": "June and September polls from Epoch AI/Ipsos show no detectable increase in the share of US adults experiencing cyber incidents",
-   "title": "US adults are no more likely to face cyber incidents than when Claude Fable 5 launched",
-   "url": "https://epoch.ai/data-insights/cyber-incidents-flat-since-fable-5"
-  },
-  {
    "feed": "https://anchor.fm/s/1119ecd40/podcast/rss",
    "first_seen": "2026-10-24",
    "kind": "podcast",
@@ -4633,36 +4653,6 @@
    "summary": "Dates in scope: June 26th – July 13th Download PDF Redaction summary statement: Except where explicitly noted in this post, OpenAI redacted no additional information that was important to our conclusions. Two METR staff members (Hjalmar Wijk and Ajeya Cotra 1 ) and a Redwood Research staff member contracting with METR (Ryan Greenblatt 2 ) worked on premises at OpenAI over a total of six days 3 to…",
    "title": "Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident",
    "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/"
-  },
-  {
-   "feed": "https://www.dwarkesh.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "podcast",
-   "person": "dwarkesh-patel",
-   "published": "2026-08-25",
-   "summary": "\"Every force is screeching towards centralization.\"",
-   "title": "Dylan Patel – Anthropic & OpenAI will have most of the world’s compute by 2028",
-   "url": "https://www.dwarkesh.com/p/dylan-patel-3"
-  },
-  {
-   "feed": "https://www.alexnowrasteh.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "alex-nowrasteh",
-   "published": "2026-08-25",
-   "summary": "It is not a fee because it is not a charge for a service. Rather, it is an attempt to reduce the hiring of H‑1B workers.",
-   "title": "DHS Is Adding Another $100K Tax on H‑1B Visas",
-   "url": "https://www.alexnowrasteh.com/p/dhs-is-adding-another-100k-tax-on"
-  },
-  {
-   "feed": "https://anneapplebaum.substack.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "anne-applebaum",
-   "published": "2026-08-25",
-   "summary": "Also: End-of-Summer books",
-   "title": "Under the Volcano",
-   "url": "https://anneapplebaum.substack.com/p/under-the-volcano"
   }
  ]
 }
