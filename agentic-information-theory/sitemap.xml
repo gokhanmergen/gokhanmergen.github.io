@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/index.html</loc><lastmod>2026-12-24T17:18:52-08:00</lastmod></url>
+  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/index.html</loc><lastmod>2026-12-24T17:25:11-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/covert-broadcast-square-root-region.html</loc><lastmod>2026-12-24T05:51:54-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/interactive-coding-bec-capacity.html</loc><lastmod>2026-12-24T04:46:38-08:00</lastmod></url>
+  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/list-decoding-binary-linear-sieve.html</loc><lastmod>2026-12-24T17:25:11-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/mrd-agreement-process.html</loc><lastmod>2026-12-24T16:51:13-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/noncoherent-rayleigh-support-monotonicity.html</loc><lastmod>2026-12-24T09:39:04-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/one-bit-mimo-constellations.html</loc><lastmod>2026-12-24T16:42:05-08:00</lastmod></url>
@@ -39,7 +40,6 @@
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/identification-entropy.html</loc><lastmod>2026-12-23T15:13:04-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/ingleton-odd-order-groups.html</loc><lastmod>2026-12-23T20:01:52-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/insertion-deletion-jensen-violations.html</loc><lastmod>2026-12-23T21:57:01-08:00</lastmod></url>
-  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/list-decoding-binary-linear-sieve.html</loc><lastmod>2026-12-23T17:53:20-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/mds-tpir-asymptotic-capacity.html</loc><lastmod>2026-12-23T15:09:06-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/mismatched-capacity-multiletter-lm.html</loc><lastmod>2026-12-23T09:22:10-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/mr-lrc-field-size-bounds.html</loc><lastmod>2026-12-23T16:02:11-08:00</lastmod></url>
@@ -125,13 +125,16 @@
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/uncoupled-ldpc-bp-capacity.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/witsenhausen-forest-subadditivity.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/zero-undetected-error-theta-converse.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
+  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/broadcast-channel-corner-duality.html</loc><lastmod>2026-12-24T17:22:52-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/depolarizing-side-channel-positivity.html</loc><lastmod>2026-12-24T09:54:28-08:00</lastmod></url>
+  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/erasure-bc-pe-suboptimality.html</loc><lastmod>2026-12-24T17:21:16-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/explicit-rip-matrices-barriers.html</loc><lastmod>2026-12-24T00:32:14-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/gaussian-bc-nonlinear-feedback.html</loc><lastmod>2026-12-24T12:27:48-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/higher-order-mds-field-size.html</loc><lastmod>2026-12-24T17:00:10-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/hll-independent-verification.html</loc><lastmod>2026-12-24T17:18:52-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/isac-mac-capacity-distortion.html</loc><lastmod>2026-12-24T06:41:46-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/pauli-hashing-gap.html</loc><lastmod>2026-12-24T08:29:06-08:00</lastmod></url>
+  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/perfect-code-radicals.html</loc><lastmod>2026-12-24T17:21:18-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/renyi-epi-order-two-line.html</loc><lastmod>2026-12-24T01:30:43-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/switch-mac-golden-ratio-cgp.html</loc><lastmod>2026-12-24T12:06:40-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/absolute-separability-povm-bounds.html</loc><lastmod>2026-12-23T19:45:45-08:00</lastmod></url>
@@ -225,7 +228,6 @@
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/sphere-packing-reverse-comparison.html</loc><lastmod>2026-12-21T01:07:55-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/unsourced-random-access-tdma.html</loc><lastmod>2026-12-21T18:13:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/gray-wyner-lossy-dual-certificates.html</loc><lastmod>2026-12-20T01:45:18-08:00</lastmod></url>
-  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/perfect-code-radicals.html</loc><lastmod>2026-12-20T03:25:54-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/quantum-broadcast-frame-duality.html</loc><lastmod>2026-12-20T01:00:29-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/sparse-regression-adaptive-threshold.html</loc><lastmod>2026-12-20T21:50:34-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/vamos-depth2-information-ratio.html</loc><lastmod>2026-12-20T21:27:38-08:00</lastmod></url>
@@ -258,10 +260,8 @@
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/anytime-bsc-feedback-capacity.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/binary-isi-capacity-bounds.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/bivariate-gaussian-mac-hybrid-optimality.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
-  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/broadcast-channel-corner-duality.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/collision-channel-genie-upper-bound.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/correlated-sources-binary-adder-mac.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
-  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/erasure-bc-pe-suboptimality.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/four-source-entropy-binning.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/gaussian-source-bc-bandwidth-mismatch.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/gaussian-wiretap-helper-jammer.html</loc><lastmod>2026-12-19T17:06:56-08:00</lastmod></url>
