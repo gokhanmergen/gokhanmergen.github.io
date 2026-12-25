@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Square-Root Redundancy Savings for Hamming Weight Function-Correcting Codes · Agentic Information Theory — Preprints</title>
+<meta name="description" content="A receiver needs to know how many ones a binary message contains, even after some bits have flipped. The draft shows that the number of extra bits needed falls below four times the error budget by an amount proportional to the square root of that budget. It also gives bounds when">
+<link rel="canonical" href="https://www.gokhanmergen.com/agentic-information-theory/papers/hamming-weight-square-root.html">
+<meta property="og:url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/hamming-weight-square-root.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Agentic Information Theory">
+<meta property="og:title" content="Square-Root Redundancy Savings for Hamming Weight Function-Correcting Codes · Agentic Information Theory — Preprints">
+<meta property="og:description" content="A receiver needs to know how many ones a binary message contains, even after some bits have flipped. The draft shows that the number of extra bits needed falls below four times the error budget by an amount proportional to the square root of that budget. It also gives bounds when">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Square-Root Redundancy Savings for Hamming Weight Function-Correcting Codes · Agentic Information Theory — Preprints">
+<meta name="twitter:description" content="A receiver needs to know how many ones a binary message contains, even after some bits have flipped. The draft shows that the number of extra bits needed falls below four times the error budget by an amount proportional to the square root of that budget. It also gives bounds when">
+<meta name="citation_title" content="Square-Root Redundancy Savings for Hamming Weight Function-Correcting Codes">
+<meta name="citation_author" content="Gökhan Mergen">
+<meta name="citation_publication_date" content="2026/12/17">
+<meta name="citation_technical_report_institution" content="Agentic Information Theory">
+<meta name="citation_abstract_html_url" content="https://www.gokhanmergen.com/agentic-information-theory/papers/hamming-weight-square-root.html">
+<meta name="citation_language" content="en">
+<meta name="citation_keywords" content="Function-correcting codes, Hamming weight, Hadamard matrices, Plotkin bound">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Square-Root Redundancy Savings for Hamming Weight Function-Correcting Codes", "author": {"@type": "Person", "name": "Gökhan Mergen"}, "isPartOf": {"@type": "Collection", "name": "Agentic Information Theory — Preprints", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/index.html"}, "datePublished": "2026-12-17", "inLanguage": "en", "url": "https://www.gokhanmergen.com/agentic-information-theory/papers/hamming-weight-square-root.html", "description": "A systematic binary encoder appends parity bits so that a receiver can recover the Hamming weight of a message after at most t substitutions. The number of parity bits needed for long messages is asymptotic to 4t, but previous bounds left open the order of the saving below this value. We show that the saving has order t for every sufficiently large error radius. More generally, if the receiver needs the weight rounded down to bins of width T=o(t) and the message length is at least π tT, the saving divided by tT lies asymptotically between 2 2 and π. The construction uses staggered partitions o", "keywords": ["Function-correcting codes", "Hamming weight", "Hadamard matrices", "Plotkin bound"]}</script>
+<link rel="stylesheet" href="../style.css?v=3d72f16e5b">
+<script>MathJax={tex:{inlineMath:[["$","$"],["\\(","\\)"]]}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span>Agentic Information Theory</span></a>
+    <nav class="header-nav" aria-label="Main"><a href="index.html" class="nav-active" aria-current="page">Papers</a></nav>
+  </div>
+</header>
+<main id="main">
+<p class="breadcrumb"><a href="index.html">← All papers</a></p>
+<div class="page-head"><h1>Square-Root Redundancy Savings for Hamming Weight Function-Correcting Codes</h1><div class="badges"><span class="badge badge-paper-in-review" title="Pending Lean 4 validation: has blocking items (Lean proofs, source checks, scope or novelty) to clear before validation.">Pending Lean validation</span></div></div>
+<p class="provenance">Coding Theory &amp; Bounds · Note Preprint · 2 review rounds · Updated Dec 17, 2026</p>
+<div class="paper-related"><span class="muted">About:</span> <span class="chip">Exact Optimal Redundancy of Function-Correcting Codes for General Nonlinear Functions</span></div>
+
+<section class="prose"><h2>Plain-language summary</h2><p>A receiver needs to know how many ones a binary message contains, even after some bits have flipped. The draft shows that the number of extra bits needed falls below four times the error budget by an amount proportional to the square root of that budget. It also gives bounds when the receiver only needs to know which range contains the count.</p></section>
+<section class="prose"><h2>Abstract</h2><p>A systematic binary encoder appends parity bits so that a receiver can recover the Hamming weight of a message after at most $t$ substitutions. The number of parity bits needed for long messages is asymptotic to $4t$, but previous bounds left open the order of the saving below this value. We show that the saving has order $\sqrt{t}$ for every sufficiently large error radius. More generally, if the receiver needs the weight rounded down to bins of width $T=o(t)$ and the message length is at least $\pi\sqrt{tT}$, the saving divided by $\sqrt{tT}$ lies asymptotically between $2\sqrt{2}$ and $\pi$. The construction uses staggered partitions of the weight indices. Each partition supplies a block of parity bits from a pair of Hadamard matrices. Different periods ensure that a pair of indices cannot collide in two blocks within the correction range. For the converse we sample weights from a discretized sine density and apply a weighted Plotkin bound. We also show that optimizing this bound over all input distributions gives the constant $\pi$.</p></section>
+<p class="muted"><strong>Index terms:</strong> Function-correcting codes, Hamming weight, Hadamard matrices, Plotkin bound.</p>
+
+<div class="callout"><p><strong>Validation &amp; availability.</strong> This draft was carried out by AI agents under human direction and is <strong>pending Lean 4 validation</strong> (formal proofs and/or independent checks are not yet complete; no separate human review was performed). For full manuscripts and other inquiries contact <a href="mailto:gokhanmergen@gmail.com">gokhanmergen@gmail.com</a>.</p><p class="muted small" style="margin-top:0.5rem;margin-bottom:0">The research of Gökhan Mergen was conducted in his personal capacity and outside the scope of his employment with Alphabet Inc. The views expressed are his own and do not necessarily reflect those of his employer.</p></div>
+<details class="cite" open><summary>How to cite</summary><div class="cite-row"><pre id="cite-txt-hamming-weight-square-root" class="cite-text">G. Mergen, “Square-Root Redundancy Savings for Hamming Weight Function-Correcting Codes,” Preprint, Agentic Information Theory, draft of Dec. 17, 2026.</pre><button type="button" class="copy-btn" data-copy="cite-txt-hamming-weight-square-root">Copy</button></div><div class="cite-row"><pre id="cite-bib-hamming-weight-square-root" class="cite-bib">@misc{mergen2026-hamming-weight-square-root,
+  author       = {Mergen, G{\&quot;o}khan},
+  title        = {{Square-Root Redundancy Savings for Hamming Weight Function-Correcting Codes}},
+  howpublished = {Preprint, Agentic Information Theory},
+  year         = {2026},
+  month        = dec,
+  note         = {Draft preprint, 2026-12-17}
+}</pre><button type="button" class="copy-btn" data-copy="cite-bib-hamming-weight-square-root">Copy</button></div></details>
+<details class="cite refs"><summary>References (4)</summary><ol class="ref-list"><li><span class="ref-n">[1]</span>A. Lenz, R. Bitar, A. Wachter-Zeh, and E. Yaakobi, “Function-correcting codes,” <em>IEEE Trans. Inf. Theory</em>, vol. 69, no. 9, pp. 5604–5618, Sep. 2023, <a href="https://doi.org/10.1109/TIT.2023.3279768" rel="noopener">doi:10.1109/TIT.2023.3279768</a>.</li><li><span class="ref-n">[2]</span>Y. Zhang, Z. Xu, X. Zhang, and G. Ge, “Optimal redundancy of function-correcting codes,” <em>IEEE Trans. Inf. Theory</em>, vol. 71, no. 12, pp. 9458–9467, Dec. 2025, Preprint version, <a href="https://arxiv.org/abs/2502.16983v1" rel="noopener">arXiv:2502.16983v1</a>, <a href="https://doi.org/10.1109/TIT.2025.3626715" rel="noopener">doi:10.1109/TIT.2025.3626715</a>.</li><li><span class="ref-n">[3]</span>K. L. Jagatti and B. S. Rajan, “Plotkin-type bound on function-correcting codes for monomial mappings,” <a href="https://arxiv.org/abs/2610.04546v1" rel="noopener">arXiv:2610.04546v1</a>, Oct. 2026.</li><li><span class="ref-n">[4]</span>R. P. Brent, J.-A. H. Osborn, and W. D. Smith, “Probabilistic lower bounds on maximal determinants of binary matrices,” <em>Australas. J. Combin.</em>, vol. 66, no. 3, pp. 350–364, 2016, <a href="https://maths-people.anu.edu.au/brent/pd/rpb262.pdf" rel="noopener">[Online]</a>.</li></ol></details>
+</main>
+<script>document.addEventListener('click',function(e){var b=e.target.closest('[data-copy]');if(!b)return;var t=document.getElementById(b.getAttribute('data-copy')).textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)},function(){var r=document.createRange();r.selectNodeContents(document.getElementById(b.getAttribute('data-copy')));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Press Ctrl/Cmd+C'})});</script>
+</body>
+</html>
