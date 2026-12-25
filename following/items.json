@@ -25,6 +25,26 @@
    "url": "https://www.noahpinion.blog/p/noah-smith-and-arvind-subramanian"
   },
   {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2026-12-25",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-12-24",
+   "summary": "Things are even faster and more out of control. I cannot keep up. The tabs open faster than I can close them. How fast and out of control are things? Well, here’s ‘Dec 20-23, 2026: Business as usual.’ Jacob Pfau: …",
+   "title": "AI #200: Inside the OODA Loop",
+   "url": "https://thezvi.wordpress.com/2026/12/24/ai-200-inside-the-ooda-loop/"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-25",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-24",
+   "summary": "1. Andrew Batson jazz recommendations. 2. Arnold Kling on the struggle to matter. 3. Data on economics articles written with AI. 4. Fingerprinting chess players with their move timings. 5. Bring back the boarding house. 6. AI is progressing only slowly with comedic taste. 7. What happens in the Lok Sabha? 8. Michael Holroyd, RIP.…",
+   "title": "Thursday assorted links",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-583.html"
+  },
+  {
    "feed": "https://marginalrevolution.com/feed",
    "first_seen": "2026-12-24",
    "kind": "post",
@@ -883,16 +903,6 @@
    "summary": "1. “I used to eat receipt paper as a kid.” 2. “What if an AI or robotic system could autonomously manage the entire process of assisted dying—from assessing informed consent to administering the lethal procedure—without direct physician supervision?” 3. Henry Oliver book recommendations. 4. What happened to Northern Virginia’s labor market after the 2025 federal job…",
    "title": "Monday assorted links",
    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-590.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-14",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-14",
-   "summary": "Now we can! AI gives us unprecedented powers: a single researcher can read across millions of words in Classical Chinese, Arabic and Sanskrit, tracking change over time. The raw material is already online: heroic epigraphers and philologists have spent decades digitizing papyri, letters, court records, plays and poems. To me, this constitutes a major advance…",
-   "title": "How AI can revolutionize historical research",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/how-ai-can-revolutionize-historical-researc.html"
   },
   {
    "feed": "https://epoch.ai/atom.xml",
@@ -1993,16 +2003,6 @@
    "summary": "What the skeptics get right about superintelligence",
    "title": "Responding to objections to recursive self-improvement",
    "url": "https://www.dwarkesh.com/p/rsiobjections"
-  },
-  {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-11-25",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-11-24",
-   "summary": "In the evening of November 22, Donald Trump said he ‘hoped’ the Nvidia board would rehire Jensen Huang, as the ‘best thing for the Company.’ Shortly after that Donald Trump called the Nvidia board. On the morning of November 23, …",
-   "title": "Jensen Huang Reinstated As Nvidia CEO at Behest of President Trump",
-   "url": "https://thezvi.wordpress.com/2026/11/24/jensen-huang-reinstated-as-nvidia-ceo-at-behest-of-president-trump/"
   },
   {
    "feed": "https://snyder.substack.com/feed",
@@ -4643,16 +4643,6 @@
    "summary": "Immigrants, legal and illegal, are less likely to be disabled at nearly every age — and even when they are, they lean on disability benefits less than US-born citizens.",
    "title": "Immigrants Are 24% Less Likely to Be Disabled Than US-Born Citizens",
    "url": "https://www.alexnowrasteh.com/p/immigrants-are-24-less-likely-to"
-  },
-  {
-   "feed": "https://metr.org/feed.xml",
-   "first_seen": "2026-10-24",
-   "kind": "report",
-   "person": "metr",
-   "published": "2026-08-26",
-   "summary": "Dates in scope: June 26th – July 13th Download PDF Redaction summary statement: Except where explicitly noted in this post, OpenAI redacted no additional information that was important to our conclusions. Two METR staff members (Hjalmar Wijk and Ajeya Cotra 1 ) and a Redwood Research staff member contracting with METR (Ryan Greenblatt 2 ) worked on premises at OpenAI over a total of six days 3 to…",
-   "title": "Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident",
-   "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/"
   }
  ]
 }
