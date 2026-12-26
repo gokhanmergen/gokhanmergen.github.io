@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/index.html</loc><lastmod>2026-12-26T13:17:21-08:00</lastmod></url>
+  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/index.html</loc><lastmod>2026-12-26T14:23:22-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/binary-duplication-capacity-regularity.html</loc><lastmod>2026-12-26T03:43:46-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/collision-channel-genie-upper-bound.html</loc><lastmod>2026-12-26T12:09:19-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/correlated-quantum-metrology.html</loc><lastmod>2026-12-26T02:08:14-08:00</lastmod></url>
@@ -19,6 +19,7 @@
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/insertion-deletion-jensen-violations.html</loc><lastmod>2026-12-26T04:17:38-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/lcc-constant-rate-query-bounds.html</loc><lastmod>2026-12-26T03:51:54-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/ldc-3query-blocklength-bounds.html</loc><lastmod>2026-12-26T01:22:25-08:00</lastmod></url>
+  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/manhattan-torus-wireless-capacity.html</loc><lastmod>2026-12-26T13:50:34-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/noncoherent-rayleigh-support-monotonicity.html</loc><lastmod>2026-12-26T04:25:02-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/quantum-sdpi-product-boundaries.html</loc><lastmod>2026-12-26T01:23:18-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/regularized-ree-additivity-bounds.html</loc><lastmod>2026-12-26T03:48:43-08:00</lastmod></url>
@@ -256,12 +257,12 @@
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/explicit-gv-scaled-ag-concatenation.html</loc><lastmod>2026-12-26T02:39:47-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/four-source-entropy-binning.html</loc><lastmod>2026-12-26T06:57:26-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/gaussian-wiretap-helper-jammer.html</loc><lastmod>2026-12-26T06:46:54-08:00</lastmod></url>
-  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/manhattan-torus-wireless-capacity.html</loc><lastmod>2026-12-26T13:17:21-08:00</lastmod></url>
+  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/partially-asynchronous-mac.html</loc><lastmod>2026-12-26T14:09:58-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/poisson-channel-support-bounds.html</loc><lastmod>2026-12-26T01:24:38-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/qary-gv-bound-alphabet-41.html</loc><lastmod>2026-12-26T01:37:00-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/reed-muller-weight-plateaus.html</loc><lastmod>2026-12-26T02:07:24-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/shannon-capacity-complement-product.html</loc><lastmod>2026-12-26T10:31:40-08:00</lastmod></url>
-  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/slotted-aloha-three-user-stability.html</loc><lastmod>2026-12-26T10:18:30-08:00</lastmod></url>
+  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/slotted-aloha-three-user-stability.html</loc><lastmod>2026-12-26T14:23:22-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/spherical-code-entropy-barriers.html</loc><lastmod>2026-12-26T06:14:20-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/trapdoor-capacity-certified-bracket.html</loc><lastmod>2026-12-26T05:49:35-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/awgn-reliability-pair-energy.html</loc><lastmod>2026-12-25T13:50:38-08:00</lastmod></url>
@@ -272,7 +273,6 @@
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/gaussian-source-bc-bandwidth-mismatch.html</loc><lastmod>2026-12-25T23:20:23-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/markov-lz78-oscillations.html</loc><lastmod>2026-12-25T18:21:58-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/mpr-aloha-marginal-coplanar-delay.html</loc><lastmod>2026-12-25T09:11:18-08:00</lastmod></url>
-  <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/partially-asynchronous-mac.html</loc><lastmod>2026-12-25T23:06:52-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/quantum-entropy-cone-linden-winter.html</loc><lastmod>2026-12-25T22:50:54-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/quantum-mac-quantum-capacity-region.html</loc><lastmod>2026-12-25T19:29:17-08:00</lastmod></url>
   <url><loc>https://www.gokhanmergen.com/agentic-information-theory/papers/secure-network-coding-wiretap.html</loc><lastmod>2026-12-25T23:06:52-08:00</lastmod></url>
