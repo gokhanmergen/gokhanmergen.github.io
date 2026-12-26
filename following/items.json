@@ -15,6 +15,46 @@
  },
  "items": [
   {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-26",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-26",
+   "summary": "You all do a great job, and you also do a very good job directing people to Emergent Ventures, and explaining how it works. But could you please also tell them that emailing me directly yields no returns. All the more so if you are asking whether or not you should apply. The email will…",
+   "title": "Hey AIs!",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/hey-ais.html"
+  },
+  {
+   "feed": "https://www.noahpinion.blog/feed",
+   "first_seen": "2026-12-26",
+   "kind": "post",
+   "person": "noah-smith",
+   "published": "2026-12-25",
+   "summary": "And in the long run, they will make the U.S. more resilient.",
+   "title": "Export controls can help prevent war in Asia",
+   "url": "https://www.noahpinion.blog/p/export-controls-can-help-prevent"
+  },
+  {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2026-12-26",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-12-25",
+   "summary": "Anthropic let METR put embedded evaluators into Anthropic for over two months, from September 28 to December 11. They came back with two reports. METR’s Ajeya Cotra calls this ‘the real deal.’ They had near employee-level access, and spent compute …",
+   "title": "METR at Anthropic: The Control Report",
+   "url": "https://thezvi.wordpress.com/2026/12/25/metr-at-anthropic-the-control-report/"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-26",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-25",
+   "summary": "1. A united Ireland? (FT) 2. Do LLMs magnify the Matthew Effect? 3. Plant intelligence, and sea monkeys. 4. The unearthed giant mosaic in Greece is artistically impressive (NYT). 5. Is Tokyo’s nightlife dying? 6. BAP on military AI. 7. Grabby aliens in silent expansionist mode?",
+   "title": "Christmas assorted links",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/christmas-assorted-links-9.html"
+  },
+  {
    "feed": "https://www.noahpinion.blog/feed",
    "first_seen": "2026-12-24",
    "kind": "podcast",
@@ -835,16 +875,6 @@
    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/my-2027-ai-prediction-old-drugs-new-breakthrough-treatments.html"
   },
   {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-16",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-15",
-   "summary": "Basically not. Here is GPT, you can try the same prompt on Claude. Worth doing, no? There should be much higher returns in the economics profession for doing this work, as it is obviously an issue of importance today.",
-   "title": "Is there a serious cost-benefit study of recent sports gambling?",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/is-there-a-serious-cost-benefit-study-of-recent-sports-gambling.html"
-  },
-  {
    "feed": "https://export.arxiv.org/api/query?search_query=au:Aaronson_Scott&sortBy=submittedDate&sortOrder=descending&max_results=10",
    "first_seen": "2026-12-16",
    "kind": "paper",
@@ -893,16 +923,6 @@
    "summary": "That most have overlooked....",
    "title": "The Most Interesting Thing Drapatyi Said",
    "url": "https://phillipspobrien.substack.com/p/the-most-interesting-thing-drapatyi"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-14",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-14",
-   "summary": "1. “I used to eat receipt paper as a kid.” 2. “What if an AI or robotic system could autonomously manage the entire process of assisted dying—from assessing informed consent to administering the lethal procedure—without direct physician supervision?” 3. Henry Oliver book recommendations. 4. What happened to Northern Virginia’s labor market after the 2025 federal job…",
-   "title": "Monday assorted links",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-590.html"
   },
   {
    "feed": "https://epoch.ai/atom.xml",
@@ -1923,16 +1943,6 @@
    "summary": "The Majority Leader of the House of Representatives announces bills that will be considered under suspension of the rules in that chamber. CBO estimates the effects of those bills on direct spending and revenues.",
    "title": "Legislation considered under suspension of the Rules of the House of Representatives during the week of November 30, 2026",
    "url": "https://www.cbo.gov/publication/62899"
-  },
-  {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-11-26",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-11-25",
-   "summary": "This was the most famous problem in mathematics. The Lean and Mathlib communities have verified that the proof is correct. Eliezer Yudkowsky: The Riemann Hypothesis has fallen. RH was the singular math result that had been named, in advance, as …",
-   "title": "Claude and Levent Alpöge Prove the Riemann Hypothesis",
-   "url": "https://thezvi.wordpress.com/2026/11/25/claude-and-levent-alpoge-prove-the-riemann-hypothesis/"
   },
   {
    "feed": "https://terrytao.wordpress.com/feed/",
@@ -3233,16 +3243,6 @@
    "summary": "By injecting “thoughts” directly into large language models, researchers are trying to map out AI’s capacity for introspection.",
    "title": "New Research Tests Whether AI Models Know Their Own Thoughts",
    "url": "https://www.quantamagazine.org/new-research-tests-whether-ai-models-know-their-own-thoughts-20261104/"
-  },
-  {
-   "feed": "https://www.noahpinion.blog/feed",
-   "first_seen": "2026-11-04",
-   "kind": "post",
-   "person": "noah-smith",
-   "published": "2026-11-04",
-   "summary": "Normies exist, and there’s only so far you can push them before they get mad.",
-   "title": "Normal Americans punished MAGA",
-   "url": "https://www.noahpinion.blog/p/normal-americans-punished-maga"
   },
   {
    "feed": "https://www.cbo.gov/publications/all/rss.xml",
@@ -4633,16 +4633,6 @@
    "summary": "The financial markets are sending out warning signals, but no one is listening.",
    "title": "Can the U.S. Avoid a Dangerous Debt Spiral?",
    "url": "https://www.jessicariedl.blog/p/can-the-us-avoid-a-dangerous-debt"
-  },
-  {
-   "feed": "https://www.alexnowrasteh.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "alex-nowrasteh",
-   "published": "2026-08-27",
-   "summary": "Immigrants, legal and illegal, are less likely to be disabled at nearly every age — and even when they are, they lean on disability benefits less than US-born citizens.",
-   "title": "Immigrants Are 24% Less Likely to Be Disabled Than US-Born Citizens",
-   "url": "https://www.alexnowrasteh.com/p/immigrants-are-24-less-likely-to"
   }
  ]
 }
