@@ -16,6 +16,36 @@
  "items": [
   {
    "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-27",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-27",
+   "summary": "That is why I am skeptical about the widespread deployment of humanoid robots, whenever that might become possible. That is the theme of my latest Free Press column, and here is one excerpt: We hardly have a definitive account of this prehistory, but one very common hypothesis for our dominance is that we did in…",
+   "title": "It is the humans who need greater alignment",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/it-is-the-humans-who-need-greater-alignment.html"
+  },
+  {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2026-12-27",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-12-26",
+   "summary": "Anthropic let METR put embedded evaluators into Anthropic for two and a half months, from September 28 to December 11. They came back with two reports. As Ajeya Cotra, who led the writing, put it: This was the real deal. …",
+   "title": "METR at Anthropic: The Misalignment Report",
+   "url": "https://thezvi.wordpress.com/2026/12/26/metr-at-anthropic-the-misalignment-report/"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-27",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-26",
+   "summary": "1. Joshua Gans and his experience using AI for economic research. 2. Italian town votes rights for bees. 3. Michael Holroyd obituary (NYT). 4. New LeBron profile (New Yorker). 5. George Whitesides, RIP (NYT). 6. Rumors that Joanna Newsom will do a new concept album about the Industrial Revolution? 7. Hail Alexander Kustov! Using AI…",
+   "title": "Saturday assorted links",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-592.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
    "first_seen": "2026-12-26",
    "kind": "post",
    "person": "tyler-cowen",
@@ -853,26 +883,6 @@
    "summary": "Summary Understanding how well AI agents can conceal their actions, and how well AI monitors can detect them, is a key question in assessing risks posed by frontier AI development. One way to study this, as in earlier AI Control evaluations , is to give an agent a main task and a side task, while telling a monitor only the main task and asking it to detect any off task actions ( Section 2.1 ). In…",
    "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
    "url": "https://metr.org/blog/2026-12-15-monitorability/"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-16",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-15",
-   "summary": "1. AI agent gets an online college degree (NYT). 2. Indonesia uh oh. 3. “The charter cities moment is here.” 4. “Mental health crises reduce employment by 13 percent and earnings by 22 percent over the following four years, with little recovery thereafter.” (Sweden) 5. Non-fiction recommended on MR over the years. 6. Is insurance…",
-   "title": "Tuesday assorted links",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-599.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-16",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-15",
-   "summary": "My prediction for 2027: AI will discover an important new treatment, probably for cancer. The treatment won’t be a new drug but a new use for an old drug or combination of drugs. When thinking about AI and new treatments, most people think about an AI-designed new molecule. That won’t happen in 2027. Even some…",
-   "title": "My 2027 AI Prediction: Old Drugs, New Breakthrough Treatments",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/my-2027-ai-prediction-old-drugs-new-breakthrough-treatments.html"
   },
   {
    "feed": "https://export.arxiv.org/api/query?search_query=au:Aaronson_Scott&sortBy=submittedDate&sortOrder=descending&max_results=10",
@@ -1903,16 +1913,6 @@
    "summary": "Billions and Billions, Some Of Them For Putin",
    "title": "The Most Corrupt Week In US History?",
    "url": "https://phillipspobrien.substack.com/p/the-most-corrupt-week-in-us-history"
-  },
-  {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-11-26",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-11-26",
-   "summary": "It is traditional on Thanksgiving for my weekly update to give thanks. This year, more than ever, I am thankful for all those who are increasingly rallying to fight the good fight and give us a chance to make it …",
-   "title": "AI #196: The Return",
-   "url": "https://thezvi.wordpress.com/2026/11/26/ai-196-the-return/"
   },
   {
    "feed": "https://anchor.fm/s/1119ecd40/podcast/rss",
@@ -4623,16 +4623,6 @@
    "summary": "The whole OpenAI/Hugging Face story in plain English",
    "title": "The Rise and Fall of Agent Civilizations",
    "url": "https://www.dwarkesh.com/p/openai-huggingface"
-  },
-  {
-   "feed": "https://www.jessicariedl.blog/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "jessica-riedl",
-   "published": "2026-08-28",
-   "summary": "The financial markets are sending out warning signals, but no one is listening.",
-   "title": "Can the U.S. Avoid a Dangerous Debt Spiral?",
-   "url": "https://www.jessicariedl.blog/p/can-the-us-avoid-a-dangerous-debt"
   }
  ]
 }
