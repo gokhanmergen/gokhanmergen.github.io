@@ -17,7 +17,7 @@ We’ve seen this movie in the Caribbean before. Look right next door at the Dom
 
 ## The *Godfather* Doctrine
 
-Pundits on TV are already tying themselves in knots trying to analyze the "grand strategy" behind today’s attack. They’re talking about alleged drone facilities, deterrence, and "freeing Cuba."
+Pundits on Media are already tying themselves in knots trying to analyze the "grand strategy" behind today’s attack. They’re talking about alleged drone facilities, deterrence, and "freeing Cuba."
 
 Please. Let’s stop overthinking it.
 
