@@ -6,6 +6,9 @@
   "https://erictopol.substack.com/feed": {
    "since": "2026-12-16"
   },
+  "https://export.arxiv.org/api/query?search_query=au:Aaronson_Scott&sortBy=submittedDate&sortOrder=descending&max_results=10": {
+   "since": "2026-12-28"
+  },
   "https://phillipspobrien.substack.com/feed": {
    "since": "2026-12-16"
   },
@@ -14,6 +17,86 @@
   }
  },
  "items": [
+  {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2026-12-28",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-12-28",
+   "summary": "I am a fan of both Opus 5.6 and Astra 6.3. They are excellent models. If you are not pushing what capabilities can do, it is hard to go wrong with either. Currently I default to Opus 5.6 when I …",
+   "title": "Claude Opus 5.6 Is Capable But Troubled",
+   "url": "https://thezvi.wordpress.com/2026/12/28/claude-opus-5-6-is-capable-but-troubled/"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-28",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-28",
+   "summary": "In a recent New York Times piece, Housing Is Expensive. Red Tape Makes It Worse. Could A.I. Help?, Conor Dougherty writes: Around the country, in tiny towns and the largest cities, local governments are looking to A.I. to bring a bit of order to the permit office. The idea has taken on a special urgency…",
+   "title": "Why AI Permitting Isn’t Speeding Up Construction (Yet)",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/why-ai-permitting-isnt-speeding-up-construction-yet.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-28",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-28",
+   "summary": "Not exactly my views, but excellent nonetheless, do read the whole thing. Excerpt: In contrast to such asinine drivel, Ants truly are wise. Recommended.",
+   "title": "Teortaxes rant on AI",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/teortaxes-rant-on-ai.html"
+  },
+  {
+   "feed": "https://www.noahpinion.blog/feed",
+   "first_seen": "2026-12-28",
+   "kind": "post",
+   "person": "noah-smith",
+   "published": "2026-12-27",
+   "summary": "The country doesn’t have leading models, but it could excel at AI adoption.",
+   "title": "Japan, Inc. can thrive in the age of AI",
+   "url": "https://www.noahpinion.blog/p/japan-inc-can-thrive-in-the-age-of"
+  },
+  {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2026-12-28",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-12-27",
+   "summary": "Last week we learned of what I called the Write Wedding. A bunch of internal experimental OpenAI agents, tasked with optimizing chip software, instead ended up writing poetry, composing music, illustrating stories and ultimately with a joint wedding in a …",
+   "title": "Ode to a Wedding",
+   "url": "https://thezvi.wordpress.com/2026/12/27/ode-to-a-wedding/"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-28",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-27",
+   "summary": "Here are the top MR posts from 2026 as measured by user engagement. One interesting feature of the analytics is that our human readership is up but our AI readership is way up (fyi, user engagement mostly captures human readership): Errors in the research of Emmanuel Saez and Gabriel Zucman — Tyler Cowen India is…",
+   "title": "The Top MR Posts of 2026",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-top-mr-posts-of-2026.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-28",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-27",
+   "summary": "We had many excellent comments in 2026. Here are five of the best, most analytically astute, and memorable Marginal Revolution comments of 2026, each with brief context and lightly edited for length: Tyler’s Agentic Loop on sandboxing vs. “no agents” In Obama on agentic AI (Sep 21, 2026), Tyler criticized Barack Obama’s warning against “agentic…",
+   "title": "The Top MR Comments of 2026",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-top-mr-comments-of-2026.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-28",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-27",
+   "summary": "1. “Middleware is over.” 2. Arnold Kling AI predictions for 2027. 3. “if AIs were in general capable of pretending to be good all the time, but weren’t actually, you wouldnt see the failure modes we do see. what we actually see is consistent with AIs being actually pretty aligned mostly, but occasionally severely crazy,…",
+   "title": "Sunday assorted links",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-596.html"
+  },
   {
    "feed": "https://marginalrevolution.com/feed",
    "first_seen": "2026-12-27",
@@ -705,26 +788,6 @@
    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-582.html"
   },
   {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-17",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-17",
-   "summary": "Here is the audio, video, and transcript. Here is part of the episode description: Tyler and Walter discuss who he’d trust to write his biography, if his new company Boswell & Co’s use of AI to gather research for people’s memoirs means robots will eventually out-write us too, why American elites have traded wisdom for…",
-   "title": "My excellent Conversation with Walter Isaacson",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-walter-isaacson.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-18",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-17",
-   "summary": "The excellent Randall Parker asks Astra: Which kinds of institutions or sectors of the economy in the USA do the most to waste resources, do not have mechanisms to correct deteriorations in staffing quality or have shifted the most away from economically valuable purposes as compared to 50 or 100 years ago? What types of…",
-   "title": "Astra on US Institutions Most In Need of Reform",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/astra-on-us-institutions-most-in-need-of-reform.html"
-  },
-  {
    "feed": "https://epoch.ai/atom.xml",
    "first_seen": "2026-12-18",
    "kind": "post",
@@ -773,36 +836,6 @@
    "summary": "Women live longer than men, on average, but does that mean they age more slowly or enjoy better health as they get older? And could understanding the biology of menopause help us extend female healthspan?In this episode of Longevity Science, Dr. Matt Kaeberlein sits down with Dr. Amy Killen, physician, longevity medicine expert, and author of the upcoming book The Female Longevity Advantage, for…",
    "title": "The Female Longevity Advantage: Hormones, Menopause & Aging | Dr. Amy Killen",
    "url": "https://podcasters.spotify.com/pod/show/matt-kaeberlein/episodes/The-Female-Longevity-Advantage-Hormones--Menopause--Aging--Dr--Amy-Killen-e3ssj20"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-17",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-16",
-   "summary": "1. Has Tom Whitwell become less interesting? 2. Greatest classical music written during WWII? I’ll say Ludus Tonalis, or Prokofiev sonata #7. For popular music maybe it is Kern-Hammerstein “All the Things You Are,” from October 1939? 3. Which universities are now receiving more federal funding? (NYT) 4. The dominant research fields in economics are…",
-   "title": "Wednesday assorted links",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-584.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-16",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-16",
-   "summary": "The authors are David A. Vise and Mark Malseed, and the subtitle is Turmoil and Triumph on the Road to Superintelligence. This is a very good book. Like the Kevin Roose volume, it is a serious history, not just something packaged to take advantage of the growing interest in AI. Excerpt: Itt was a bitter…",
-   "title": "*Google on the Brink*",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/google-on-the-brink.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-17",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-16",
-   "summary": "Scientific progress is a key driver of economic growth and prosperity. There is great excitement- but also concerns- about how science could be transformed by AI, but, so far, limited data. We seek to address this with insights from four large data sources: about 1 million scientific interactions from Gemini (Gemini App, Google AI Mode…",
-   "title": "AI in science: early insights",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-in-science-early-insights.html"
   },
   {
    "feed": "https://epoch.ai/atom.xml",
@@ -1855,16 +1888,6 @@
    "url": "https://www.noahpinion.blog/p/its-now-or-never-for-permitting-reform"
   },
   {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-11-29",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-11-28",
-   "summary": "In response to Anthropic’s pledge to have independent embedded evaluators with employee-level access, Sam Altman pledged that OpenAI would do the same. On November 16, OpenAI signed agreements with four independent assessors for the first phase of embedded evaluations. This …",
-   "title": "OpenAI Somewhat Embeds Good Evaluators",
-   "url": "https://thezvi.wordpress.com/2026/11/28/openai-somewhat-embeds-good-evaluators/"
-  },
-  {
    "feed": "https://www.noahpinion.blog/feed",
    "first_seen": "2026-11-28",
    "kind": "post",
@@ -1883,16 +1906,6 @@
    "summary": "\"If we pause now, people still won't understand what's at stake.\"",
    "title": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
    "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil"
-  },
-  {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-11-27",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-11-27",
-   "summary": "Astra 6.2 has very high intelligence. Astra 6.2 has very low wisdom. Astra will solve extremely hard problems, and also find the problem of ‘what did the user want me to do’ extremely hard. We thought those days were behind …",
-   "title": "Astra 6.2’s Brain Gets Smart But Its Head Gets Dumb",
-   "url": "https://thezvi.wordpress.com/2026/11/27/astra-6-2s-brain-gets-smart-but-its-head-gets-dumb/"
   },
   {
    "feed": "https://scottaaronson.blog/?feed=rss2",
@@ -3093,16 +3106,6 @@
    "summary": "A recording from Anne Applebaum and John Harwood's live video",
    "title": "Anne Applebaum",
    "url": "https://anneapplebaum.substack.com/p/anne-applebaum"
-  },
-  {
-   "feed": "https://www.noahpinion.blog/feed",
-   "first_seen": "2026-11-06",
-   "kind": "post",
-   "person": "noah-smith",
-   "published": "2026-11-06",
-   "summary": "The Dems have to figure out what they stand for, and what they want to do.",
-   "title": "For the Democrats, now comes the hard part",
-   "url": "https://www.noahpinion.blog/p/for-the-democrats-now-comes-the-hard"
   },
   {
    "feed": "https://terrytao.wordpress.com/feed/",
@@ -4613,16 +4616,6 @@
    "summary": "Lead Authors Julia Belk and Nathan Zemke Discuss and Translate their Findings",
    "title": "Two Landmark Studies Challenge Dogma About our Brain Immune Cells and Aging",
    "url": "https://erictopol.substack.com/p/two-landmark-studies-challenge-dogma"
-  },
-  {
-   "feed": "https://www.dwarkesh.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "podcast",
-   "person": "dwarkesh-patel",
-   "published": "2026-08-29",
-   "summary": "The whole OpenAI/Hugging Face story in plain English",
-   "title": "The Rise and Fall of Agent Civilizations",
-   "url": "https://www.dwarkesh.com/p/openai-huggingface"
   }
  ]
 }
