@@ -6,9 +6,6 @@
   "https://erictopol.substack.com/feed": {
    "since": "2026-12-16"
   },
-  "https://export.arxiv.org/api/query?search_query=au:Aaronson_Scott&sortBy=submittedDate&sortOrder=descending&max_results=10": {
-   "since": "2026-12-28"
-  },
   "https://phillipspobrien.substack.com/feed": {
    "since": "2026-12-16"
   },
@@ -17,6 +14,36 @@
   }
  },
  "items": [
+  {
+   "feed": "https://www.noahpinion.blog/feed",
+   "first_seen": "2026-12-29",
+   "kind": "post",
+   "person": "noah-smith",
+   "published": "2026-12-29",
+   "summary": "A guest post by Jessica Riedl.",
+   "title": "“Medicare for All” is still just a slogan, not a plan",
+   "url": "https://www.noahpinion.blog/p/medicare-for-all-is-still-just-a"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-29",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-29",
+   "summary": "Michael Nicholson is betting the next U.S. college basketball star is living unnoticed in one of Africa’s sprawling refugee camps or bustling cities. The 52-year-old from basketball-crazed Kentucky has pivoted sharply since President Trump and Elon Musk’s DOGE shake-up put him out of a job last year. Instead of working as an economist for the…",
+   "title": "How economists will be reemployed",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/how-economists-will-be-reemployed.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-29",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-29",
+   "summary": "A common concern is that artificial intelligence displaces the junior work through which young workers become experts. We show that, in a model of vintage human capital in which experience is specific to a technology and acquired only by doing junior work, and in which AI changes where the young learn rather than how much,…",
+   "title": "AI and the Pipeline of Experts",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-and-the-pipeline-of-experts.html"
+  },
   {
    "feed": "https://thezvi.wordpress.com/feed/",
    "first_seen": "2026-12-28",
@@ -46,6 +73,16 @@
    "summary": "Not exactly my views, but excellent nonetheless, do read the whole thing. Excerpt: In contrast to such asinine drivel, Ants truly are wise. Recommended.",
    "title": "Teortaxes rant on AI",
    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/teortaxes-rant-on-ai.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-29",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-28",
+   "summary": "1. NYT covers X-Labs. 2. Medical breakthroughs in 2026. 3. Economics research results are more uncertain than is presented. 4. Julia Willemyns on the year and the year to come. 5. How we said no to bailing out the states. 6. GPT on the Bidner and Francois QJE paper on consciousness. It seems it should…",
+   "title": "Monday assorted links",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-592.html"
   },
   {
    "feed": "https://www.noahpinion.blog/feed",
@@ -106,6 +143,16 @@
    "summary": "That is why I am skeptical about the widespread deployment of humanoid robots, whenever that might become possible. That is the theme of my latest Free Press column, and here is one excerpt: We hardly have a definitive account of this prehistory, but one very common hypothesis for our dominance is that we did in…",
    "title": "It is the humans who need greater alignment",
    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/it-is-the-humans-who-need-greater-alignment.html"
+  },
+  {
+   "feed": "https://www.jessicariedl.blog/feed",
+   "first_seen": "2026-12-29",
+   "kind": "post",
+   "person": "jessica-riedl",
+   "published": "2026-12-26",
+   "summary": "My New York Times op-ed on the cost to younger Americans of spending trillions on high-income seniors",
+   "title": "We Owe Young People a Better Deal on Social Security and Medicare",
+   "url": "https://www.jessicariedl.blog/p/we-owe-young-people-a-better-deal"
   },
   {
    "feed": "https://thezvi.wordpress.com/feed/",
@@ -698,26 +745,6 @@
    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity.html"
   },
   {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-18",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-18",
-   "summary": "Frequently, I am asked how the advent of very powerful AI systems changes talent spotting as a craft. I see two major issues. First, the very rapid trajectory of AI requires that we retrain ourselves very frequently, to keep up with the latest models and how to use them. This is unprecedented, and it means…",
-   "title": "How does AI change talent spotting?",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/how-does-ai-change-talent-spotting.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-19",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-18",
-   "summary": "1. The great Doug Irwin joins Hoover. 2. How chess captured the NHL? (NYT) 3. More on why a declining labor share of income is not a problem and is often a blessing. 4. APIs for intelligence. 5. Why 211 professors (and counting) have left for the AI labs. 6. Atalanta AI and art podcast.",
-   "title": "Friday assorted links",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-604.html"
-  },
-  {
    "feed": "https://epoch.ai/atom.xml",
    "first_seen": "2026-12-19",
    "kind": "post",
@@ -776,16 +803,6 @@
    "summary": "METR maintains Hawk , an open-source AI evaluation platform: infrastructure for running large-scale and long-duration agentic evaluations, in which an AI model uses tools over many steps to complete a task. Hawk is already used by multiple organizations, including the EU AI Office , Trajectory Labs , SaferAI , and SecureBio , and is available to any organization that needs to evaluate AI agents’…",
    "title": "Open-Source Agent Evaluation Platform",
    "url": "https://metr.org/blog/2026-12-17-hawk/"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-18",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-17",
-   "summary": "1. Tobias Osborne ten crazy predictions for 2027. 2. Do we have enough data to get superintelligence? 3. Data on this year’s job market for PhD economists. 4. Hazn interviews Eli Goldfine. 5. Jordan Peterson update. 6. Twenty Christmas songs to listen to. 7. Lean formalizations of economics. And this for econ theory proofs.",
-   "title": "Thursday assorted links",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-582.html"
   },
   {
    "feed": "https://epoch.ai/atom.xml",
@@ -3068,16 +3085,6 @@
    "url": "https://phillipspobrien.substack.com/p/weekend-update-207-trump-has-stood"
   },
   {
-   "feed": "https://www.noahpinion.blog/feed",
-   "first_seen": "2026-11-08",
-   "kind": "post",
-   "person": "noah-smith",
-   "published": "2026-11-07",
-   "summary": "The country was perfectly positioned to win in a world that no longer exists.",
-   "title": "Why I’m becoming a China bear",
-   "url": "https://www.noahpinion.blog/p/why-im-becoming-a-china-bear"
-  },
-  {
    "feed": "https://snyder.substack.com/feed",
    "first_seen": "2026-11-17",
    "kind": "podcast",
@@ -4606,16 +4613,6 @@
    "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now Import AI reader giveaway! Upcoming event: Fiction and the Future with Robin SloanI’ll be chatting with my chum Robin Sloan on the evening of Monday September…",
    "title": "Import AI 471: Why Hugging Face worries me; space mining; FIve Eyes on AI",
    "url": "https://jack-clark.net/2026/08/31/import-ai-471-why-hugging-face-worries-me-space-mining-five-eyes-on-ai/"
-  },
-  {
-   "feed": "https://erictopol.substack.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "podcast",
-   "person": "eric-topol",
-   "published": "2026-08-30",
-   "summary": "Lead Authors Julia Belk and Nathan Zemke Discuss and Translate their Findings",
-   "title": "Two Landmark Studies Challenge Dogma About our Brain Immune Cells and Aging",
-   "url": "https://erictopol.substack.com/p/two-landmark-studies-challenge-dogma"
   }
  ]
 }
