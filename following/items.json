@@ -15,6 +15,26 @@
  },
  "items": [
   {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-30",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-30",
+   "summary": "Aniket Panjwani, an economist, software engineer, and AI expert, has a very good video on how AI is changing the practice and future of economics research. The video uses an interview with me as a starting point. There is a lot to think about. >For example, when I first used AI for research, I had…",
+   "title": "AI is Coming for Economics in 2027 (feat Alex Tabarrok)",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-is-coming-for-economics-in-2027-feat-alex-tabarrok.html"
+  },
+  {
+   "feed": "https://www.science.org/blogs/pipeline/feed",
+   "first_seen": "2026-12-30",
+   "kind": "post",
+   "person": "derek-lowe",
+   "published": "2026-12-29",
+   "summary": "This is an Alsatian dish that is popular in many other parts of France this time of year. That region has alternated more than once between being German territory and French, and the cuisine reflects it. Thus this Frenchified sauerkraut dish, which has the look of solid German cooking but is a bit more raffiniert. I made a big platter of it yesterday, which was cold with drenching rain and winds…",
+   "title": "Cold-Weather Food: Choucroute Garnie",
+   "url": "https://www.science.org/content/blog-post/cold-weather-food-choucroute-garnie"
+  },
+  {
    "feed": "https://www.noahpinion.blog/feed",
    "first_seen": "2026-12-29",
    "kind": "post",
@@ -23,6 +43,26 @@
    "summary": "A guest post by Jessica Riedl.",
    "title": "“Medicare for All” is still just a slogan, not a plan",
    "url": "https://www.noahpinion.blog/p/medicare-for-all-is-still-just-a"
+  },
+  {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2026-12-30",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-12-29",
+   "summary": "There will always be one day a month that is not about AI. Right? If you missed the Secular Solstice, it’s not the same on video but here is the 2026 Bay Area Secular Solstice. I hope to write reflections …",
+   "title": "Monthly Roundup #49: December 2026",
+   "url": "https://thezvi.wordpress.com/2026/12/29/monthly-roundup-49-december-2026/"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-30",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-29",
+   "summary": "1. A visit to the Groypers? 2. Evan’s CWT rankings. 3. On receiving a referral from an AI? 4. The wisdom of Joshua Saxe. 5. Chicago taxi medallion price over time. 6. Hidden worlds in Basquiat paintings (NYT).",
+   "title": "Tuesday assorted links",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-601.html"
   },
   {
    "feed": "https://marginalrevolution.com/feed",
@@ -723,26 +763,6 @@
    "summary": "The attorneys general have a point. The AI labs are indeed acting irresponsibly. They have now figured out a way to sue the AI labs over this. At minimum, this was sufficient to allow them to take a bunch of …",
    "title": "State Attorneys General Sue to Halt AI R&D",
    "url": "https://thezvi.wordpress.com/2026/12/18/state-attorneys-general-sue-to-halt-ai-rd/"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-18",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-18",
-   "summary": "There is a new paper by Raj Chetty, Gaia Dossi, Matthew Smith, John Van Reenen, and Owen Zidar, Princeton University and NBER Eric Zwick: We study the determinants of and returns to entrepreneurship using anonymized data on 10 million business founders constructed by linking individual and corporate tax returns. Individuals’ propensities to start businesses—especially high-growth…",
-   "title": "Who becomes a founder?",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/who-becomes-a-founder.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-19",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-18",
-   "summary": "From Daniel Schwarcz and Josephine Wolff: As Artificial Intelligence (AI) systems become increasingly embedded in decision-making, design, and development across public and private sectors, proposals to manage their risks through civil liability have gained significant momentum. Advocates argue that tort law offers a flexible and efficient means of incentivizing firms to prevent a wide range…",
-   "title": "The Limits of Regulating AI Safety Through Liability and Insurance: Lessons From Cybersecurity",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity.html"
   },
   {
    "feed": "https://epoch.ai/atom.xml",
@@ -1873,16 +1893,6 @@
    "summary": "Facts, data and analytics about biomedical matters",
    "title": "Missed Opportunities in Cardiovascular Medicine",
    "url": "https://erictopol.substack.com/p/missed-opportunities-in-cardiovascular"
-  },
-  {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-11-30",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-11-29",
-   "summary": "Yes, the world of non-AI things continues, for now, to exist. Thanks to my extensive triage and the shifted attention of most people I follow and talk to, there is less here than usual. In many ways I consider that …",
-   "title": "Monthly Roundup #48: November 2026",
-   "url": "https://thezvi.wordpress.com/2026/11/29/monthly-roundup-48-november-2026/"
   },
   {
    "feed": "https://phillipspobrien.substack.com/feed",
@@ -3795,16 +3805,6 @@
    "url": "https://anneapplebaum.substack.com/p/a-coalition-of-two-kleptocracies"
   },
   {
-   "feed": "https://www.science.org/blogs/pipeline/feed",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "derek-lowe",
-   "published": "2026-10-22",
-   "summary": "I’m always glad to see articles like this one, where someone goes to the trouble of confirming whether “Compound X is a selective probe for Protein Target Y” is a true statement. That’s because it’s not all that easy to find a selective probe! A basic rule of small molecules in biological systems is “A lot of things bind to a lot of stuff” (speaking rigorously and quantitatively here, you…",
-   "title": "Elevenostat: Don't Believe the Label",
-   "url": "https://www.science.org/content/blog-post/elevenostat-don-t-believe-label"
-  },
-  {
    "feed": "https://www.dwarkesh.com/feed",
    "first_seen": "2026-10-24",
    "kind": "podcast",
@@ -4583,36 +4583,6 @@
    "summary": "Note on independence: This evaluation was conducted under an unpaid agreement for AI R&D assessment. 1 We drafted the initial summary, and then Anthropic had the opportunity to review and edit the text. We signed off on this final text from the Claude Mythos 5.1 system card . We conducted a preliminary assessment of Mythos 5.1’s AI R&D capabilities 2 . This assessment was based primarily 3 on…",
    "title": "Summary of METR's predeployment evaluation of Claude Mythos 5.1",
    "url": "https://metr.org/blog/2026-09-01-claude-mythos-5-1/"
-  },
-  {
-   "feed": "https://www.dwarkesh.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "podcast",
-   "person": "dwarkesh-patel",
-   "published": "2026-08-31",
-   "summary": "The OpenAI/Hugging Face attack, clearly explained",
-   "title": "The rise and fall of agent civilizations",
-   "url": "https://www.dwarkesh.com/p/openai-huggingface-narration"
-  },
-  {
-   "feed": "https://metr.org/feed.xml",
-   "first_seen": "2026-10-24",
-   "kind": "report",
-   "person": "metr",
-   "published": "2026-08-31",
-   "summary": "Please note that this post focuses on incidents where external actors attempted to gain unauthorized access to METR’s systems, not AI agents hacking in our evaluations. We have conducted an initial scan of our evaluations, and currently have no evidence of any agents hacking third parties during our evaluations. We will share a more detailed update on this soon. METR had two notable security…",
-   "title": "Update on Security at METR",
-   "url": "https://metr.org/blog/2026-08-31-security-update/"
-  },
-  {
-   "feed": "https://jack-clark.net/feed/",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "jack-clark",
-   "published": "2026-08-31",
-   "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now Import AI reader giveaway! Upcoming event: Fiction and the Future with Robin SloanI’ll be chatting with my chum Robin Sloan on the evening of Monday September…",
-   "title": "Import AI 471: Why Hugging Face worries me; space mining; FIve Eyes on AI",
-   "url": "https://jack-clark.net/2026/08/31/import-ai-471-why-hugging-face-worries-me-space-mining-five-eyes-on-ai/"
   }
  ]
 }
