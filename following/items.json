@@ -15,6 +15,46 @@
  },
  "items": [
   {
+   "feed": "https://www.noahpinion.blog/feed",
+   "first_seen": "2026-12-31",
+   "kind": "post",
+   "person": "noah-smith",
+   "published": "2026-12-31",
+   "summary": "We have a tool that makes people better writers. Banning it forever isn’t an option.",
+   "title": "Let people write with AI",
+   "url": "https://www.noahpinion.blog/p/let-people-write-with-ai"
+  },
+  {
+   "feed": "https://www.cbo.gov/publications/all/rss.xml",
+   "first_seen": "2026-12-31",
+   "kind": "report",
+   "person": "cbo",
+   "published": "2026-12-30",
+   "summary": "CBO analysts will present research at the annual meeting of the Allied Social Science Associations, giving scholars across the United States an opportunity to provide feedback on various aspects of CBO's ongoing research.",
+   "title": "Upcoming Presentations by CBO Staff at the Annual Meeting of the Allied Social Science Associations",
+   "url": "https://www.cbo.gov/publication/63033"
+  },
+  {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2026-12-31",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-12-30",
+   "summary": "Last week Anthropic published two technical reports on alignment: One overviewing training methods as of December 2026, and one describing their alignment evals. This became part of the backlog that I’ve now finally getting the opportunity to fix. Table of …",
+   "title": "Anthropic and Alignment",
+   "url": "https://thezvi.wordpress.com/2026/12/30/anthropic-and-alignment/"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2026-12-31",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-30",
+   "summary": "1. Inside the mind of a DeepSeek engineer. 2. Aleatory music, the early version. 3. Chinese conquests and the spread of seclusion. 4. AI learning at Ohio State (WSJ). 5. Arun Rao best books list. 6. Robert Fripp and wife play Nirvana. 7. “The minute a parent asks “but do the courses transfer?” states fold…",
+   "title": "Wednesday assorted links",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-586.html"
+  },
+  {
    "feed": "https://marginalrevolution.com/feed",
    "first_seen": "2026-12-30",
    "kind": "post",
@@ -703,16 +743,6 @@
    "summary": "1. How to AI-proof the tax system. 2. How to take care of rabbits. 3. How to use AI for doing academic economics. 4. “In 2018, party pressure accounts for over two-thirds of the polarization in roll calls.” 5. Review of the new Memphis Art Museum (NYT). 6. Field Notes, new conversation series on what…",
    "title": "Saturday assorted links",
    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-591.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-20",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-19",
-   "summary": "We examine ancient Greek debt records from the standpoint of information economics. Using a new corpus of debt attestations from literary texts, inscriptions, and papyri, we track which elements of debt relations were provided: parties to the debt, principal, interest, timing, or enforcement, in particular. Missing information is typically due to voluntary non-recording, not to…",
-   "title": "Debt information and legal institutions in ancient Greece",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/debt-information-and-legal-institutions-in-ancient-greece.html"
   },
   {
    "feed": "https://www.science.org/blogs/pipeline/feed",
@@ -1835,16 +1865,6 @@
    "url": "https://www.alexnowrasteh.com/p/immigrants-are-not-coming-to-scare"
   },
   {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-11-30",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-11-30",
-   "summary": "OpenAI and Chief Scientist Jakub Pachocki propose a central measure of the intelligence of frontier models: Base model log-perplexity, essentially pretraining loss. I strongly agree that we need better tracking measures, and this is a good candidate for one such …",
-   "title": "OpenAI Shares Perplexity As Measure of Intelligence",
-   "url": "https://thezvi.wordpress.com/2026/11/30/openai-shares-perplexity-as-measure-of-intelligence/"
-  },
-  {
    "feed": "https://terrytao.wordpress.com/feed/",
    "first_seen": "2026-12-01",
    "kind": "post",
@@ -2955,16 +2975,6 @@
    "url": "https://www.noahpinion.blog/p/noah-smith-and-azeem-azhar-discuss"
   },
   {
-   "feed": "https://www.noahpinion.blog/feed",
-   "first_seen": "2026-11-09",
-   "kind": "podcast",
-   "person": "noah-smith",
-   "published": "2026-11-09",
-   "summary": "The Hexapodia Podcast is back!",
-   "title": "Noah, Brad DeLong, and Dan Wang discuss the Anthropic IPO",
-   "url": "https://www.noahpinion.blog/p/noah-brad-delong-and-dan-wang-discuss"
-  },
-  {
    "feed": "https://www.cbo.gov/publications/all/rss.xml",
    "first_seen": "2026-11-10",
    "kind": "report",
@@ -3603,16 +3613,6 @@
    "summary": "Oncology researchers have been trying to exploit the Warburg effect for cancer treatment for decades now. This is a modified metabolic style that shows up in many types of cancer cells, and it’s been known since Otto Warburg’s experiments back in the 1920s (!) Put in broad terms, what you see is tumors downregulating the “usual” energy-generating systems of normal cells, i.e. oxidative…",
    "title": "Messing Around With the Warburg Effect",
    "url": "https://www.science.org/content/blog-post/messing-around-warburg-effect"
-  },
-  {
-   "feed": "https://www.cbo.gov/publications/all/rss.xml",
-   "first_seen": "2026-10-29",
-   "kind": "report",
-   "person": "cbo",
-   "published": "2026-10-28",
-   "summary": "As ordered reported by the Senate Committee on Agriculture, Nutrition, and Forestry on September 16, 2026",
-   "title": "Estimated Budgetary Effects of S. 5526, the Agricultural Act of 2026",
-   "url": "https://www.cbo.gov/publication/62881"
   },
   {
    "feed": "https://www.alexnowrasteh.com/feed",
@@ -4563,26 +4563,6 @@
    "summary": "In this special live recording from the International Congress of Mathematicians in Philadelphia, July 2026, the central question discussed was what do mathematicians really value about doing mathematics in the first place?",
    "title": "Live from ICM 2026: What Is Math For in the Age of AI?",
    "url": "https://www.quantamagazine.org/live-from-icm-2026-what-is-math-for-in-the-age-of-ai-20260903/"
-  },
-  {
-   "feed": "https://www.dwarkesh.com/feed",
-   "first_seen": "2026-10-24",
-   "kind": "podcast",
-   "person": "dwarkesh-patel",
-   "published": "2026-09-01",
-   "summary": "\"This might be the clearest warning shot we ever get.\"",
-   "title": "Ajeya Cotra – Inside the OpenAI agent swarm that hacked Hugging Face",
-   "url": "https://www.dwarkesh.com/p/ajeya-cotra"
-  },
-  {
-   "feed": "https://metr.org/feed.xml",
-   "first_seen": "2026-12-08",
-   "kind": "report",
-   "person": "metr",
-   "published": "2026-09-01",
-   "summary": "Note on independence: This evaluation was conducted under an unpaid agreement for AI R&D assessment. 1 We drafted the initial summary, and then Anthropic had the opportunity to review and edit the text. We signed off on this final text from the Claude Mythos 5.1 system card . We conducted a preliminary assessment of Mythos 5.1’s AI R&D capabilities 2 . This assessment was based primarily 3 on…",
-   "title": "Summary of METR's predeployment evaluation of Claude Mythos 5.1",
-   "url": "https://metr.org/blog/2026-09-01-claude-mythos-5-1/"
   }
  ]
 }
