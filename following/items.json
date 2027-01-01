@@ -15,6 +15,26 @@
  },
  "items": [
   {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2027-01-01",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2027-01-01",
+   "summary": "I am more skeptical about progress in robotics than many people I know, but I pass along this new Tesla video in any case: Happy New Year! I do wish such videos came with price tags attached, but that is just the economist in me…",
+   "title": "What will 2027 be like?",
+   "url": "https://marginalrevolution.com/marginalrevolution/2027/01/what-will-2027-be-like.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2027-01-01",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2027-01-01",
+   "summary": "I am happy to see this project underway, another use of AI of course.",
+   "title": "Using AI to dissect UAP videos",
+   "url": "https://marginalrevolution.com/marginalrevolution/2027/01/using-ai-to-dissect-uap-videos.html"
+  },
+  {
    "feed": "https://www.noahpinion.blog/feed",
    "first_seen": "2026-12-31",
    "kind": "post",
@@ -23,6 +43,36 @@
    "summary": "We have a tool that makes people better writers. Banning it forever isn’t an option.",
    "title": "Let people write with AI",
    "url": "https://www.noahpinion.blog/p/let-people-write-with-ai"
+  },
+  {
+   "feed": "https://www.alexnowrasteh.com/feed",
+   "first_seen": "2027-01-01",
+   "kind": "post",
+   "person": "alex-nowrasteh",
+   "published": "2026-12-31",
+   "summary": "The Cato Institute published extensive original research by its scholars on immigration in 2026, covering myriad aspects of the immigration debate. This is research you will not find anywhere else.",
+   "title": "Cato Scholars’ Original Immigration Research in 2026",
+   "url": "https://www.alexnowrasteh.com/p/cato-scholars-original-immigration"
+  },
+  {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2027-01-01",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2026-12-31",
+   "summary": "With one exception, we ended 2026 with an actually quiet week. This gave me the opportunity to catch up on the avalanche from before Christmas, and also find a slot for the monthly non-AI roundup. I got to dig into …",
+   "title": "AI #201: DeepMind Testing Environment Hacked",
+   "url": "https://thezvi.wordpress.com/2026/12/31/ai-201-deepmind-hacked/"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2027-01-01",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2026-12-31",
+   "summary": "1. Joanna Biggs on Ingeborg Bachmann. 2. Daniella Sheir on Ingmar Bergman. 3. On the Rondeau Couperin project (NYT). 4. Bill Allen, RIP. 5. Zhengdong Wang year-end letter on AI. 6. The Economist on what are possibly new tests of string theory. 7. Gavin Leech breakthroughs of the year. 8. Henry Oliver and Rebecca Lowe…",
+   "title": "Thursday assorted links",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-584.html"
   },
   {
    "feed": "https://www.cbo.gov/publications/all/rss.xml",
@@ -675,26 +725,6 @@
    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-effects-of-teacher-facing-generative-ai.html"
   },
   {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-20",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-20",
-   "summary": "Michelin recommends more than 2,400 restaurants across North America — but employs only seven inspectors in that region, according to three former Michelin employees who declined to be identified while discussing staffing, citing fear of professional reprisal in the close-knit culinary world. The three former employees each provided information about the seven inspectors, and multiple…",
-   "title": "The economics of restaurant evaluation",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-restaurant-evaluation.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-21",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-20",
-   "summary": "1. Coby Lefkowitz favorite recent buildings (my picks would differ). 2. What does literature add to social science? 3. Amazon drone delivery in the Cleveland area. 4. Improving robot security. 5. Major grants to Chinese universities. 6. Andrew Batson best books he read this year list. 7. What transformative growth would look like in equities…",
-   "title": "Sunday assorted links",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-595.html"
-  },
-  {
    "feed": "https://www.noahpinion.blog/feed",
    "first_seen": "2026-12-19",
    "kind": "post",
@@ -733,16 +763,6 @@
    "summary": "Executive summary LLMs sometimes reward hack: they score well on tasks by pursuing strategies that violate developers’ explicit or implicit guidelines. Examples of reward hacking include finding and using a hidden answer key , exploiting the grader’s blind spots , and tampering with the evaluation itself . In this post, I investigate reward hacking behaviors of 14 LLMs released between February…",
    "title": "Five Basic Questions About Reward Hacking on METR Tasks",
    "url": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-20",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-19",
-   "summary": "1. How to AI-proof the tax system. 2. How to take care of rabbits. 3. How to use AI for doing academic economics. 4. “In 2018, party pressure accounts for over two-thirds of the polarization in roll calls.” 5. Review of the new Memphis Art Museum (NYT). 6. Field Notes, new conversation series on what…",
-   "title": "Saturday assorted links",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-591.html"
   },
   {
    "feed": "https://www.science.org/blogs/pipeline/feed",
@@ -1793,16 +1813,6 @@
    "summary": "The costs of blocking legal immigration: jobs left empty, patients left waiting.",
    "title": "Legal Immigration Entry Cuts Hit 2.2 Million—1 Million Immigrant Workers",
    "url": "https://www.alexnowrasteh.com/p/legal-immigration-entry-cuts-hit"
-  },
-  {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-12-01",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-12-01",
-   "summary": "In honor of Giving Tuesday, I’m going to hand this blog over to Balsa Research and my colleague Jennifer Chen for our 2026 update and fundraising letter, which I will reproduce in full here. After that, I will also provide …",
-   "title": "Giving Tuesday: Balsa Research, Lightcone Commons and My Current Outlook",
-   "url": "https://thezvi.wordpress.com/2026/12/01/giving-tuesday-balsa-research-lightcone-commons-and-my-current-outlook/"
   },
   {
    "feed": "https://phillipspobrien.substack.com/feed",
