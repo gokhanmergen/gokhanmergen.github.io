@@ -16,6 +16,46 @@
  "items": [
   {
    "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2027-01-02",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2027-01-02",
+   "summary": "My impression is yes. With AI, we now have the ability to solve a large number of problems in math, and presumably in “economic theory” as well. But is there any outstanding problem in “theory” that people really care about? What is our theorem comparable to that of looking for a good approach to quantum…",
+   "title": "Will mathematical economics (“theory”) just die?",
+   "url": "https://marginalrevolution.com/marginalrevolution/2027/01/will-mathematical-economics-theory-just-die.html"
+  },
+  {
+   "feed": "https://www.noahpinion.blog/feed",
+   "first_seen": "2027-01-02",
+   "kind": "post",
+   "person": "noah-smith",
+   "published": "2027-01-01",
+   "summary": "A guest post by Arthur Tellis",
+   "title": "Is time on America’s side in the Taiwan Strait?",
+   "url": "https://www.noahpinion.blog/p/is-time-on-americas-side-in-the-taiwan"
+  },
+  {
+   "feed": "https://www.jessicariedl.blog/feed",
+   "first_seen": "2027-01-02",
+   "kind": "post",
+   "person": "jessica-riedl",
+   "published": "2027-01-01",
+   "summary": "Leading bills make impossible promises and then assign someone else to figure out how to deliver them",
+   "title": "“Medicare for All” is Still Just a Slogan, Not a Plan",
+   "url": "https://www.jessicariedl.blog/p/medicare-for-all-is-still-just-a"
+  },
+  {
+   "feed": "https://thezvi.wordpress.com/feed/",
+   "first_seen": "2027-01-02",
+   "kind": "post",
+   "person": "zvi-mowshowitz",
+   "published": "2027-01-01",
+   "summary": "Anthropic has moved to v2 of the Claude Constitution. The new version is here. It is one of the most important documents, so it is worth going over it again. My takeaway is that the new constitution looks good. Not …",
+   "title": "I Tip My Hat to the New Constitution",
+   "url": "https://thezvi.wordpress.com/2027/01/01/i-tip-my-hat-to-the-new-constitution/"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
    "first_seen": "2027-01-01",
    "kind": "post",
    "person": "tyler-cowen",
@@ -33,6 +73,26 @@
    "summary": "I am happy to see this project underway, another use of AI of course.",
    "title": "Using AI to dissect UAP videos",
    "url": "https://marginalrevolution.com/marginalrevolution/2027/01/using-ai-to-dissect-uap-videos.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2027-01-02",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2027-01-01",
+   "summary": "From the latest American Economic Review: We argue that a substantial portion of the downward historical trend in US research productivity is a composition effect resulting from self-selection in researcher ability and the dramatic expansion of the research sector. Estimating a Roy-like model of researcher supply using 1960–2021 US microdata, we find that this composition…",
+   "title": "Self-Selection and the Diminishing Returns from Research",
+   "url": "https://marginalrevolution.com/marginalrevolution/2027/01/self-selection-and-the-diminishing-returns-from-research.html"
+  },
+  {
+   "feed": "https://marginalrevolution.com/feed",
+   "first_seen": "2027-01-02",
+   "kind": "post",
+   "person": "tyler-cowen",
+   "published": "2027-01-01",
+   "summary": "1. “Combining state-level tax data with household and firm data, we document that higher and more progressive taxation has a strong negative impact on entrepreneurial activity across time and space.” Link here. 2. The interlocked crises of American academia. 3. Good David Wallace-Wells column surveying AI views (NYT). 4. Some reasonable AI predictions from Rachel…",
+   "title": "Friday assorted links",
+   "url": "https://marginalrevolution.com/marginalrevolution/2027/01/friday-assorted-links-605.html"
   },
   {
    "feed": "https://www.noahpinion.blog/feed",
@@ -665,26 +725,6 @@
    "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/"
   },
   {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-22",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-21",
-   "summary": "The Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) aims to accelerate U.S. energy infrastructure through sweeping reforms to federal permitting. The breadth and complexity of these reforms make their net energy and climate con-sequences difficult to assess. This study estimates BAAJA’s impact across the energy supply chain as revealed by market expectations. Using…",
-   "title": "Who Benefits from U.S. Permitting Reform?",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-u-s-permitting-reform.html"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-22",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-21",
-   "summary": "1. Which states have more bowling alleys than bookstores? 2. Hit TV shows written by AI? 3. Arnold Kling on feminization. 4. David Gasca on what it means to write for the AI. 5. Gulliver in the House of Hermes. 6. Update on Atlas. 7. An AI like it is 1999. 8. The new regulations…",
-   "title": "Monday assorted links",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-591.html"
-  },
-  {
    "feed": "https://thezvi.wordpress.com/feed/",
    "first_seen": "2026-12-21",
    "kind": "post",
@@ -713,16 +753,6 @@
    "summary": "Update (Dec. 21): Today NPR aired a whole 11-minute segment of “This American Life,” based on interviewing Dana Moshkovitz Aaronson about her feelings on OpenAI’s proof of the Unique Games Conjecture! I just played it for the kids and we loved every minute, thinking of the three million NPR listeners who got to hear several…",
    "title": "Dispatches",
    "url": "https://scottaaronson.blog/?p=10506"
-  },
-  {
-   "feed": "https://marginalrevolution.com/feed",
-   "first_seen": "2026-12-20",
-   "kind": "post",
-   "person": "tyler-cowen",
-   "published": "2026-12-20",
-   "summary": "This is for K-12, and AI comes through this looking fine, more of a positive than phones often are a negative: Generative artificial intelligence (AI) is rapidly reshaping schools and education markets, but its effects on student learning remain uncertain. We provide the first nationwide evidence on the effects of school district adoption of teacher-facing…",
-   "title": "The Effects of Teacher-Facing Generative AI",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-effects-of-teacher-facing-generative-ai.html"
   },
   {
    "feed": "https://www.noahpinion.blog/feed",
@@ -1703,16 +1733,6 @@
    "summary": "Customs and Border Protection had 110 helicopters, 75 fixed-wing aircraft, and 8 MQ-9 drones in 2025. Altogether, the fleet flew about 96,000 hours, averaging about 500 hours per aircraft. MQ-9s' flying hours have increased in recent years.",
    "title": "Use of Aircraft by U.S. Customs and Border Protection",
    "url": "https://www.cbo.gov/publication/62888"
-  },
-  {
-   "feed": "https://thezvi.wordpress.com/feed/",
-   "first_seen": "2026-12-03",
-   "kind": "post",
-   "person": "zvi-mowshowitz",
-   "published": "2026-12-02",
-   "summary": "What does it mean to pace the frontier? What concrete steps must be taken? What concrete steps are being taken now? Anthropic CEO Dario Amodei attempts to update us on that with a follow-up to his original pacing essay: We …",
-   "title": "On Dario’s Second Pacing the Frontier Essay",
-   "url": "https://thezvi.wordpress.com/2026/12/02/on-darios-second-pacing-the-frontier-essay/"
   },
   {
    "feed": "https://terrytao.wordpress.com/feed/",
@@ -2973,16 +2993,6 @@
    "summary": "I’m sorry to report that Jon Clardy recently passed away due to acute myeloid leukemia. His name will be very familiar indeed to people who work in chemical biology, natural products, x-ray crystallography and several other fields, because for decades now he’s had a very large impact in all of them. I first met him in 1983 when he was at Cornell (where he spent the 80s and 90s). I was a…",
    "title": "Jon Clardy, 1943-2026",
    "url": "https://www.science.org/content/blog-post/jon-clardy-1943-2026"
-  },
-  {
-   "feed": "https://www.noahpinion.blog/feed",
-   "first_seen": "2026-11-10",
-   "kind": "podcast",
-   "person": "noah-smith",
-   "published": "2026-11-09",
-   "summary": "A bonus podcast!",
-   "title": "Noah Smith and Azeem Azhar discuss the AI boom",
-   "url": "https://www.noahpinion.blog/p/noah-smith-and-azeem-azhar-discuss"
   },
   {
    "feed": "https://www.cbo.gov/publications/all/rss.xml",
@@ -4563,16 +4573,6 @@
    "summary": "And the damage it has done",
    "title": "The Myth of the “Censorship Industrial Complex”",
    "url": "https://anneapplebaum.substack.com/p/the-myth-of-the-censorship-industrial"
-  },
-  {
-   "feed": "https://www.quantamagazine.org/computer-science/feed/",
-   "first_seen": "2026-10-24",
-   "kind": "post",
-   "person": "quanta",
-   "published": "2026-09-03",
-   "summary": "In this special live recording from the International Congress of Mathematicians in Philadelphia, July 2026, the central question discussed was what do mathematicians really value about doing mathematics in the first place?",
-   "title": "Live from ICM 2026: What Is Math For in the Age of AI?",
-   "url": "https://www.quantamagazine.org/live-from-icm-2026-what-is-math-for-in-the-age-of-ai-20260903/"
   }
  ]
 }
